@@ -903,3 +903,63 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
 @media (max-width:700px) {
   .intro, .reading, .parent-text, .tiny-main > * { transform-origin: center }
 }
+
+/* Teacher profile – the original portrait and live copy sit over a separate classroom. */
+#about {
+  margin-inline:calc(-1 * var(--gutter));
+  container-type:inline-size;
+  background:#fff3ea url(images/classroom.webp) center/100% 100% no-repeat;
+  padding:0;aspect-ratio:762/460;overflow:hidden;
+  clip-path:url(#class-cut);pointer-events:auto;
+}
+#about::before,#about::after,#about .bug {display:none}
+.class-top,.class-waves,.teacher-photo {position:absolute;left:0;width:100%;pointer-events:none}
+.class-top {top:0;height:17.826%}
+.class-waves {bottom:-1px;height:16.18%}
+.teacher-photo {left:9.9%;width:31.6%;bottom:0}
+.teacher-info {
+  position:absolute;left:48.1%;width:48.7%;top:17.65%;
+  text-align:left;color:#062258;
+}
+.teacher-info h2 {
+  background:#052154;color:white;border-radius:2.55cqw;
+  font:700 3.85cqw/1.15 Si,sans-serif;letter-spacing:0;
+  display:flex;align-items:center;justify-content:center;gap:1.2cqw;
+  height:6.65cqw;white-space:nowrap;-webkit-text-stroke:0;
+}
+.teacher-info h2 span {font:800 4.14cqw/1 system-ui,sans-serif;letter-spacing:-.025em}
+.gold-swoop {display:block;width:40.5%;margin:.55cqw auto 1.05cqw}
+.years {
+  margin:0 0 1.34cqw -1.05cqw;width:103.2%;height:6.15cqw;
+  background:linear-gradient(100deg,#ffe5a1,#ffedb8,#ffe6a2);
+  border-radius:2.1cqw;display:flex;align-items:center;justify-content:center;
+  font:850 2.55cqw/1 system-ui,sans-serif;letter-spacing:-.035em;
+  white-space:nowrap;gap:.54cqw;
+}
+.years svg {width:4.1cqw;margin-right:.6cqw}
+.years b {color:#c50908;font-size:4.5cqw;font-weight:950;letter-spacing:-.05em}
+.story-si {font:700 1.68cqw/1.48 Si,system-ui,sans-serif;color:#072354}
+.teacher-info .btn {
+  display:block;margin-top:1.8cqw;width:19.4cqw;height:4.5cqw;
+  font:900 2.18cqw/1 system-ui,sans-serif;letter-spacing:-.025em;
+  padding:0;border:.1cqw solid white;background:linear-gradient(#137be2,#024bb5 58%,#0458c3);
+  box-shadow:inset 0 .18cqw .36cqw #fff6,0 .19cqw #092860,0 .5cqw .65cqw #67361640;
+}
+#parents .scenic {background-image:linear-gradient(#9edaff,transparent 14%),radial-gradient(ellipse 30% 25% at 74% 36%,#e6fbffa8,transparent),url(images/park.webp)}
+@media(max-width:700px){
+  #about {aspect-ratio:auto;clip-path:none;margin-top:-2cqw;background:#fff3ea;padding:74cqw 6% 19cqw;border-top:4px solid white}
+  #about::before {display:block;inset:0 0 auto;height:76cqw;background:linear-gradient(transparent 79%,#fff3ea),url(images/classroom.webp) left center/auto 100%;z-index:0}
+  .class-top {display:none}
+  .teacher-photo {top:1cqw;bottom:auto;left:27%;width:46%;mask-image:linear-gradient(black 76%,transparent 94%)}
+  .teacher-info {position:relative;inset:auto;width:100%}
+  .teacher-info h2 {font-size:6.7cqw;height:13cqw;gap:2cqw;border-radius:4.5cqw}
+  .teacher-info h2 span {font-size:7.3cqw}
+  .gold-swoop {margin:1cqw auto 2cqw}
+  .years {font-size:4.5cqw;width:100%;margin:0 0 4cqw;height:12cqw;gap:1cqw;border-radius:4cqw}
+  .years b {font-size:8cqw}
+  .years svg {width:7.5cqw}
+  .story-si {font-size:clamp(15px,4.1cqw,21px);line-height:1.65}
+  .teacher-info .btn {margin:5cqw auto 0;width:44cqw;height:max(44px,11cqw);font-size:5cqw}
+  .class-waves {height:14cqw}
+  #parents .scenic {background-image:linear-gradient(#9edaff 0%,#56c4ff 22%,transparent 52%),url(images/park.webp)}
+}
