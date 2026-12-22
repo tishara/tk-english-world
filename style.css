@@ -938,7 +938,7 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
 }
 .years svg {width:4.1cqw;margin-right:.6cqw}
 .years b {color:#c50908;font-size:4.5cqw;font-weight:950;letter-spacing:-.05em}
-.story-si {font:700 1.68cqw/1.48 Si,system-ui,sans-serif;color:#072354}
+.story-si {font:700 1.58cqw/1.57 Si,system-ui,sans-serif;color:#072354;text-wrap:pretty}
 .teacher-info .btn {
   display:block;margin-top:1.8cqw;width:19.4cqw;height:4.5cqw;
   font:900 2.18cqw/1 system-ui,sans-serif;letter-spacing:-.025em;
