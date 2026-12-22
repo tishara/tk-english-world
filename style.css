@@ -866,3 +866,40 @@ footer { padding-inline:calc(3.9cqw + var(--gutter)); border-radius:0 }
   #ride { height:113cqw }
   .tiny-main { padding-inline:calc(6cqw + var(--gutter)) }
 }
+
+/* Reduce foreground groups around the page centre. Keep scenic layers,
+   wave geometry, scroll distances and section heights unchanged. */
+main { --content-scale: .9 }
+header, .intro, .reading, .portrait, .bio, .scooters, .cheers, .parent-text,
+#why .copy, #skills .lesson, #rider img, #flyer img,
+#classes > :is(h2,.courses,.btn), .tiny-main > *,
+#results h2, .stage, .invite, .schoolkid, .bolts,
+footer > :is(a,nav,div,small) {
+  scale: var(--content-scale);
+}
+header { transform-origin: 50% 75% }
+.intro { transform-origin: 108.7% 50% }
+.reading { transform-origin: 8.33% 70% }
+.portrait { transform-origin: 50% 100% }
+.bio { transform-origin: left center }
+.scooters, .cheers { transform-origin: center 80% }
+.parent-text { transform-origin: 5% center }
+#why .copy, .invite { transform-origin: right center }
+#skills .lesson { transform-origin: 7% center }
+#rider img { transform-origin: 55% 100% }
+#classes > h2 { transform-origin: center bottom }
+#classes > .btn { transform-origin: center top }
+.tiny-intro { transform-origin: right bottom }
+.tiny-details { transform-origin: 9% bottom }
+.tiny-actions { transform-origin: center top }
+.stage { transform-origin: center 84% }
+.schoolkid { translate: -2.4cqw 0 }
+.bolts { translate: -4cqw 2cqw }
+footer > a { transform-origin: right center; translate: 1.5cqw 0 }
+footer > div { transform-origin: left center; translate: -1.5cqw 0 }
+@media (max-width:850px) {
+  .bio { transform-origin: center }
+}
+@media (max-width:700px) {
+  .intro, .reading, .parent-text, .tiny-main > * { transform-origin: center }
+}
