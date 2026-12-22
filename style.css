@@ -814,3 +814,55 @@ main {overflow:clip}
 #home:after{left:0;height:23%}
 #home{min-height:180cqw}
 }
+
+/* The page keeps its 94% (97% on phones) content frame.
+   Extend scenic layers by half the remaining viewport on each side. */
+body { overflow-x: clip }
+main {
+  --gutter: calc(3cqw / .94);
+  overflow: visible;
+  box-shadow: none;
+}
+@media (max-width:768px) {
+  main { --gutter: calc(1.5cqw / .97) }
+}
+#home, #ride, #classes, .tiny-main, #results, #contact, footer {
+  margin-inline: calc(-1 * var(--gutter));
+}
+#home, #classes { padding-inline: var(--gutter) }
+#home .reading { width:54cqw; right:calc(var(--gutter) + .5cqw) }
+
+/* Allow the layered waves and sky to reach the edges. */
+#about, .park { overflow:visible; clip-path:inset(0 calc(-1 * var(--gutter))) }
+.about-scene, .about-clouds, .tiny-edge {
+  scale: calc(1 / .94) 1;
+  transform-origin: center;
+}
+#about::after, .scenic { inset-inline:calc(-1 * var(--gutter)) }
+@media(max-width:850px) {
+  #about::before {
+    content:""; position:absolute; inset:15cqw calc(-1 * var(--gutter)) 0;
+    background:#fff4e6; z-index:-1;
+  }
+}
+@media(max-width:768px) {
+  .about-scene, .about-clouds, .tiny-edge { scale:calc(1 / .97) 1 }
+}
+
+/* Keep the rail and moving car in the same coordinate system. */
+#ride { aspect-ratio:auto; height:86cqw }
+#why, #skills { margin-inline:var(--gutter) }
+#rider { width:39cqw }
+#flyer { width:21cqw }
+.tiny-main { padding-inline:calc(5cqw + var(--gutter)) }
+.stage, #contact .invite, #contact .schoolkid { position:absolute }
+.stage { inset:0 var(--gutter) }
+#contact .invite { left:calc(var(--gutter) + 4cqw); width:47cqw }
+#contact .schoolkid { right:calc(var(--gutter) + 4cqw); width:44cqw }
+#contact .bolts { right:calc(var(--gutter) + 4cqw); width:8cqw }
+footer { padding-inline:calc(3.9cqw + var(--gutter)); border-radius:0 }
+@media(max-width:700px) {
+  #home .reading { width:98cqw }
+  #ride { height:113cqw }
+  .tiny-main { padding-inline:calc(6cqw + var(--gutter)) }
+}
