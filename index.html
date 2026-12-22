@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TK Teacher | Kids’ English</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<!-- 1. Navigation and introduction -->
+<section id="home">
+  <header>
+    <a href="#home" class="logo"><img src="images/logo.webp" alt="TK Teacher Kids’ English"></a>
+    <button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button>
+    <nav id="links" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#classes">Classes</a>
+      <a href="#results">Results &amp; Gallery</a>
+    </nav>
+    <a class="btn" href="#contact">Join Us →</a>
+  </header>
+  <div class="intro">
+    <h1 lang="si"><span>අපේ පුංචි</span> <em lang="en">English</em> <strong>ලෝකය</strong></h1>
+    <p class="hero-tagline" lang="si">ඔයාගේ පුංචි පැටියාගේ <span lang="en">English</span> හැම <br>ගැටලුවකටම විසඳුම එකම තැනකින්!</p>
+    <div class="hero-links">
+      <a class="btn" href="#classes">Explore Classes →</a>
+      <a class="btn white" href="#about">Meet TK Teacher</a>
+    </div>
+  </div>
+  <div class="reading" role="img" aria-label="Two children lying on the grass reading an alphabet book, one looking through a large magnifying glass.">
+    <div class="student loupe"><i></i></div><div class="student bows"><i></i></div>
+    <div class="bookview" aria-hidden="true">
+      <div class="primer">
+        <div class="binding"></div>
+        <div class="sheet verso"><b>Aa</b><small>Apple</small></div>
+        <div class="sheet recto"><i class="cast girl"></i></div>
+        <div class="turn"><div class="sheet front"><span>🍎</span></div><div class="sheet back"><b>Bb</b><small>Bird</small></div></div>
+        <div class="turn"><div class="sheet front"><i class="cast bird"></i></div><div class="sheet back"><b>Cc</b><small>Cat</small></div></div>
+        <div class="turn"><div class="sheet front"><i class="cast cat"></i></div><div class="sheet back"><b>Gg</b><small>Girl</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Teacher -->
+<section id="about">
+  <svg class="about-scene" viewBox="0 0 762 394" aria-hidden="true">
+    <defs>
+      <linearGradient id="peach" x2=".82" y2=".55">
+        <stop stop-color="#ffead3"/><stop offset=".45" stop-color="#fff7f0"/><stop offset="1" stop-color="#ffebd7"/>
+      </linearGradient>
+      <linearGradient id="arch" x2=".2" y2="1">
+        <stop stop-color="#03acfc"/><stop offset=".6" stop-color="#11c0fc"/><stop offset="1" stop-color="#99ebff"/>
+      </linearGradient>
+      <linearGradient id="topCloud" x2="0" y2="1">
+        <stop stop-color="white"/><stop offset=".95" stop-color="#9dd9ff"/>
+      </linearGradient>
+    </defs>
+    <path fill="url(#topCloud)" d="M0 33Q8 20 23 28Q46 9 67 31Q84 30 92 50L0 98Z"/>
+    <path fill="url(#peach)" stroke="#fff" stroke-width="4" d="M-4 79C85 22 167 10 277 39S388 40 469 37S587 49 690 17Q741 0 766 2V400H-4Z"/>
+    <path fill="url(#arch)" stroke="#ffd116" stroke-width="6" d="M37 370V221C37 124 103 50 197 50S357 126 357 221V370Z"/>
+    <g fill="none" stroke-linecap="round">
+      <path id="dash" d="M83 57C43 58 12 95 29 122C50 155 72 105 42 111S10 166 23 181M541 356C502 374 491 337 509 337S512 372 472 348L431 328" stroke="#fff" stroke-width="6"/>
+      <use href="#dash" stroke="#ffbf16" stroke-width="4" stroke-dasharray="4 6"/>
+    </g>
+    <path d="M400 318L439 309L424 331L414 324L412 336L409 324Z" fill="#ffd411" stroke="#efa604" stroke-width="1.5"/>
+    <path d="M409 324L439 309L414 324L412 336Z" fill="#fff192"/>
+  </svg>
+
+  <div class="portrait"><img src="images/teacher.webp" alt="TK Teacher in a red sari"></div>
+  <div class="bio">
+    <p class="experience"><b>20</b> years of teaching experience</p>
+    <h2 lang="si">කවුද මේ <span lang="en">TK Teacher?</span></h2>
+    <p class="teacher-copy" lang="si">ඔයාගේ පුංචි පැටියාගේ English හැම ගැටලුවකටම විසඳුම් ලබාදෙමින්, රජයේ පාසල් විෂය නිර්දේශයට සමගාමීව භාෂා කුසලතා හතරම සංවර්ධනය කර, Primary අංශයේ English විශිෂ්ටයෙක් බවට පත් කරන්නත්, <span class="bio-break">6 ශ්‍රේණියේ සිට English Medium අධ්‍යාපනය පහසුවෙන් කරගෙන යන්නත් අපි ආදරයෙන් මඟ පෙන්වනවා.</span></p>
+    <button class="btn blue" data-info="teacher">Read More →</button>
+  </div>
+  <svg class="about-clouds" viewBox="0 0 762 394" aria-hidden="true">
+    <defs>
+      <linearGradient id="skyRim" x2="0" y2="1">
+        <stop stop-color="#fff"/><stop offset=".22" stop-color="#ddf5ff"/><stop offset=".54" stop-color="#6dceff"/><stop offset=".78" stop-color="#38bafa"/><stop offset="1" stop-color="#6ed1ff"/>
+      </linearGradient>
+      <path id="cloudLine" d="M-3 329Q8 318 27 330Q55 320 73 346Q93 344 105 354C167 374 208 357 259 357C310 361 321 321 379 338S455 385 538 359S627 341 658 342Q672 321 706 324Q725 296 765 307V400H-3Z"/>
+      <filter id="lit"><feGaussianBlur stdDeviation="5"/></filter>
+    </defs>
+    <use href="#cloudLine" fill="#fff" stroke="#fff" stroke-width="6" filter="url(#lit)"/>
+    <use href="#cloudLine" fill="url(#skyRim)" stroke="#fff" stroke-width="2.5"/>
+    <use href="#cloudLine" fill="url(#skyRim)" filter="url(#lit)" transform="translate(0 3)"/>
+  </svg>
+</section>
+
+<!-- 3. Parent Stories | scroll-controlled ride -->
+<section id="parents" aria-labelledby="parents-title">
+  <div class="park">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="cutout" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="2.2" intercept="-.92"/></feComponentTransfer></filter></defs></svg>
+    <div class="scenic" aria-hidden="true"></div>
+    <div class="speed" aria-hidden="true">
+      <svg viewBox="0 0 1000 500" preserveAspectRatio="none">
+        <g fill="none" stroke="white" stroke-linecap="round" stroke-width="5">
+          <path d="M10 268Q72 279 103 258M5 284Q52 290 78 279M385 346Q402 369 433 371M400 337Q410 349 427 352"/>
+          <path d="M-20 466Q86 381 242 350M50 491Q104 433 191 401M503 475Q450 416 357 379" stroke-width="3" opacity=".84"/>
+          <path d="M830 86Q907 67 921 112T967 100Q986 72 949 75T1008 149" stroke-width="3" stroke-dasharray="5 9"/>
+        </g>
+      </svg>
+    </div>
+    <div class="scooters" role="img" aria-label="Two smiling children in helmets riding pink and yellow scooters through the park">
+      <div class="kid" id="yellow"><i></i></div>
+      <div class="kid" id="pink"><i></i></div>
+    </div>
+    <div class="cheers" aria-hidden="true">
+      <span class="bubble go">Let’s go!</span><span class="bubble wow">Whee!</span>
+      <i class="sunstar">★</i><i class="sunstar">★</i><i class="sunstar">★</i>
+    </div>
+    <div class="parent-text">
+      <h2 id="parents-title">Parent <em>Stories</em></h2>
+      <p>Parent stories are coming soon.<br>Need help choosing a class?</p>
+      <button class="btn" data-info="parents">Read parent FAQs →</button>
+    </div>
+    <div class="confetti" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- 4 and 5. Teaching approach and skills connected by the coaster -->
+<div id="ride">
+
+<div class="island sunrise" aria-hidden="true"></div>
+<div class="island lagoon" aria-hidden="true"></div>
+<svg class="scenery" viewBox="0 0 1000 860" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+  <path id="rim" d="M-8 27 Q138 -6 274 21T560 21T815 21Q907 36 1008 15"/>
+  <path id="crest" d="M-10 443Q120 379 268 425T540 433T804 417Q925 444 1010 391"/>
+  <clipPath id="warm" clipPathUnits="objectBoundingBox">
+    <path transform="scale(.001 .0011627907)" d="M-8 27 Q138 -6 274 21T560 21T815 21Q907 36 1008 15V475H-8Z"/>
+  </clipPath>
+  <clipPath id="cool" clipPathUnits="objectBoundingBox">
+    <path transform="scale(.001 .0011627907)" d="M-10 443Q120 379 268 425T540 433T804 417Q925 444 1010 391V853H-10Z"/>
+  </clipPath>
+  <linearGradient id="mist" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#e1faff" stop-opacity=".65"/></linearGradient>
+  <g id="cotton"><path fill="url(#mist)" d="M0 0a24 24 0 0 1 19-40 39 39 0 0 1 75-7 22 22 0 0 1 37 19A17 17 0 0 1 140 4Q65 12 0 0"/></g>
+  <g id="leaf"><path d="M0 0Q0 -16 24 -12Q21 4 0 0" fill="#71c73a"/><path d="M0 0Q8 -7 20 -10" stroke="#e9ff87" stroke-width="1.6" fill="none"/></g>
+  <path id="rail" d="M1040 303C946 306 905 350 798 350C632 350 601 394 496 563S367 788 190 788Q65 788 -40 732"/>
+  <path id="flightpath" d="M1090 134 C950 130 893 34 767 130 S643 287 537 357 S496 464 448 506"/>
+</defs>
+<g fill="none" stroke="#fff">
+  <use href="#rim" stroke-width="7"/>
+  <use href="#crest" stroke-width="8"/>
+</g>
+<g opacity=".74">
+ <g class="breeze"><use href="#cotton" transform="translate(466 112) scale(.45)"/></g>
+ <g class="breeze back"><use href="#cotton" transform="translate(879 536) scale(.68)"/></g>
+</g>
+<path class="flutterTrail" d="M367 283 C398 296 446 275 428 250 C412 228 389 269 425 267 Q467 265 487 233" stroke="#eb9d19" opacity=".85" stroke-width="2.6" fill="none" stroke-dasharray="3 7" stroke-linecap="round"/>
+<g class="falling">
+ <g transform="translate(483 157)"><g class="floatLeaf"><use href="#leaf"/></g></g>
+ <g transform="translate(843 452)"><g class="floatLeaf late"><use href="#leaf"/></g></g>
+ <g transform="translate(172 459)"><g class="floatLeaf"><use href="#leaf"/></g></g>
+</g>
+<g fill="none" stroke="#fff" stroke-linecap="round">
+ <use id="flightGlow" href="#flightpath" stroke-width="4" opacity=".85"/>
+</g>
+<g fill="none" stroke-linejoin="round">
+
+    <use href="#rail" transform="translate(0 28)" stroke="#086aaf" stroke-width="13"/>
+
+    <use href="#rail" transform="translate(0 25)" stroke="#27a5dc" stroke-width="6"/>
+
+    <use href="#rail" transform="translate(0 15)" stroke="#07539a" stroke-width="29" stroke-dasharray="8 20"/>
+
+    <use href="#rail" transform="translate(0 5)" stroke="#bc6910" stroke-width="15"/>
+
+    <use href="#rail" stroke="#ffcb14" stroke-width="14"/>
+
+    <use href="#rail" transform="translate(0 -4)" stroke="#fff186" stroke-width="4"/>
+</g>
+
+    <path fill="#fff1df" stroke="white" stroke-width="6" d="M-15 842Q131 822 252 839T515 835T810 838Q950 855 1015 830V880H-15Z"/>
+
+</svg>
+
+
+<span class="bug meadow" aria-hidden="true"><i></i><i></i></span>
+<!-- Section: why -->
+<section id="why">
+<div class="copy">
+<h2>Why TK Teacher?</h2>
+<p>From sounding out a letter to reading a whole story, we start where your child feels comfortable.</p>
+    <button data-info="why">How we teach →</button>
+</div>
+</section>
+
+
+<!-- Section: skills -->
+<section id="skills">
+<div class="lesson">
+<h2>Four English Skills</h2>
+<div class="badges">
+    <button data-info="listen"><i style="background-position:0% 0%"></i><span>Listening</span></button>
+    <button data-info="speaking"><i style="background-position:100% 0%"></i><span>Speaking</span></button>
+    <button data-info="reading"><i style="background-position:0% 100%"></i><span>Reading</span></button>
+    <button data-info="writing"><i style="background-position:100% 100%"></i><span>Writing</span></button>
+</div>
+</div>
+</section>
+
+<div id="flyer" aria-hidden="true"><img src="images/ptero.webp" alt=""></div>
+<div id="rider">
+    <img alt="The storybook kitten and dinosaur riding a roller coaster" src="images/coaster.webp">
+</div>
+
+</div>
+
+
+<!-- 6. Classes. Each card opens its own course details. -->
+<section id="classes">
+<!-- Decorative flight paths. All labels are live HTML. -->
+<svg class="flight" viewBox="0 0 298 130" aria-hidden="true">
+ <g fill="none" stroke="#f7b900" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".9 3">
+ <path d="M10 67Q-9 39 35 22"/><path d="M229 118c44 15 40 -11 31 -7s16 20 19 9"/></g>
+ <g fill="#ffce12" stroke="#f2a500" stroke-width=".55">
+ <path d="M17 16l31 -6 -10 12 -6 -2 -3 7 -1 -7Z"/><path d="M260 117l26 -6 -9 11 -5 -2 -4 4 1 -5Z"/></g>
+ <path fill="#fff7a3" d="M28 20l20 -10 -18 11 -1 6ZM269 119l17 -8 -15 8 -3 5Z"/>
+ <path stroke="#ffcf11" stroke-width="2.6" stroke-linecap="round" d="M61 15l-5 -3M60 19l-6 -1M61 22l-4 1M232 15l4 -3M233 19l6 -1M232 22l4 1"/>
+</svg>
+
+  <h2>Explore Our Classes</h2>
+  <div class="courses">
+    <button class="course" data-info="0"><i class="cast boy"></i><span>School<br>Syllabus</span></button>
+    <button class="course" data-info="1"><i class="cast bird"></i><span>Grammar &amp;<br>Phonics</span></button>
+    <button class="course" data-info="2"><i class="cast cat"></i><span>Spoken<br>English</span></button>
+    <button class="course" data-info="3"><i class="cast girl"></i><span>Written<br>English</span></button>
+  </div>
+  <button class="btn blue" data-info="times">View Timetable →</button>
+</section>
+
+<!-- 7. Batch announcement -->
+<section id="updates" aria-labelledby="tiny-title">
+<svg class="tiny-edge" aria-hidden="true" viewBox="0 0 298 19" preserveAspectRatio="none">
+<path fill="#ffd117" stroke="white" stroke-width="1.2" d="M-2 12C34 -7 88 8 111 7S160 8 194 7S254 27 300 4V22H-2Z"/></svg>
+<div class="tiny-main">
+ <div class="tiny-intro">
+  <svg class="tiny-horn" aria-hidden="true" viewBox="17 10 60 46"><defs>
+<linearGradient id="silk" x2="0" y2="1"><stop stop-color="#ffd000"/><stop offset=".46" stop-color="#ffed44"/><stop offset="1" stop-color="#ffbf00"/></linearGradient>
+<linearGradient id="horn" x2="0" y2="1"><stop stop-color="#ff5a34"/><stop offset=".5" stop-color="#fc1021"/><stop offset="1" stop-color="#99142a"/></linearGradient>
+<linearGradient id="cone" x2="0" y2="1"><stop stop-color="#d2deec"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#847da6"/></linearGradient>
+</defs><g transform="translate(47 33) rotate(-23)">
+<rect x="-8" y="3" width="6" height="13" rx="2" fill="url(#horn)" stroke="white"/>
+<rect x="-19" y="-5" width="13" height="10" rx="5" fill="url(#horn)" stroke="white"/>
+<path fill="url(#cone)" stroke="white" d="M-12 -6L10 -14V14L-12 6Q-16 0 -12 -6"/>
+<ellipse cx="10" rx="6" ry="14" fill="url(#horn)" stroke="white"/>
+<ellipse cx="11" rx="4" ry="10" fill="#9e1430"/>
+<path stroke="#f43e27" stroke-width="2" stroke-linecap="round" d="M19 -5l4 -2M20 0h5M19 5l4 2"/>
+</g>
+</svg>
+  <h2 id="tiny-title">Tiny Voices</h2>
+  <p lang="si">පුංචි පැටවුන්ට බය නැතුව<br> English කතා කරන්න!</p>
+  <p class="tiny-status">Registration Status <strong>Coming Soon</strong></p>
+ </div>
+ <dl class="tiny-details">
+<div><dt><i aria-hidden="true"></i>Current Batch</dt><dd>Batch 03</dd></div>
+<div><dt><i aria-hidden="true"></i>Upcoming Batch</dt><dd>Batch 04</dd></div>
+<div><dt><i aria-hidden="true"></i>Starting Date</dt><dd>To be updated</dd></div>
+<div><dt><i aria-hidden="true"></i>Duration</dt><dd>04 Months</dd></div>
+<div><dt><i aria-hidden="true"></i>Class Schedule</dt><dd>To be updated</dd></div>
+<div><dt><i aria-hidden="true"></i>Course Fee</dt><dd>To be updated</dd></div>
+ </dl>
+ <div class="tiny-actions" lang="si">
+  <button class="btn blue" data-info="batch">වැඩි විස්තර දැනගමු <span aria-hidden="true">➜</span></button>
+  <a class="btn tiny-wa" id="tiny-wa" href="https://wa.me/?text=Tiny%20Voices%20Batch%2004" target="_blank" rel="noopener">
+  <svg viewBox="0 0 32 32" width="25" aria-hidden="true"><path d="M4 29l2-7a13 13 0 1 1 5 5z" fill="none" stroke="white" stroke-width="2.4"/><path fill="white" d="M10 9q-3 3 1 9t10 5q3-1 2-4l-4-2-2 2q-4-2-5-5l2-2-2-4z"/></svg>
+  WhatsApp හරහා සම්බන්ධ වෙමු</a>
+ </div>
+</div>
+<svg class="tiny-edge" aria-hidden="true" viewBox="0 50 298 20" preserveAspectRatio="none">
+<path fill="#ffbf00" stroke="white" stroke-width="1.2" d="M-2 47H300V51C256 72 215 60 176 62S112 69 79 60S26 52 -2 62Z"/>
+<path d="M-2 58Q32 44 62 53T121 61M212 58Q250 64 300 43" fill="none" stroke="#fff582" stroke-width="2"/>
+</svg>
+</section>
+
+<!-- 8. Results -->
+<section id="results">
+  <div class="starfall" aria-hidden="true"></div>
+  <h2>Our Little <strong>Stars</strong></h2>
+  <div class="stage">
+    <div class="performers"><img src="images/performers.webp" alt="A boy holding a trophy and a girl reading on stage"></div>
+    <div class="shows">
+      <button class="btn show" data-info="speak">Watch Me Speak</button>
+      <button class="btn show mint" data-info="read">Watch Me Read</button>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Contact -->
+<section id="contact">
+<svg class="cloud-edge" width="0" height="0" aria-hidden="true"><defs>
+<clipPath id="clouds" clipPathUnits="objectBoundingBox">
+<path d="M0 .03Q.035 0 .062 .095Q.1 .02 .143 .13Q.18 .07 .225 .13Q.25 .045 .29 .1Q.325 .025 .37 .085Q.41 -.05 .466 .045Q.5 .005 .55 .09Q.59 -.01 .635 .06Q.69 -.05 .741 .065Q.77 .025 .8 .074Q.85 0 .9 .075Q.928 .04 .955 .087Q.98 0 1 .025V1H0Z"/>
+</clipPath></defs></svg>
+  <div class="invite">
+    <h2>Ready to<br>join us?</h2>
+    <button class="btn" data-info="register">Contact Us →</button>
+  </div>
+  <div class="schoolkid">
+    <img class="mascot" src="images/boy.webp" alt="A smiling boy in a yellow TK Teacher T-shirt with both hands raised">
+    <img class="shirtprint" src="images/logo.webp" alt="">
+  </div>
+  <svg class="bolts" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M62 3H97L63 37H83L22 93L46 48H25Z" fill="#ffda13" stroke="#fff18c" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M9 10H29L16 26H26L3 48L9 30H2Z" fill="#ffec37" stroke="#fff18c" stroke-width="2"/>
+  </svg>
+</section>
+
+<footer>
+<svg class="footwave" aria-hidden="true" viewBox="0 0 298 12" preserveAspectRatio="none">
+ <path d="M-1 9Q16 -1 50 4T111 4T166 4T220 4T269 4Q286 0 300 4V14H-1Z" fill="#063caa" stroke="#fff" stroke-width="1.2"/>
+</svg>
+  <a href="#home"><img src="images/logo.webp" alt="TK Teacher home"></a>
+  <nav aria-label="Quick links">
+    <h3>Quick Links</h3>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#classes">Classes</a>
+    <a href="#results">Results &amp; Gallery</a>
+  </nav>
+  <div>
+    <h3>Get in Touch</h3>
+    <button data-info="wa"><span class="whats" aria-hidden="true">☎</span> WhatsApp</button>
+    <button data-info="register">Register &amp; Contact</button>
+    <button data-info="faq">FAQs</button>
+  </div>
+  <small>© 2026 TK Teacher – Kids’ English</small>
+</footer>
+<div id="motion" aria-hidden="true">
+<svg viewBox="0 0 90 78" id="plane">
+    <path fill="#d77900" d="M4 16L86 4 26 72 29 39Z"/>
+    <path fill="#ffec60" stroke="white" stroke-width="2" d="M3 16L86 4 29 39Z"/>
+    <path fill="#fff292" d="M29 39L86 4 38 45 26 72Z"/>
+    <path fill="#ffc20b" stroke="white" stroke-width="1.6" d="M38 45L86 4 63 70Z"/>
+</svg>
+</div>
+</main>
+
+    <button aria-label="Pause motion" id="pause">Ⅱ</button>
+
+<dialog aria-labelledby="heading">
+<h2 id="heading"></h2>
+<p></p>
+<form method="dialog">
+    <button>Close</button></form>
+</dialog>
+<script src="motion.js"></script>
+</body>
+</html>
