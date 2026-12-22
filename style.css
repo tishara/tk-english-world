@@ -12,7 +12,7 @@ body {
 }
 main {
   position: relative;
-  max-width: 1524px;
+  width: 100%;
   margin: auto
 }
 img {
