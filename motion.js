@@ -5,11 +5,12 @@ const grammar="Saturdays\nGrade 1 • 12:00–1:30 PM\nGrade 2 • 3:00–4:30 P
 const note="\n\nPreview schedule. Time zone to be confirmed.";
 const info={
   teacher:["කවුද මේ TK Teacher?","වසර 20ක ඉගැන්වීමේ අත්දැකීම් ඇති TK Teacher, දරුවාගේ වයසට සහ ඉගෙනීමේ මට්ටමට ගැළපෙන විදිහට පාඩම් සකස් කරනවා.\n\nඅකුරු සහ ශබ්ද හඳුනාගැනීමෙන් පටන්ගෙන, කතාන්දර, ගීත සහ ක්‍රීඩා හරහා ඇහුම්කන් දීම, කතා කිරීම, කියවීම සහ ලිවීම පුහුණු කරනවා."],
-  0:["School Syllabus",school+note],
-  1:["Grammar & Phonics",grammar+note],
+  0:["English Courses","School Syllabus\n"+school+"\n\nGrammar & Phonics\n"+grammar+note],
   2:["Spoken English","Tiny Voices • Brave Voices • Spoken English Levels 01–06"],
-  3:["Written English","ABC Master Foundation Course and Magical Reading Course."],
-  times:["Class timetable","School Syllabus\n"+school+"\n\nGrammar & Phonics\n"+grammar+note],
+  3:["Written English","ABC Master Foundation Course and ChatterMelo Magical Reading Course."],
+  abc:["ABC Master Foundation Course","One of our Written English courses.\n\nUse the WhatsApp button to ask about dates and fees."],
+  melo:["ChatterMelo Magical Reading Course","One of our Written English courses.\n\nUse the WhatsApp button to ask about dates and fees."],
+  times:["All courses","Spoken English\nTiny Voices • Brave Voices • Spoken English Levels 01–06\n\nWritten English\nABC Master Foundation Course • ChatterMelo Magical Reading Course\n\nSchool Syllabus\n"+school+"\n\nGrammar & Phonics\n"+grammar+note],
   batch:["Tiny Voices • Batch 04","පුංචි පැටවුන්ට බය නැතුව English කතා කරන්න!\n\nBatch 03 is the current group. Batch 04 will run for four months. Registration opens soon.\n\nThe start date, class schedule and fee will be announced here. Use the WhatsApp button to ask about Batch 04."],
   speak:["Watch Me Speak","Student videos are unavailable in this preview."],
   read:["Watch Me Read","Student videos are unavailable in this preview."],
@@ -178,8 +179,8 @@ if("IntersectionObserver" in window){
     {
       duration:600,easing:"ease-out"
     });
-    target.querySelectorAll(".course, .show, .news").forEach((el,i)=>{
-      if(target.id==="classes"||target.id==="results"||target.id==="updates")el.animate([{
+    target.querySelectorAll(".show, .news").forEach((el,i)=>{
+      if(target.id==="results"||target.id==="updates")el.animate([{
         boxShadow:"inset 0 0 0 transparent"
       },{
         boxShadow:"inset 0 0 2cqw #ffffffe0"
