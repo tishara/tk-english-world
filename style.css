@@ -927,18 +927,18 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
 .class-top {top:0;height:17.826%}
 .class-waves {bottom:-1px;height:16.18%}
 /* The wall uses the supplied frame, clips, pens and eraser. Its centre is live HTML. */
-.teacher-photo {left:9.25%;width:31.4%;bottom:0}
+.teacher-photo {left:9.25%;width:31.4%;bottom:.6cqw}
 .teacher-photo img {display:block;width:100%;height:auto;filter:drop-shadow(1.1cqw .5cqw 1.1cqw #3b140a80);transform-origin:50% 100%;animation:teacher-sway 7s ease-in-out infinite}
 @keyframes teacher-sway {0%,100%{transform:translateY(.4%) rotate(-.45deg)}50%{transform:translateY(.2%) rotate(.55deg) scale(1.006,1.012)}}
 @media(prefers-reduced-motion:reduce){.teacher-photo img{animation:none}}
 .class-top {z-index:2}
 .walnut {
   position:absolute;inset:0 0 0 39.2%;overflow:hidden;
-  background:url(images/walnut-board.jpeg) right bottom/100cqw 56.25cqw no-repeat;
+  background:url(images/board.webp) right bottom/100cqw 56.25cqw no-repeat;
 }
 .walnut::before,.walnut::after {
   content:"";position:absolute;left:0;width:100%;height:4.25cqw;
-  background:url(images/walnut-board.jpeg) right top/100cqw 165cqw no-repeat;
+  background:url(images/board.webp) right top/100cqw 165cqw no-repeat;
 }
 .walnut::before {top:0;transform:scaleY(-1)}
 .walnut::after {bottom:0;height:6.1cqw;background-size:100cqw 245cqw;mask-image:linear-gradient(transparent,#000 16%);filter:brightness(.91)}
@@ -973,14 +973,14 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
 .story-si span {display:block;white-space:nowrap}
 .story-si em {color:#1146ac;font-style:normal}
 .teacher-info .btn {
-  display:block;margin-top:1.62cqw;width:18.32cqw;height:4.02cqw;
+  display:block;margin:1.2cqw auto 0;width:18.32cqw;height:4.02cqw;
   font:850 2.19cqw/1 var(--pen);letter-spacing:-.025em;
   padding:0;border:.08cqw solid #e4f1ff;background:linear-gradient(#098aff,#0059ca 49%,#0047b6);
   box-shadow:inset 0 .16cqw .22cqw #fff6,0 .16cqw #092860,0 .3cqw .4cqw #67361628;
 }
 .class-waves {height:10.4%;z-index:1}
 @media(min-width:701px){
-  .teacher-info {clip-path:polygon(0 0,100% 0,100% 96%,73% 96%,73% 100%,0 100%)}
+  .teacher-info {background:none}
   .teacher-info h2 {text-shadow:none}
 }
 #parents .scenic {background-image:linear-gradient(#9edaff,transparent 14%),radial-gradient(ellipse 30% 25% at 74% 36%,#e6fbffa8,transparent),url(images/park.webp)}
@@ -989,7 +989,7 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
   #about::before {display:block;inset:0 0 auto;height:76cqw;background:linear-gradient(transparent 79%,#fff3ea),url(images/classroom.webp) left center/auto 100%;z-index:0}
   .class-top {display:none}
   .teacher-photo {top:1cqw;bottom:auto;left:27%;width:46%;mask-image:linear-gradient(black 76%,transparent 94%)}
-  #about {padding:78cqw 4% 17cqw;background:#aa6039 url(images/walnut-board.jpeg) right center/3400% 100%}
+  #about {padding:78cqw 4% 17cqw;background:#aa6039 url(images/board.webp) right center/3400% 100%}
   #about::before {background:linear-gradient(transparent 82%,#a9653d),url(images/classroom.webp) left center/auto 100%;height:79cqw}
   .walnut {display:none}
   .teacher-info {position:relative;inset:auto;width:100%;height:auto;padding:3cqw 4cqw 7cqw;
@@ -1006,3 +1006,48 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
   .class-waves {height:14cqw}
   #parents .scenic {background-image:linear-gradient(#9edaff 0%,#56c4ff 22%,transparent 52%),url(images/park.webp)}
 }
+
+/* Why choose TK Teacher: headline and four reasons beside the scooter ride. */
+#parents .parent-text {scale:1;width:51%;right:2.6%;top:2.6%;display:flex;flex-direction:column;align-items:center}
+#parents h2 {position:relative;font:700 3.1cqw/1.25 Si,sans-serif;letter-spacing:0;transform:none;-webkit-text-stroke:.5cqw #ffffffb0;text-shadow:none;color:#07194d;word-spacing:-.12em}
+#parents h2 span {display:block;transform:rotate(-1.5deg)}
+#parents h2 em {font:700 5.9cqw/1.06 Fredoka,Si,sans-serif;white-space:nowrap;transform:rotate(-1.5deg);color:#ffd629;-webkit-text-stroke:1.15cqw #0a2166;text-shadow:0 .4cqw #0a2166,0 .8cqw .6cqw #0a216655}
+#parents h2 em b {font-weight:700}
+#parents h2 strong {position:relative;display:table;margin:.35cqw auto 0;padding:.3cqw 2.2cqw .45cqw;font:700 2.6cqw/1.35 Si,sans-serif;color:white;-webkit-text-stroke:0;background:linear-gradient(#103a9c,#0a2473);border:.16cqw solid #d5f1ff;border-radius:3cqw;transform:rotate(-.6deg);box-shadow:0 .4cqw .7cqw #0a216640}
+.pops {position:absolute;left:101%;top:-4%;width:4.6cqw;fill:none;stroke:#ffd629;stroke-width:8;stroke-linecap:round;filter:drop-shadow(0 .15cqw 0 #e79400);animation:pops 1.6s ease-in-out infinite alternate}
+@keyframes pops {from{scale:.9;opacity:.8}to{scale:1.08}}
+.reasons {list-style:none;margin:1.1cqw 0 1.25cqw;padding:0;width:100%;display:grid;grid-template-columns:1fr 1.06fr;gap:.9cqw 1.1cqw}
+.reasons li {--tint:#d3ebff;--edge:#7cc4f5;display:grid;grid-template-columns:39% 1fr;align-items:center;min-height:8.9cqw;padding:.5cqw .8cqw;border-radius:2cqw;text-align:left;background:linear-gradient(150deg,#ffffffd9,transparent 60%),var(--tint);border:.13cqw solid #fff;box-shadow:0 .22cqw var(--edge),0 .7cqw 1cqw #06346b38}
+.reasons li:nth-child(2) {--tint:#ffe4a0;--edge:#efb545}
+.reasons li:nth-child(3) {--tint:#cdf2d8;--edge:#78cf95}
+.reasons li:nth-child(4) {--tint:#ffd2ea;--edge:#f093c6}
+.reasons img {display:block;width:100%;height:7.4cqw;object-fit:contain;filter:drop-shadow(0 .3cqw .3cqw #0a216640);animation:reason 2.8s ease-in-out infinite alternate}
+.reasons li:nth-child(2n) img {animation-delay:-1.3s}
+.reasons li:nth-child(3) img {animation-delay:-2.1s}
+@keyframes reason {from{transform:translateY(.22cqw) rotate(-2deg)}to{transform:translateY(-.25cqw) rotate(2.5deg)}}
+.reasons span {margin-left:.8cqw;padding-left:.9cqw;border-left:.12cqw solid var(--edge);font:700 1.5cqw/1.38 Si,sans-serif;color:#07194d;white-space:nowrap;word-spacing:-.14em}
+.reasons b,#parents h2 em {word-spacing:normal}
+.reasons b {font:700 1.62cqw/1.3 Fredoka,Si,sans-serif}
+#parents button {font:700 2.1cqw/1.1 Fredoka,sans-serif;letter-spacing:0;-webkit-text-stroke:0;color:#07194d;padding:.95cqw 3.6cqw;border:0;background:linear-gradient(#ffc93c,#ff9a1f);box-shadow:inset 0 .2cqw .25cqw #fff9,0 .35cqw #e2700c,0 .8cqw .9cqw #0a216640}
+.cheers i:nth-of-type(1) {top:30%;left:51.5%}
+.cheers i:nth-of-type(2) {top:21%;left:99%}
+@media(max-width:700px) {
+  .park {height:236cqw}
+  #parents .scenic {background:linear-gradient(#9edaff,#56c4ff 14%,#4dbdff calc(100% - 88cqw),transparent calc(100% - 66cqw)),url(images/park.webp) 7% bottom/180% 88cqw no-repeat}
+  .speed,.cheers {top:auto;height:114cqw}
+  #parents .parent-text {width:94%;right:3%;top:3cqw}
+  #parents h2 {font-size:6.3cqw;-webkit-text-stroke-width:1cqw}
+  #parents h2 em {display:block;font-size:12.4cqw;-webkit-text-stroke-width:2.4cqw}
+  #parents h2 strong {font-size:5.6cqw;padding:.8cqw 5cqw 1cqw;margin-top:1.2cqw;border-width:.4cqw;border-radius:6cqw}
+  .pops {left:auto;right:-5cqw;top:-3cqw;width:9cqw}
+  .reasons {grid-template-columns:1fr 1fr;gap:3cqw;margin:4cqw 0 4.5cqw}
+  .reasons li {display:flex;flex-direction:column;justify-content:flex-start;gap:1.6cqw;padding:2.5cqw 1cqw 3cqw;border-radius:4.5cqw;text-align:center;border-width:.4cqw;box-shadow:0 .7cqw var(--edge),0 1.6cqw 2.4cqw #06346b38}
+  .reasons img {height:17cqw}
+  .reasons span {margin:auto 0;padding:0;border:0;font-size:4.1cqw}
+  .reasons b {font-size:4.4cqw}
+  #parents button {font-size:5cqw;padding:2.6cqw 9cqw;min-height:46px;box-shadow:inset 0 .5cqw .6cqw #fff9,0 .9cqw #e2700c,0 2cqw 2cqw #0a216640}
+  .cheers i:nth-of-type(1){top:26%;left:8%}
+  .cheers i:nth-of-type(2){top:22%;left:86%}
+  .teacher-info .btn {margin:0 auto}
+}
+@media(prefers-reduced-motion:reduce){.reasons img,.pops{animation:none}}

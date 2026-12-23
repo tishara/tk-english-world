@@ -120,8 +120,8 @@ html{scroll-behavior:auto}
  .mist .cloud{width:115%}.mist .cloud:nth-child(n){top:20%}.mist .cloud:nth-child(n+4){top:auto;bottom:20%}
 }
 @media(prefers-reduced-motion:reduce){#adventure *{animation:none!important;transition:none!important}}
-.brand{top:50%;transform:translateY(-46%)}
-@media(max-aspect-ratio:6/5){.brand{transform:translateY(-48%)}}
+.brand{top:50%;transform:translateY(-51.4%)}
+@media(max-aspect-ratio:6/5){.brand{transform:translateY(-51.4%)}}
 @keyframes tipBlock{0%,80%,100%{rotate:0deg}90%{rotate:5deg}}
 .spin{animation:tipBlock 6s ease-in-out infinite}
 .blocks button:nth-child(2) .spin{animation-delay:-.65s}

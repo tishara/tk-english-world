@@ -112,9 +112,11 @@ function rideScooters(freeze=false) {
   const w=rect.width, h=park.offsetHeight;
   if(!w||!h)return;
   const narrow=h>w*.8;
-  const start=innerHeight-.32*h;
-  const end=Math.min(.12*innerHeight,innerHeight-h);
-  const progress=freeze?1:clamp((start-rect.top)/Math.max(1,start-end));
+  // On phones the words sit above the road, so the ride uses only the lower part.
+  const road=narrow?1.14*w:h, above=h-road;
+  const start=innerHeight-.32*road;
+  const end=Math.min(.12*innerHeight,innerHeight-road);
+  const progress=freeze?1:clamp((start-rect.top-above)/Math.max(1,start-end));
   if(previousRide===progress && (progress===1||progress===0) && park.dataset.size===w+'-'+h)return;
   previousRide=progress;park.dataset.size=w+'-'+h;
   const ease=progress*progress*(3-2*progress);
@@ -124,7 +126,7 @@ function rideScooters(freeze=false) {
     const targetY=index?.863:.928;
     const depth=(index?.49:.45)+(index?.51:.55)*ease;
     const x=w*(vx+(targetX-vx)*depth);
-    const y=h*(vy+(targetY-vy)*depth);
+    const y=above+road*(vy+(targetY-vy)*depth);
     kid.style.transform='translate3d('+(x-kid.offsetWidth/2)+'px,'+(y-kid.offsetHeight)+'px,0) scale('+depth+')';
   });
   const burst=clamp((ease-.48)/.45);
