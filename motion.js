@@ -267,3 +267,39 @@ document.addEventListener('keydown', event => {
 const tinyRecipient = "";
 const tinyMessage = "ආයුබෝවන්! Tiny Voices Batch 04 ගැන වැඩි විස්තර දැනගන්න කැමතියි. ලියාපදිංචිය ආරම්භ වූ විට මට දැනුම් දෙන්න පුළුවන්ද?";
 select('#tiny-wa').href = 'https://wa.me/' + tinyRecipient + '?text=' + encodeURIComponent(tinyMessage);
+
+// Reveal each visual line without splitting Sinhala glyph clusters.
+(() => {
+  const copy = select('.story-si');
+  if (!copy || !copy.animate || !window.IntersectionObserver) return;
+  let writing;
+  const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+  function finishWriting() { writing?.cancel(); }
+  function writeOnBoard() {
+    finishWriting();
+    if (stopped || motionPreference.matches) return;
+    const leading = parseFloat(getComputedStyle(copy).lineHeight);
+    const count = Math.max(1, Math.round(copy.offsetHeight / leading));
+    const frames = [];
+    const line = (x, top, bottom) =>
+      'polygon(-3% -5%,103% -5%,103% '+top+'%,'+x+'% '+top+'%,'+x+'% '+bottom+'%,-3% '+bottom+'%)';
+    for (let i=0; i<count; i++) {
+      const top = i ? i*100/count : -1;
+      const bottom = i===count-1 ? 102 : (i+1)*100/count;
+      const end = i===count-1 ? 30 : 103;
+      frames.push({clipPath:line(-3,top,bottom), offset:i/count});
+      frames.push({clipPath:line(end,top,bottom), offset:(i+.91)/count});
+      frames.push({clipPath:line(103,top,bottom), offset:(i+1)/count});
+    }
+    writing = copy.animate(frames,{duration:Math.min(2000,count*220), easing:'linear'});
+  }
+  let ready = true;
+  const watch = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) {ready=true; finishWriting();}
+    else if (ready && entry.intersectionRatio >= .15) {ready=false; writeOnBoard();}
+  },{threshold:[0,.15]});
+  document.fonts.ready.then(()=>watch.observe(copy));
+  pause.addEventListener('click',finishWriting);
+  motionPreference.addEventListener('change',finishWriting);
+  window.addEventListener('resize',finishWriting);
+})();

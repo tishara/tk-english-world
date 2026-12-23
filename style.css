@@ -916,50 +916,76 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
 .class-top,.class-waves,.teacher-photo {position:absolute;left:0;width:100%;pointer-events:none}
 .class-top {top:0;height:17.826%}
 .class-waves {bottom:-1px;height:16.18%}
-.teacher-photo {left:9.9%;width:31.6%;bottom:0}
-/* The card uses the reference's 620-unit grid. */
+/* The wall uses the supplied frame, clips, pens and eraser. Its centre is live HTML. */
+.teacher-photo {left:9.25%;width:31.4%;bottom:0}
+.class-top {z-index:2}
+.walnut {
+  position:absolute;inset:0 0 0 39.2%;overflow:hidden;
+  background:url(images/walnut-board.jpeg) right bottom/100cqw 56.25cqw no-repeat;
+}
+.walnut::before,.walnut::after {
+  content:"";position:absolute;left:0;width:100%;height:4.25cqw;
+  background:url(images/walnut-board.jpeg) right top/100cqw 165cqw no-repeat;
+}
+.walnut::before {top:0;transform:scaleY(-1)}
+.walnut::after {bottom:0;height:5.4cqw;background-size:100cqw 205cqw}
 .teacher-info {
-  position:absolute;left:46.3%;top:21.2%;width:49%;
-  font-size:.07903226cqw;text-align:left;color:#062258;
-  padding:54em 37em 38em 39em;border:3em solid #fff;border-radius:42em;
-  background:radial-gradient(ellipse at 52% 50%,#fffaf4,#fff4df);
-  box-shadow:0 8em 15em #a6652936,inset 0 0 26em #ffeece;
+  --pen:"Chalkboard SE","Comic Sans MS","Trebuchet MS",system-ui,sans-serif;
+  position:absolute;left:42.55%;width:51.6%;bottom:10.55cqw;height:39.25cqw;
+  color:#051e5b;background:radial-gradient(ellipse,#fff,#fafafd);
+  text-align:left;padding:0 2.06cqw;border-radius:.6cqw;
 }
 .teacher-info h2 {
-  font:700 46em/1.28 Si,sans-serif;letter-spacing:0;color:#052359;
-  display:flex;align-items:center;gap:.3em;white-space:nowrap;
-  -webkit-text-stroke:0;
+  font:700 4.32cqw/1.1 Si,sans-serif;color:inherit;letter-spacing:0;
+  display:flex;align-items:center;justify-content:center;gap:1.36cqw;
+  height:6.17cqw;white-space:nowrap;transform:skew(-5deg);
 }
-.teacher-info h2 span {font:900 1.054em/1 system-ui,sans-serif;letter-spacing:-.034em}
-.gold-swoop {display:block;width:267em;margin:2em 0 12em 241em}
+.teacher-info h2 span {font:850 4.55cqw/1 var(--pen);letter-spacing:-.044em}
+.gold-swoop {display:block;width:25cqw;margin:-.13cqw 1.5cqw .97cqw auto}
 .years {
-  position:absolute;top:-1.39em;left:1.39em;width:20.5em;height:2.58em;
-  background:linear-gradient(#fff9b2,#ffe140 50%,#ffd10a 90%,#ffbf00);
-  border:.1em solid white;border-radius:2em;
-  box-shadow:0 .09em #f3ad00,0 .25em .38em #a75b1045;
-  display:flex;align-items:center;justify-content:center;gap:.25em;
-  font:900 25em/1 system-ui,sans-serif;letter-spacing:-.04em;white-space:nowrap;
+  position:relative;isolation:isolate;text-align:center;
+  display:flex;align-items:center;justify-content:center;
+  height:4.52cqw;font:800 2.8cqw/1 var(--pen);
+  transform:skew(-6deg);letter-spacing:-.04em;white-space:nowrap;gap:1cqw;
 }
-.years svg {width:2.32em;margin:-.23em .06em 0 -.15em;filter:drop-shadow(0 .1em .08em #b064005c)}
-.years b {color:#d31904;font-size:1.74em;font-weight:950;letter-spacing:-.05em}
-.story-si {font:700 18.55em/1.64 Si,system-ui,sans-serif;color:#072354}
+.years::before {
+  content:"";position:absolute;inset:5% 0;z-index:-1;
+  background:repeating-linear-gradient(178deg,#fff2 0 1px,transparent 1px 4px),linear-gradient(#ffef8a,#ffdf32,#fff177);
+  border-radius:9% 6% 7% 3% / 34% 52% 49% 22%;
+  box-shadow:0 0 .34cqw #ffe56f;filter:blur(.065cqw);
+  mask-image:linear-gradient(90deg,transparent,#000 4% 96%,transparent);
+}
+.years b {color:#ed110e;font-size:1.6em;font-weight:950;letter-spacing:-.075em}
+.story-si {font:700 1.66cqw/1.6 Si,system-ui,sans-serif;color:#082464;margin-top:.86cqw;transform:skew(-3deg)}
 .story-si span {display:block;white-space:nowrap}
+.story-si em {color:#1146ac;font-style:normal}
 .teacher-info .btn {
-  display:block;margin-top:.88em;width:9.25em;height:2.08em;
-  font:900 24em/1 system-ui,sans-serif;letter-spacing:-.025em;
-  padding:0;border:.08em solid white;background:linear-gradient(#199dff,#0064d9 49%,#0047b6);
-  box-shadow:inset 0 .1em .22em #fff8,0 .11em #092860,0 .3em .4em #67361640;
+  display:block;margin-top:1.62cqw;width:18.32cqw;height:4.02cqw;
+  font:850 2.19cqw/1 var(--pen);letter-spacing:-.025em;
+  padding:0;border:.08cqw solid #e4f1ff;background:linear-gradient(#098aff,#0059ca 49%,#0047b6);
+  box-shadow:inset 0 .16cqw .22cqw #fff6,0 .16cqw #092860,0 .3cqw .4cqw #67361628;
 }
+.class-waves {height:10.4%;z-index:1}
 #parents .scenic {background-image:linear-gradient(#9edaff,transparent 14%),radial-gradient(ellipse 30% 25% at 74% 36%,#e6fbffa8,transparent),url(images/park.webp)}
 @media(max-width:700px){
   #about {aspect-ratio:auto;clip-path:none;margin-top:-2cqw;background:#fff3ea;padding:74cqw 6% 19cqw;border-top:4px solid white}
   #about::before {display:block;inset:0 0 auto;height:76cqw;background:linear-gradient(transparent 79%,#fff3ea),url(images/classroom.webp) left center/auto 100%;z-index:0}
   .class-top {display:none}
   .teacher-photo {top:1cqw;bottom:auto;left:27%;width:46%;mask-image:linear-gradient(black 76%,transparent 94%)}
-  .teacher-info {position:relative;inset:auto;width:100%;font-size:.14193548cqw}
-  .story-si {font-size:clamp(15px,4cqw,21px);line-height:1.6}
+  #about {padding:78cqw 4% 17cqw;background:#aa6039 url(images/walnut-board.jpeg) right center/3400% 100%}
+  #about::before {background:linear-gradient(transparent 82%,#a9653d),url(images/classroom.webp) left center/auto 100%;height:79cqw}
+  .walnut {display:none}
+  .teacher-info {position:relative;inset:auto;width:100%;height:auto;padding:3cqw 4cqw 7cqw;
+    border:1.6cqw ridge #c7c7cf;border-radius:3cqw;box-shadow:0 1cqw 2cqw #451c0fac}
+  .teacher-info h2 {font-size:7.2cqw;height:11cqw;gap:2.4cqw}
+  .teacher-info h2 span {font-size:7.6cqw}
+  .gold-swoop {width:45cqw;margin:0 2cqw 2cqw auto}
+  .years {font-size:4.8cqw;gap:1.7cqw;height:8cqw}
+  .story-si {font-size:clamp(15px,4.15cqw,23px);margin:3cqw 0;line-height:1.65}
   .story-si span {display:inline;white-space:normal}
-  .teacher-info .btn {font-size:clamp(16px,4.4cqw,24px);min-height:44px}
+  .teacher-info .btn {font-size:clamp(16px,4.5cqw,25px);width:40cqw;height:max(44px,10cqw)}
+  .teacher-info::after {content:"";position:absolute;right:6%;bottom:0;width:44%;height:2.7cqw;border-radius:.5cqw;
+    background:linear-gradient(90deg,#1761ee 10%,#eee 10% 35%,transparent 35% 40%,red 40% 50%,#eee 50% 75%,transparent 75% 80%,#262f4f 80%)}
   .class-waves {height:14cqw}
   #parents .scenic {background-image:linear-gradient(#9edaff 0%,#56c4ff 22%,transparent 52%),url(images/park.webp)}
 }
