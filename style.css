@@ -928,7 +928,7 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
   background:url(images/walnut-board.jpeg) right top/100cqw 165cqw no-repeat;
 }
 .walnut::before {top:0;transform:scaleY(-1)}
-.walnut::after {bottom:0;height:5.4cqw;background-size:100cqw 205cqw}
+.walnut::after {bottom:0;height:6.1cqw;background-size:100cqw 245cqw;mask-image:linear-gradient(transparent,#000 16%);filter:brightness(.91)}
 .teacher-info {
   --pen:"Chalkboard SE","Comic Sans MS","Trebuchet MS",system-ui,sans-serif;
   position:absolute;left:42.55%;width:51.6%;bottom:10.55cqw;height:39.25cqw;
@@ -966,6 +966,10 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
   box-shadow:inset 0 .16cqw .22cqw #fff6,0 .16cqw #092860,0 .3cqw .4cqw #67361628;
 }
 .class-waves {height:10.4%;z-index:1}
+@media(min-width:701px){
+  .teacher-info {clip-path:polygon(0 0,100% 0,100% 96%,73% 96%,73% 100%,0 100%)}
+  .teacher-info h2 {text-shadow:none}
+}
 #parents .scenic {background-image:linear-gradient(#9edaff,transparent 14%),radial-gradient(ellipse 30% 25% at 74% 36%,#e6fbffa8,transparent),url(images/park.webp)}
 @media(max-width:700px){
   #about {aspect-ratio:auto;clip-path:none;margin-top:-2cqw;background:#fff3ea;padding:74cqw 6% 19cqw;border-top:4px solid white}
