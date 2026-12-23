@@ -1003,3 +1003,33 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
   .class-waves {height:14cqw}
   #parents .scenic {background-image:linear-gradient(#9edaff 0%,#56c4ff 22%,transparent 52%),url(images/park.webp)}
 }
+
+/* Sinhala introduction beside the coaster */
+#why .copy {width:49%;left:.5%;top:14%}
+#why .copy h2 {
+  font:700 2.77cqw/1.42 Si,system-ui,sans-serif;
+  letter-spacing:0;-webkit-text-stroke:0;text-wrap:balance;
+  text-shadow:none;filter:drop-shadow(0 .21cqw white) drop-shadow(0 .26cqw .22cqw #18337933)
+}
+#why .copy p {
+  font:700 1.73cqw/1.56 Si,system-ui,sans-serif;
+  max-width:44cqw;margin:1.2cqw auto 1.4cqw;text-wrap:balance
+}
+#why .copy button {font:700 1.94cqw/1.45 Si,system-ui,sans-serif;padding:.88cqw 2.6cqw}
+#why .copy button span {font-family:system-ui,sans-serif}
+#why-dialog {
+  width:min(92vw,650px);max-height:82dvh;background:#fff7ed;
+  font:400 16px/1.65 SiText,system-ui,sans-serif;padding:0 1.4em;overscroll-behavior:contain
+}
+#why-dialog h2 {font:700 clamp(20px,3vw,26px)/1.4 Si,system-ui,sans-serif;letter-spacing:0;color:#082e78;padding-top:1em}
+#why-dialog ul {padding:0;list-style:none}
+#why-dialog li {padding:.85em 0;border-bottom:1px solid #f2d7b1}
+#why-dialog strong,#why-dialog button {display:block;font:700 1.08em/1.55 Si,system-ui,sans-serif;color:#082e78}
+#why-dialog form {position:sticky;bottom:0;padding:.7em 0;background:#fff7ed}
+#why-dialog button {margin:auto}
+@media(max-width:700px) {
+  #why .copy {top:10%;width:51%;left:0}
+  #why .copy h2 {font-size:3.6cqw;line-height:1.32}
+  #why .copy p {font-size:2.4cqw;max-width:49cqw;line-height:1.46}
+  #why .copy button {font-size:2.9cqw;padding:1.4cqw 3cqw}
+}
