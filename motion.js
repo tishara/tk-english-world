@@ -17,18 +17,10 @@ const info={
   register:["Register & Contact","This homepage preview does not accept registrations."],
   faq:["FAQs","Who are these classes for?\nMost classes are for ages 3–10, with selected programmes for ages 11–14.\n\nAre classes online?\nMost classes are online."]
 };
-const reasons = document.querySelector('#why-dialog');
-reasons.querySelector('h2').textContent = document.querySelector('#why-title').textContent;
-reasons.querySelector('form').before(document.querySelector('#reasons').content.cloneNode(true));
-reasons.onclick = event => { if (event.target === reasons) reasons.close(); };
+info.why=["Why TK Teacher?","Phonics builds a foundation for independent reading. Games, songs and stories help children practise all four skills. TK Teacher’s own workbooks support the school syllabus, and assessments and certificates recognise each child’s progress."];
 info.parents=info.faq;
 const box=document.querySelector('dialog');
 document.querySelectorAll('[data-info]').forEach(b=>b.onclick=()=>{
-  if (b.dataset.info === 'why') {
-    reasons.showModal();
-    reasons.scrollTop = 0;
-    return;
-  }
   const [title,copy]=info[b.dataset.info];
   box.querySelector('h2').textContent=title;
   box.querySelector('p').textContent=copy;
