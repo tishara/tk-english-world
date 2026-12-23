@@ -216,16 +216,46 @@
 </section>
 
 <!-- 8. Results -->
-<section id="results">
+<section id="results" aria-labelledby="stars-heading">
   <div class="starfall" aria-hidden="true"></div>
-  <h2>Our Little <strong>Stars</strong></h2>
-  <div class="stage">
-    <div class="performers"><img loading="lazy" src="images/performers.webp" alt="A boy holding a trophy and a girl reading on stage"></div>
-    <div class="shows">
-      <button class="btn show" data-info="speak">Watch Me Speak</button>
-      <button class="btn show mint" data-info="read">Watch Me Read</button>
-    </div>
+  <h2 id="stars-heading">Our Little <strong>Stars</strong></h2>
+  <div class="star-cast" aria-hidden="true">
+    <svg class="champion" viewBox="32 0 255 370">
+      <defs>
+        <image id="stage-pair" href="images/performers.webp" width="500" height="370.63"/>
+        <clipPath id="left-actor"><path d="M0 0H292V44L245 97V370H0Z"/></clipPath>
+        <clipPath id="cup"><path d="M193 0H292V44L245 97V147L193 135L181 126L202 83L178 59V0Z"/></clipPath>
+        <clipPath id="right-actor"><path d="M292 0H500V371H245V97L292 44Z"/></clipPath>
+      </defs>
+      <use href="#stage-pair" clip-path="url(#left-actor)"/>
+      <g class="celebrate"><use href="#stage-pair" clip-path="url(#cup)"/></g>
+    </svg>
+    <svg class="star-reader" viewBox="245 21 235 350">
+      <use href="#stage-pair" clip-path="url(#right-actor)"/>
+    </svg>
   </div>
+  <div class="screening">
+    <div class="reel">
+      <video aria-label="Watch Me Read" src="media/read.mp4" playsinline controls preload="none"></video>
+      <button type="button" class="curtain-play" aria-label="Play Watch Me Read">
+        <svg viewBox="0 0 60 60" aria-hidden="true"><path fill="white" d="M22 17Q22 13 26 15L47 27Q51 30 47 33L26 45Q22 47 22 43Z"/></svg>
+      </button>
+    </div>
+    <div class="reel">
+      <video aria-label="Watch Me Speak, first performance" src="media/speak.mp4" playsinline controls preload="none"></video>
+      <button type="button" class="curtain-play" aria-label="Play Watch Me Speak, first performance">
+        <svg viewBox="0 0 60 60" aria-hidden="true"><path fill="white" d="M22 17Q22 13 26 15L47 27Q51 30 47 33L26 45Q22 47 22 43Z"/></svg>
+      </button>
+    </div>
+    <div class="reel">
+      <video aria-label="Watch Me Speak, second performance" src="media/speak-2.mp4" playsinline controls preload="none"></video>
+      <button type="button" class="curtain-play" aria-label="Play Watch Me Speak, second performance">
+        <svg viewBox="0 0 60 60" aria-hidden="true"><path fill="white" d="M22 17Q22 13 26 15L47 27Q51 30 47 33L26 45Q22 47 22 43Z"/></svg>
+      </button>
+    </div>
+    <button type="button" class="end-show" aria-label="Close video">×</button>
+  </div>
+  <p class="screen-notice" role="status"></p>
 </section>
 
 <!-- 9. Contact -->

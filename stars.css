@@ -1,0 +1,33 @@
+/* The side illustrations and three screens use the stage width as their ruler. */
+#results{container-type:inline-size;height:auto;aspect-ratio:1.94;background-size:100% 112%;background-position:center calc(100% + 3.5cqw)}
+#results h2{top:13.4%;scale:1;font:700 5.07cqw/1 Fredoka,sans-serif;letter-spacing:-.035em;-webkit-text-stroke:0;text-shadow:0 .47cqw .4cqw #000331}
+#results .starfall{inset:5% 9% 17%}
+.star-cast,.screening{position:absolute;inset:0;pointer-events:none}
+.star-cast svg{position:absolute;overflow:visible;bottom:18.5%;transform-origin:50% 98%;filter:url(#cutout) drop-shadow(0 .4cqw .22cqw #250a0b66)}
+.champion{left:8%;width:15.5%;animation:stage-cheer 4.4s ease-in-out infinite}
+.star-reader{right:7.3%;width:14.1%;animation:stage-song 3.2s ease-in-out infinite}
+.celebrate{transform-origin:208px 104px;animation:cup-glow 4.4s ease-in-out infinite}
+@keyframes stage-cheer{0%,42%,62%,100%{transform:none}47%{transform:rotate(-2deg)}53%{transform:translateY(-5%) rotate(2deg)}59%{transform:translateY(0) rotate(-1deg)}}
+@keyframes stage-song{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) translateY(-1.2%)}}
+@keyframes cup-glow{0%,42%,64%,100%{filter:brightness(1)}53%{filter:brightness(1.42) drop-shadow(0 0 5px #ffed78)}}
+.screening{inset:27.6% 24.2% 27%;display:grid;grid-template-columns:1fr 1.58fr 1fr;gap:1.86cqw}
+.reel{position:relative;pointer-events:auto;min-width:0;min-height:0;background:linear-gradient(#ffe352,#ffc200);padding:.34cqw;border-radius:1.94cqw;box-shadow:0 .5cqw .8cqw #00052d, inset 0 .1cqw white}
+.reel video,.curtain-play{position:absolute;inset:.34cqw;width:calc(100% - .68cqw);height:calc(100% - .68cqw);border:.18cqw solid white;border-radius:1.6cqw;background:#010938;object-fit:contain;overflow:hidden}
+.curtain-play{display:grid;place-items:center;background:radial-gradient(ellipse at center bottom,#045bf9 0,#002584 40%,#01083b 97%)}
+.curtain-play svg{width:5cqw;height:5cqw;border-radius:50%;background:linear-gradient(#ff3c44,#d7001c);box-shadow:0 .38cqw .55cqw #00062a77;transition:transform .18s}
+.curtain-play:hover svg,.curtain-play:focus-visible svg{transform:scale(1.1)}
+.curtain-play:active svg{transform:scale(.95)}
+.reel:not(.on) video{visibility:hidden}
+.reel.on .curtain-play,.end-show{display:none}
+.screen-notice{position:absolute;top:75%;width:100%;color:white}
+@media(max-width:760px){
+ #results{aspect-ratio:1.44;background-size:116% 106%}
+ #results h2{font-size:7cqw;top:12%}
+ .screening{inset:28% 16% 25%;gap:1.6cqw}
+ .curtain-play svg{width:9cqw;height:9cqw}
+ .star-cast .champion{left:.5%}.star-cast .star-reader{right:1%}
+ .screening:has(.on){z-index:5}
+ .reel.on{position:absolute;inset:-11cqw 10% -10cqw;z-index:2}
+ .screening:has(.on) .end-show{display:block;position:absolute;z-index:3;top:-11cqw;right:-3cqw;width:10cqw;height:10cqw;color:white;font-size:7cqw;line-height:1;background:#e90e32;border-radius:50%;pointer-events:auto}
+}
+@media(prefers-reduced-motion:reduce){.star-cast *,.starfall i{animation:none!important}.curtain-play svg{transition:none}}
