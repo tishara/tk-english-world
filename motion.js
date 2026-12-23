@@ -197,4 +197,4 @@ if("IntersectionObserver" in window){
 const tinyRecipient = "";
 const tinyMessage = "ආයුබෝවන්! Tiny Voices Batch 04 ගැන වැඩි විස්තර දැනගන්න කැමතියි. ලියාපදිංචිය ආරම්භ වූ විට මට දැනුම් දෙන්න පුළුවන්ද?";
 select('#tiny-wa').href = 'https://wa.me/' + tinyRecipient + '?text=' + encodeURIComponent(tinyMessage);
-
+select('#nav-wa').href = 'https://wa.me/' + tinyRecipient + '?text=' + encodeURIComponent('ආයුබෝවන්! TK Teacher පන්ති ගැන වැඩි විස්තර දැනගන්න කැමතියි.');

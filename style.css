@@ -928,6 +928,9 @@ footer > div { transform-origin: left center; translate: -1.5cqw 0 }
 .class-waves {bottom:-1px;height:16.18%}
 /* The wall uses the supplied frame, clips, pens and eraser. Its centre is live HTML. */
 .teacher-photo {left:9.25%;width:31.4%;bottom:0}
+.teacher-photo img {display:block;width:100%;height:auto;filter:drop-shadow(1.1cqw .5cqw 1.1cqw #3b140a80);transform-origin:50% 100%;animation:teacher-sway 7s ease-in-out infinite}
+@keyframes teacher-sway {0%,100%{transform:translateY(.4%) rotate(-.45deg)}50%{transform:translateY(.2%) rotate(.55deg) scale(1.006,1.012)}}
+@media(prefers-reduced-motion:reduce){.teacher-photo img{animation:none}}
 .class-top {z-index:2}
 .walnut {
   position:absolute;inset:0 0 0 39.2%;overflow:hidden;

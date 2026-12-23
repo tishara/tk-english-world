@@ -5,12 +5,7 @@
     <path fill="none" stroke="white" stroke-width="4" d="M-4 55C85 22 167 10 277 39S388 40 469 37S587 49 690 17Q741 0 766 2"/>
   </svg>
   <div class="walnut" aria-hidden="true"></div>
-  <svg class="teacher-photo" viewBox="0 0 900 1536" role="img" aria-label="TK Teacher in a red sari holding a bouquet">
-   <defs><clipPath id="sari">
-    <path clip-rule="evenodd" d="M170 1153L191 1021L197 1028L193 1112L197 1171Z M230 1536L226 1476Q218 1499 193 1499L150 1498Q134 1488 127 1434L104 1433Q92 1425 103 1341L111 1214Q114 1168 165 1154L190 1015Q160 993 134 967Q105 939 106 860Q99 806 112 713L118 677L152 551Q172 468 218 464L277 449L294 454L374 427Q336 392 339 341Q323 314 343 265Q339 211 358 163Q379 101 425 81Q478 42 546 90Q599 124 608 207L606 246Q617 250 604 289L582 325Q578 349 557 362L549 395L542 420L640 456Q708 454 751 508L769 545Q806 602 823 738Q861 805 860 946Q875 1024 856 1194L844 1536Z"/>
-   </clipPath></defs>
-   <image href="images/tk-portrait.jpeg" width="900" height="1536" clip-path="url(#sari)"/>
-  </svg>
+  <div class="teacher-photo"><img src="images/tk-teacher.webp" width="900" height="1536" alt="TK Teacher in a red sari holding a bouquet"></div>
   <div class="teacher-info">
     <h2 id="teacher-heading" lang="si">කවුද මේ <span lang="en">TK Teacher?</span></h2>
     <svg class="gold-swoop" viewBox="0 0 267 19" aria-hidden="true"><path fill="none" stroke="#ffb500" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M3 14Q56 0 112 5L92 12Q188 -7 264 16"/></svg>
@@ -236,22 +231,25 @@
   </div>
   <div class="screening">
     <div class="reel" style="--still:url('media/read.webp')">
-      <video aria-label="Watch Me Read" src="media/read.mp4" poster="media/read.webp" playsinline controls preload="none"></video>
+      <video aria-label="Watch Me Read" src="media/read.mp4" poster="media/read.webp" playsinline muted controls preload="none"></video>
       <button type="button" class="curtain-play" aria-label="Play Watch Me Read">
         <svg viewBox="0 0 60 60" aria-hidden="true"><path fill="white" d="M22 17Q22 13 26 15L47 27Q51 30 47 33L26 45Q22 47 22 43Z"/></svg>
       </button>
+      <button type="button" class="sound" aria-label="Turn sound on"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4 12h5l8-7v22l-8-7H4z"/><path class="waves" d="M21 11q4 5 0 10M24.500 7q7.500 9 0 18" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/><path class="cross" d="M21.500 12l7 8m0-8l-7 8" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round"/></svg></button>
     </div>
-    <div class="reel" style="--still:url('media/speak.webp')">
-      <video aria-label="Watch Me Speak, first performance" src="media/speak.mp4" poster="media/speak.webp" playsinline controls preload="none"></video>
+    <div class="reel" style="--still:url('media/speak.webp?v=2')">
+      <video aria-label="Watch Me Speak, first performance" src="media/speak.mp4?v=2" poster="media/speak.webp?v=2" playsinline muted controls preload="none"></video>
       <button type="button" class="curtain-play" aria-label="Play Watch Me Speak, first performance">
         <svg viewBox="0 0 60 60" aria-hidden="true"><path fill="white" d="M22 17Q22 13 26 15L47 27Q51 30 47 33L26 45Q22 47 22 43Z"/></svg>
       </button>
+      <button type="button" class="sound" aria-label="Turn sound on"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4 12h5l8-7v22l-8-7H4z"/><path class="waves" d="M21 11q4 5 0 10M24.500 7q7.500 9 0 18" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/><path class="cross" d="M21.500 12l7 8m0-8l-7 8" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round"/></svg></button>
     </div>
     <div class="reel" style="--still:url('media/speak-2.webp')">
-      <video aria-label="Watch Me Speak, second performance" src="media/speak-2.mp4" poster="media/speak-2.webp" playsinline controls preload="none"></video>
+      <video aria-label="Watch Me Speak, second performance" src="media/speak-2.mp4" poster="media/speak-2.webp" playsinline muted controls preload="none"></video>
       <button type="button" class="curtain-play" aria-label="Play Watch Me Speak, second performance">
         <svg viewBox="0 0 60 60" aria-hidden="true"><path fill="white" d="M22 17Q22 13 26 15L47 27Q51 30 47 33L26 45Q22 47 22 43Z"/></svg>
       </button>
+      <button type="button" class="sound" aria-label="Turn sound on"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4 12h5l8-7v22l-8-7H4z"/><path class="waves" d="M21 11q4 5 0 10M24.500 7q7.500 9 0 18" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/><path class="cross" d="M21.500 12l7 8m0-8l-7 8" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round"/></svg></button>
     </div>
     <button type="button" class="end-show" aria-label="Close video">×</button>
   </div>

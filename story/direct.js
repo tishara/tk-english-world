@@ -23,8 +23,8 @@ function teach(tl){
    const p=path.getPointAtLength(length*data.line)
    const a=q('.gold-swoop').getBoundingClientRect(),b=q('#__next').getBoundingClientRect()
    const unit=a.width/267
-   pen.style.left=a.left-b.left+unit*p.x+innerWidth*.026+'px'
-   pen.style.top=a.top-b.top+unit*p.y-innerWidth*.029+'px'
+   pen.style.left=a.left-b.left+unit*p.x+innerWidth*.013+'px'
+   pen.style.top=a.top-b.top+unit*p.y-innerWidth*.0145+'px'
    path.style.strokeDashoffset=length*(1-data.line)
  }
  function write(){

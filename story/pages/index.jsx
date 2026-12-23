@@ -15,9 +15,10 @@ function Navigation(){
   <a className="brand" href="#top"><img src="images/logo.webp" alt="TK Teacher Kids’ English"/></a>
   <button className="hamburger" aria-expanded={open} aria-controls="destinations" onClick={()=>toggle(!open)}>{open?'Close ×':'Menu ☰'}</button>
   <div id="destinations" className={open?'expanded':''} onClick={()=>toggle(false)}>
-    <a href="#top">Home</a><a href="#about">About</a><a href="#classes">Classes</a><a href="#results">Results &amp; Gallery</a>
+    <a href="#top">Home</a><a href="#about">About</a><a href="#classes">Classes</a><a href="#results">Results &amp; Gallery</a><a href="#contact">Contact Us</a>
   </div>
-  <a href="#contact" className="action" onClick={()=>toggle(false)}>Join Us ➜</a>
+  <a id="nav-wa" href="https://wa.me/" target="_blank" rel="noopener" className="action chat" suppressHydrationWarning onClick={()=>toggle(false)}>
+   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 29l2-7a13 13 0 1 1 5 5z" fill="none" stroke="currentColor" strokeWidth="2.8"/><path fill="currentColor" d="M10 9q-3 3 1 9t10 5q3-1 2-4l-4-2-2 2q-4-2-5-5l2-2-2-4z"/></svg>WhatsApp</a>
  </nav>
 }
 function Title(){
@@ -43,8 +44,8 @@ function Primer(){
 function Scene(){
  // The loop opens and closes on the still, so the picture is complete before the video arrives.
  return <div className="scene">
-  <img src={root+'scene.webp'} fetchPriority="high" alt="A waving girl rides a baby elephant that balances an apple, while a boy flies past on a red pencil"/>
-  <video src={root+'scene.mp4'} muted loop playsInline preload="auto" aria-hidden="true" tabIndex="-1"/>
+  <img src={root+'scene.webp?v=2'} fetchPriority="high" alt="A waving girl rides a baby elephant that balances an apple, while a boy flies past on a red pencil"/>
+  <video src={root+'scene.mp4?v=2'} muted loop playsInline preload="auto" aria-hidden="true" tabIndex="-1"/>
   <canvas className="track" aria-hidden="true"/>
   <button className="fruit" aria-label="A for Apple" onClick={()=>say('A for apple')}/>
  </div>
@@ -63,7 +64,8 @@ export default function Adventure(){
      <Butterfly name="rose"/><Butterfly name="gold"/>
     </div>
    </div>
-   <div className="artboard words"><Title/><Navigation/></div>
+   <div className="artboard words copyboard"><Title/></div>
+   <div className="artboard words"><Navigation/></div>
    <div className="mist" aria-hidden="true">{Array.from({length:6},(_,i)=><i className="cloud" key={i}/>)}</div>
   </section>
   <div className="scribe" aria-hidden="true"><i/></div>
