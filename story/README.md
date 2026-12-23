@@ -1,0 +1,20 @@
+# TK Teacher story
+
+The published site is a static Next.js export embedded in the existing homepage. From this directory, use Node 22 or newer and run
+
+```sh
+npm ci
+npm run build
+```
+
+Commit index.html and the matching _next/static output at the repository root with the source changes. Preview by serving the parent of the repository at http://localhost:4175/tk-english-world/ with a static file server. For a different deployment path, change basePath in next.config.mjs and rebuild.
+
+- pages/index.jsx contains the React navigation, copy, illustrated layers, interactive letters and speech.
+- ../adventure.css controls responsive layout and idle movement.
+- ../images/adventure holds optimized art and the display typeface with its license.
+- direct.js coordinates the scroll timeline, navigation, reduced motion and the existing classroom. Timeline units run from 0 to 100.
+- book.js renders a curved page only during a turn. Smaller screens and browsers without WebGL use a perspective CSS leaf.
+- sections.html preserves the HTML from the teacher section through the footer. The closing div after the teacher ends the pinned scene. The existing style.css and motion.js control the remaining page.
+- export.mjs assembles the final homepage. Direct edits to the generated index.html are overwritten by the build.
+
+Check desktop, portrait and reduced motion after changes. Scroll both directions, try the apple and all three letters with an English speech voice installed, then check Meet TK Teacher, Read More, the pause control and the mobile menu.
