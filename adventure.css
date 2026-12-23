@@ -5,12 +5,16 @@ html{scroll-behavior:auto}
 #journey #about{margin-top:0}
 #__next{position:relative;margin-inline:calc(-1 * var(--gutter));pointer-events:none;z-index:4;height:100vh;height:100svh}
 .running #__next{position:absolute;inset:0}
-#adventure{position:absolute;inset:0;overflow:hidden;pointer-events:auto;isolation:isolate;background:#85dcff;font:700 1.8cqw/1 Fredoka,Si,sans-serif;color:#051945}
+#adventure{position:absolute;inset:0;overflow:hidden;pointer-events:auto;isolation:isolate;background:linear-gradient(#019af8,#0bb0fd 16%,#6dd4fd 46%,#c2edff);font:700 1.8cqw/1 Fredoka,Si,sans-serif;color:#051945}
 #adventure button{cursor:pointer;border:0;background:none;font:inherit;color:inherit;margin:0;padding:0}
-.vista,.artboard{position:absolute;top:50%;left:50%;width:min(100%,177.778svh);aspect-ratio:16/9;transform:translate(-50%,-50%);container-type:inline-size}
-.vista{width:max(100%,177.778svh)}
-.hills,.push,.mist{position:absolute;inset:0}
-.hills{background:url(images/adventure/hills.webp) center/cover;inset:-1%}
+.artboard{position:absolute;top:50%;left:50%;width:min(100%,177.778svh);aspect-ratio:16/9;transform:translate(-50%,-50%);container-type:inline-size}
+.world,.mist{position:absolute;inset:0}
+.words{pointer-events:none}.words .skybar{pointer-events:auto}
+.edges{position:absolute;inset:0;width:100%;height:100%}
+.scene,.scene>*{position:absolute;inset:0;width:100%;height:100%}
+.scene video{opacity:0;transition:opacity .7s}
+.scene.live video{opacity:1}
+.scene .track{inset:auto;left:0;top:75.926%;width:41.667%;height:24.074%}
 .skybar{position:absolute;top:5.2%;left:10%;right:7.6%;height:11.5%;border-radius:10cqw;background:linear-gradient(#fff,#e0efff 12%,#eaf5ff 90%,#b5d6f1);box-shadow:0 .65cqw 1cqw #00528055;display:flex;align-items:center;justify-content:space-between;padding:0 1.15% .3% 19%;font-size:1.83cqw;letter-spacing:-.039em}
 .skybar:before{content:"";position:absolute;left:18%;bottom:0;width:62%;height:23%;background:repeating-linear-gradient(90deg,#3472ad99 0 .19cqw,transparent .19cqw 4.6cqw),repeating-linear-gradient(90deg,#3472ad99 0 .14cqw,transparent .14cqw .92cqw) left bottom/100% 57% no-repeat}
 #adventure a{color:inherit;text-decoration:none}
@@ -33,24 +37,12 @@ html{scroll-behavior:auto}
 .message p{margin:1.65cqw 0 1.9cqw;line-height:1.4;font-size:2cqw;letter-spacing:-.035em;white-space:nowrap}
 .choices{display:flex;gap:2.3%;width:92%;font-size:1.85cqw;letter-spacing:-.035em;pointer-events:auto}
 .choices a{flex:1}
-.friends,.flightzone,.bubbleAa,.blocks,.primer3d,.butterfly,.cloud,.railway,.bloom,.fruit,.prism{position:absolute}
-.friends{width:55%;left:39.4%;top:17%;pointer-events:none}
-.breath{position:relative;transform-origin:55% 98%;animation:breathe 3s ease-in-out infinite alternate}
-.breath svg{display:block;width:100%;overflow:visible}
-.friends:before,.primer3d:before,.blocks:before{content:"";position:absolute;left:28%;right:8%;bottom:-2%;height:13%;background:radial-gradient(ellipse,#122400b8,transparent 70%);transform:rotate(-6deg)}
-.fruit{left:15%;top:20%;width:15%;height:21%;pointer-events:auto;border-radius:50%}
-.ear{transform-origin:354px 255px;animation:earmove 5s infinite}
-.waving{transform-origin:314px 150px;animation:wavehello 4.6s infinite}
-.blink{transform-origin:center;transform-box:fill-box;animation:eyelid 5.7s infinite}
-.lift,.sniff{transform-origin:169px 283px}
-.sniff{animation:snuffle 2s ease-in-out infinite alternate}
+.bubbleAa,.blocks,.primer3d,.butterfly,.cloud,#adventure .fruit{position:absolute}
+.primer3d:before,.blocks:before{content:"";position:absolute;left:28%;right:8%;background:radial-gradient(ellipse,#122400b8,transparent 70%);transform:rotate(-6deg)}
+#adventure .fruit{inset:33% auto auto 47.8%;width:8%;height:16%;border-radius:50%}
 #adventure .bubbleAa{left:41.1%;top:20%;width:10.6%;aspect-ratio:1.32;background:radial-gradient(white,#f1f6ff 73%,#bccdeb);border-radius:50%;font-size:2.17cqw;line-height:.95;filter:drop-shadow(0 .25cqw .22cqw #16357377);padding-bottom:.7cqw}
 .bubbleAa b{display:block;color:#eb0c17;font-size:4.1cqw;text-shadow:0 .16cqw #960000}
 .bubbleAa:after{content:"";position:absolute;right:23%;bottom:-20%;width:25%;height:30%;background:#edf4ff;clip-path:polygon(0 0,68% 0,100% 100%)}
-.flightzone{left:81%;top:17%;width:17.3%;transform-origin:80% 54%}
-.pilot{position:relative;animation:glide 2.9s ease-in-out infinite alternate}
-.prism{left:-80%;top:69%;width:120%;transform-origin:82% 22%}
-.glint{animation:shinepath 4.5s linear infinite}
 .blocks{display:flex;left:38.8%;bottom:4.5%;width:15%;transform:rotate(-4deg);perspective:48cqw}
 .blocks:before,.primer3d:before{inset:auto -10% -25%;height:53%}
 .blocks button{width:33.33%;aspect-ratio:1;position:relative;transform-style:preserve-3d;--face:#ff292c;--rim:#ac0003}
@@ -67,22 +59,13 @@ html{scroll-behavior:auto}
 .pages small{font-size:1.1cqw}
 .pages>div+div{background:linear-gradient(90deg,#dfc5a5,#fffefa 30%,#fff0dd)}
 .pages img{width:80%;margin:auto}
-.primer3d canvas{position:absolute;width:100%;height:131%;bottom:4%;pointer-events:none}
 .butterfly{width:4.4%;aspect-ratio:1.35;pointer-events:none}
 .butterfly div{position:absolute;inset:0;display:flex}
 .butterfly i{width:50%;background:url(images/adventure/wings.webp) left center/200% 100%;transform-origin:right;animation:wing .32s ease-in-out infinite alternate}
 .butterfly i+i{background-position:right;transform-origin:left}
 .rose{top:22%;left:55.6%;filter:hue-rotate(-67deg);rotate:24deg}
 .gold{top:64%;left:46%;rotate:-24deg}
-.escape{left:85%;top:84%;visibility:hidden}
 .cloud{background:url(images/adventure/cloud.webp) center/contain no-repeat;aspect-ratio:1.65;width:19%}
-.wisps,.farcloud{left:-14%;top:36%;opacity:.5;animation:cloudslide 36s ease-in-out infinite alternate}
-.farcloud{left:94%;top:6%;animation-delay:-28s}
-.railway{left:9%;top:76.6%;width:17%;transform:rotate(6deg)}
-.engine{position:relative;animation:rail 27s linear infinite}
-.engine i{position:absolute;left:78%;top:6%;width:7%;aspect-ratio:1;border-radius:100%;background:radial-gradient(white,#ffffff85 45%,transparent 70%);animation:steam 3s linear infinite}
-.bloom{bottom:-3%;left:30%;width:14%;aspect-ratio:2;background:url(images/adventure/flowers.webp) center/contain no-repeat;transform-origin:bottom;animation:wind 4s infinite alternate ease-in-out}
-.corner{left:92%;width:20%;bottom:0}
 .mist{visibility:hidden;pointer-events:none;background:linear-gradient(transparent 5%,#fff 34% 65%,transparent 95%);height:250%;top:-75%}
 .mist .cloud{width:70%;left:-20%;top:0}
 .mist i:nth-child(2),.mist i:nth-child(5){left:28%;top:5%}
@@ -92,32 +75,14 @@ html{scroll-behavior:auto}
 .scribe:before{content:"";position:absolute;right:100%;height:100%;width:24%;background:linear-gradient(90deg,#322630 23%,#ffdf9e 24%,#f2aa60);clip-path:polygon(0 50%,100% 0,100% 100%)}
 .scribe i{position:absolute;right:0;height:100%;width:14%;background:linear-gradient(#aaa,white,#555)}
 .message{text-align:left}
-@keyframes breathe{to{transform:scale(1.004,1.012)}}
-@keyframes earmove{45%,65%{transform:none}55%{transform:rotate(-4deg)}}
-@keyframes wavehello{15%,32%{transform:rotate(8deg)}24%,42%{transform:rotate(-4deg)}52%{transform:none}}
-@keyframes eyelid{0%,93%,100%{transform:scaleY(0)}96%,97%{transform:scaleY(1)}}
-@keyframes snuffle{to{transform:rotate(2deg)}}
-@keyframes glide{to{transform:translateY(-4%) rotate(-2deg)}}
-@keyframes shinepath{to{stroke-dashoffset:-760}}
 @keyframes wing{to{transform:scaleX(.38)}}
-@keyframes cloudslide{to{transform:translateX(45%)}}
-@keyframes rail{0%{transform:translate(-79%,6%);opacity:0}18%,80%{opacity:1}100%{transform:translate(85%,17%);opacity:0}}
-@keyframes steam{0%{opacity:0}20%{opacity:.95}to{transform:translate(-550%,-230%) scale(2.3);opacity:0}}
-@keyframes wind{to{transform:skewX(-5deg)}}
-.engine{animation-delay:-12s}
-@media(min-aspect-ratio:17/9){.vista{width:100%;height:100%}.hills{background-position:center bottom}.railway{display:none}}
-@media(max-aspect-ratio:3/2){
- .vista{width:100%;height:100%}
- .hills{background-size:100% 100%}
- .artboard{height:100%}
- .message{top:26%}
- .friends{top:auto;bottom:8%}
- .flightzone{top:24%}
- .railway{top:auto;bottom:15%}
+@media(max-aspect-ratio:16/9){
+ .artboard{top:auto;bottom:0;transform:translateX(-50%)}
+ .skybar{top:calc(5.2% - (100svh - 56.25vw)*.78)}
 }
 @media(max-aspect-ratio:6/5),(max-width:700px) and (orientation:portrait){
  #__next{height:max(100svh,167vw)}
- .artboard{height:min(100%,202vw);width:min(100%,66svh);aspect-ratio:auto}
+ .artboard{height:100%;width:min(100%,66svh);aspect-ratio:auto}
  .skybar{left:5%;right:5%;top:3%;height:12cqw;padding:0 2% 0 35%;font-size:4cqw}
  .skybar:before{width:34%;left:30%}
  .skybar .action{width:43%;height:9cqw;font-size:4cqw}
@@ -133,45 +98,30 @@ html{scroll-behavior:auto}
  .message p{font-size:4.22cqw;margin:3cqw 0}
  .choices{margin:auto;font-size:4cqw}
  .choices a{height:10cqw}
- .friends{width:101%;left:-9%;bottom:4%}
  #adventure .bubbleAa{top:auto;bottom:37%;left:2.5%;width:19%;font-size:4cqw}
  .bubbleAa b{font-size:7cqw}
- .flightzone{top:auto;left:69%;width:30%;bottom:30%}
  .blocks{left:5%;width:34%;bottom:4%;perspective:95cqw}
  .spin i{font-size:8cqw;border-width:1cqw;transform:translateZ(5.6cqw)}
  .spin i+i{transform:rotateY(-90deg) translateZ(5.6cqw)}
  .spin i:last-child{transform:rotateX(90deg) translateZ(5.6cqw)}
  .primer3d{left:68%;width:28%;bottom:3%;transform:rotate(-6deg) perspective(60cqw) rotateX(23deg)}
  .pages>div{font-size:7cqw}.pages small{font-size:2.25cqw}
+ .scene{inset:auto auto 0 -90%;width:191%;height:auto;aspect-ratio:16/9;mask-image:linear-gradient(transparent,#000 16%)}
  .butterfly{width:8%}.rose{left:82%;top:16%}.gold{left:6%;top:68%}
- .vista{background:linear-gradient(#0099ec,#65d6ff 46%,#c2edff)}
- .hills{top:auto;bottom:0;height:59%;background-size:cover;background-position:18% bottom;mask-image:linear-gradient(transparent,#000 34%)}
- .railway{width:28%;left:8%;bottom:8.6%}
- .bloom{width:29%;bottom:-1%}
- .cloud{width:45%}.farcloud{left:70%;top:17%}
+ .cloud{width:45%}
  .mist .cloud{width:115%}.mist .cloud:nth-child(n){top:20%}.mist .cloud:nth-child(n+4){top:auto;bottom:20%}
 }
 @media(prefers-reduced-motion:reduce){#adventure *{animation:none!important;transition:none!important}}
-.paused .blink{transform:scaleY(0)!important}
-.leaf{position:absolute;inset:2% 2% 2% 50%;transform-origin:left;background:linear-gradient(90deg,#dbb789,#fff5d6,#fff);border-radius:0 8% 0 0;box-shadow:0 2px 6px #49290655}
 .brand{top:50%;transform:translateY(-46%)}
 @media(max-aspect-ratio:6/5){.brand{transform:translateY(-48%)}}
-.primer3d canvas{left:0}
 @keyframes tipBlock{0%,80%,100%{rotate:0deg}90%{rotate:5deg}}
 .spin{animation:tipBlock 6s ease-in-out infinite}
 .blocks button:nth-child(2) .spin{animation-delay:-.65s}
 .blocks button:nth-child(3) .spin{animation-delay:-1.3s}
 .mist{background:linear-gradient(transparent 5%,#e3f4ff 34%,white 51%,#dff3ff 65%,transparent 95%)}
 .mist:after{content:"";position:absolute;inset:25% 0;background:url(images/adventure/cloud.webp) center/69% auto repeat-x;opacity:.53}
-@media(min-aspect-ratio:17/9){
- .railway{display:block;top:auto;bottom:8.3vw}
-}
 @media(max-aspect-ratio:6/5){
  .rose{left:72%;top:46%}
- .gold{left:13%;top:67%}
+ .gold{left:4%;top:46%}
  #adventure .bubbleAa{left:4.5%}
- .friends{bottom:7%}
- .flightzone{bottom:33%}
- .railway{bottom:10%}
 }
-@media(prefers-reduced-motion:reduce){.blink{display:none}}
