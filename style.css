@@ -855,7 +855,7 @@ header { transform-origin: 50% 75% }
 .invite { transform-origin: right center }
 #skills .lesson { transform-origin: 7% center }
 #rider img { transform-origin: 55% 100% }
-.tiny-intro { transform-origin: right bottom }
+.tiny-intro { transform-origin: 111.111% bottom } /* the middle of the section, so it lines up with the buttons below */
 .tiny-details { transform-origin: 9% bottom }
 .tiny-actions { transform-origin: center top }
 .stage { transform-origin: center 84% }
@@ -1067,10 +1067,10 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
 .voice img,.voice video {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none}
 .voice video {background:#201a24}
 .phone::after {content:"";position:absolute;inset:62% 0 0;background:linear-gradient(transparent,#2a2433d9);pointer-events:none}
-.go {position:absolute;left:50%;top:var(--y,50%);width:38%;aspect-ratio:1;padding:0;transform:translate(-50%,-50%);border:.27cqw solid #fff;border-radius:50%;background:#54403a;color:#fff;cursor:pointer;display:grid;place-items:center;transition:scale .2s}
-.go:hover {scale:1.07}
-.go svg {width:56%;fill:#fff;stroke:#fff;stroke-width:1.6;stroke-linejoin:round}
-.voice.running .go {display:none}
+.voice-go {position:absolute;left:50%;top:var(--y,50%);width:38%;aspect-ratio:1;padding:0;transform:translate(-50%,-50%);border:.27cqw solid #fff;border-radius:50%;background:#54403a;color:#fff;cursor:pointer;display:grid;place-items:center;transition:scale .2s}
+.voice-go:hover {scale:1.07}
+.voice-go svg {width:56%;fill:#fff;stroke:#fff;stroke-width:1.6;stroke-linejoin:round}
+.voice.running .voice-go {display:none}
 .controls {position:absolute;z-index:2;inset:auto 6.5% 3.2%;display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:.5cqw .75cqw;color:#fff}
 .controls button {width:1.55cqw;height:1.55cqw;padding:0;color:#fff;cursor:pointer;background:none;border:0}
 .controls svg {display:block;width:100%;height:100%;fill:currentColor}
@@ -1110,7 +1110,7 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
   .voices-copy .btn svg {width:7cqw}
   .voices-player {position:relative;left:0;top:0;width:58cqw;height:101cqw;margin:7cqw auto 0}
   .phone {border-width:1.9cqw;border-radius:9cqw}
-  .go {border-width:.9cqw}
+  .voice-go {border-width:.9cqw}
   .step {width:12cqw;height:12cqw}
   .step.prev {right:calc(100% + 3cqw)}.step.next {left:calc(100% + 3cqw)}
   .spark-marks {width:9cqw}

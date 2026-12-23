@@ -69,7 +69,7 @@
   $('.prev').onclick = () => go(-1)
   $('.next').onclick = () => go(1)
   $('.toggle').onclick = toggle
-  slides.forEach(s => s.querySelector('.go').onclick = play)
+  slides.forEach(s => s.querySelector('.voice-go').onclick = play)
   $('.mute').onclick = () => { const v = video(); if (v) v.muted = !v.muted; else play() }
   $('.full').onclick = () => {
     const v = video()
