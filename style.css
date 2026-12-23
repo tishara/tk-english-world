@@ -192,20 +192,6 @@ main {
   filter: drop-shadow(0 .4cqw .33cqw #532c1766);
   transition: opacity .3s
 }
-#pause {
-  position: fixed;
-  right: 10px;
-  bottom: 12px;
-  border: 2px solid white;
-  color: white;
-  background: #063981df;
-  box-shadow: 0 2px 7px #1235;
-  border-radius: 50%;
-  width: 36px;
-  height: 36px;
-  cursor: pointer;
-  z-index: 10
-}
 .spark {
   position: absolute;
   width: 1.8cqw;
@@ -276,12 +262,6 @@ main {
   }
   .copy button {
     font-size: 2.65cqw
-  }
-  #pause {
-    width: 30px;
-    height: 30px;
-    bottom: 5px;
-    right: 4px
   }
 }
 @media(prefers-reduced-motion:reduce) {
@@ -643,7 +623,6 @@ footer a:hover,footer button:hover {text-decoration:underline}
 footer>div :is(button,a) {margin-bottom:1.32cqw}
 .whats {display:inline-block;text-align:center;width:3.4cqw;border:1px solid white;border-radius:50%;background:#14c954}
 footer small {text-align:center;grid-column:1/-1;border-top:1px solid #90abe1;margin-top:2.2cqw;padding-top:1.6cqw;font-weight:700;font-size:2.04cqw}
-@media(max-width:700px){#pause{bottom:2px;right:2px;width:24px;height:24px;font-size:12px}}
 
 /* Parent Stories. Scroll distance controls depth; the text stays in place. */
 main {overflow:clip}

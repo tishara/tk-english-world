@@ -33,7 +33,7 @@ box.onclick=e=>{
 };
 
 // Page controls
-const select=s=>document.querySelector(s),main=select("main"),layer=select("#motion"),plane=select("#plane"),pause=select("#pause");
+const select=s=>document.querySelector(s),main=select("main"),layer=select("#motion"),plane=select("#plane");
 
 // Scroll position and coaster movement
 const ride=select('#ride'),rider=select('#rider'),rail=select('#rail');
@@ -156,15 +156,9 @@ function state(){
   window.dispatchEvent(new CustomEvent("storypause",{detail:stopped}));
   cancelAnimationFrame(frame);
   document.body.classList.toggle("paused",stopped);
-  pause.textContent=stopped?"▶":"Ⅱ";
-  pause.setAttribute("aria-label",stopped?"Play motion":"Pause motion");
   if(stopped && previousRide<0)rideScooters(true);
   if(!stopped)frame=requestAnimationFrame(tick);
 }
-pause.onclick=()=>{
-  stopped=!stopped;
-  state()
-};
 state();
 if("IntersectionObserver" in window){
   const observer=new IntersectionObserver(entries=>entries.forEach(({

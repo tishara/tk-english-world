@@ -18,4 +18,4 @@ Commit index.html and the matching _next/static output at the repository root wi
 - sections.html preserves the HTML from the teacher section through the footer. The closing div after the teacher ends the pinned scene. The existing style.css and motion.js control the remaining page.
 - export.mjs assembles the final homepage. Direct edits to the generated index.html are overwritten by the build.
 
-Check desktop, portrait and reduced motion after changes. Scroll both directions, try the apple and all three letters with an English speech voice installed, then check Meet TK Teacher, Read More, the pause control and the mobile menu.
+Check desktop, portrait and reduced motion after changes. Scroll both directions, try the apple and all three letters with an English speech voice installed, then check Meet TK Teacher, Read More and the mobile menu.
