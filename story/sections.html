@@ -61,6 +61,37 @@
 </section>
 
 <!-- 4 and 5. Teaching approach and skills connected by the coaster -->
+<!-- Parents' videos. To add a real one: put its path in data-video and its cover picture in the img. Add or remove figures freely. -->
+<section id="voices" aria-labelledby="voices-title">
+  <svg class="voices-top" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffeedb" stroke="#fff" stroke-width="7" d="M-8 27 Q138 -6 274 21T560 21T815 21Q907 36 1008 15V80H-8Z"/></svg>
+  <div class="voices-copy">
+    <h2 id="voices-title" lang="si">දෙමාපියන්ගේ අදහස්</h2>
+    <svg class="voices-line" viewBox="0 0 390 30" aria-hidden="true"><path d="M5 23C120 -4 250 15 385 7"/></svg>
+    <p lang="si">අපගේ පාඨමාලා ගැන දෙමාපියන්<br>පැවසූ සත්‍ය අත්දැකීම් වීඩියෝවලින්<br>බලන්න.</p>
+    <button class="btn" data-info="voices"><svg viewBox="0 0 34 26" aria-hidden="true"><rect x="2" y="2" width="30" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path fill="currentColor" d="M13.5 7v9.6l8-4.8z"/><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M7 20h20"/></svg>Read More <span aria-hidden="true">➜</span></button>
+  </div>
+  <div class="voices-player" role="group" aria-roledescription="carousel" aria-label="Parents’ videos">
+    <svg class="spark-marks one" viewBox="0 0 60 70" aria-hidden="true"><path d="M44 8L55 27M22 32L38 43M6 60L25 57"/></svg><svg class="spark-marks two" viewBox="0 0 60 70" aria-hidden="true"><path d="M44 8L55 27M22 32L38 43M6 60L25 57"/></svg>
+    <button class="step prev" aria-label="Previous video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="phone">
+      <div class="voices-track">
+          <figure class="voice" data-video=""><img src="images/parents/1.webp" width="560" height="1000" alt="" draggable="false"><button class="go" style="--y:55.2%" aria-label="Play video 1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.6v14.8L20 12z"/></svg></button></figure>
+          <figure class="voice" data-video=""><img src="images/parents/2.webp" width="560" height="1000" alt="" draggable="false"><button class="go" style="--y:58.5%" aria-label="Play video 2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.6v14.8L20 12z"/></svg></button></figure>
+          <figure class="voice" data-video=""><img src="images/parents/3.webp" width="560" height="1000" alt="" draggable="false"><button class="go" style="--y:56.6%" aria-label="Play video 3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.6v14.8L20 12z"/></svg></button></figure>
+      </div>
+      <p class="coming-note" role="status" lang="si"></p>
+      <div class="controls">
+        <input type="range" class="seek" min="0" max="1000" value="0" aria-label="Position in video">
+        <button class="toggle" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="when-paused" d="M6 4v16l14-8z"/><path class="when-playing" d="M6 4h4.4v16H6zM13.6 4H18v16h-4.4z"/></svg></button>
+        <span class="time">0:00</span>
+        <button class="mute" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l6 5V4L7 9z"/><path class="line when-loud" d="M16 9q2 3 0 6M18.6 6.6q4 5.4 0 10.8"/><path class="line when-muted" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg></button>
+        <button class="full" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="line" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+      </div>
+    </div>
+    <button class="step next" aria-label="Next video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</section>
+
 <div id="ride">
 
 <div class="island sunrise" aria-hidden="true"></div>
@@ -86,12 +117,12 @@
   <use href="#crest" stroke-width="8"/>
 </g>
 <g opacity=".74">
- <g class="breeze"><use href="#cotton" transform="translate(466 112) scale(.45)"/></g>
+ <g class="breeze clear"><use href="#cotton" transform="translate(466 112) scale(.45)"/></g>
  <g class="breeze back"><use href="#cotton" transform="translate(879 536) scale(.68)"/></g>
 </g>
-<path class="flutterTrail" d="M367 283 C398 296 446 275 428 250 C412 228 389 269 425 267 Q467 265 487 233" stroke="#eb9d19" opacity=".85" stroke-width="2.6" fill="none" stroke-dasharray="3 7" stroke-linecap="round"/>
+<path class="flutterTrail clear" d="M367 283 C398 296 446 275 428 250 C412 228 389 269 425 267 Q467 265 487 233" stroke="#eb9d19" opacity=".85" stroke-width="2.6" fill="none" stroke-dasharray="3 7" stroke-linecap="round"/>
 <g class="falling">
- <g transform="translate(483 157)"><g class="floatLeaf"><use href="#leaf"/></g></g>
+ <g class="clear" transform="translate(483 157)"><g class="floatLeaf"><use href="#leaf"/></g></g>
  <g transform="translate(843 452)"><g class="floatLeaf late"><use href="#leaf"/></g></g>
  <g transform="translate(172 459)"><g class="floatLeaf"><use href="#leaf"/></g></g>
 </g>
@@ -118,17 +149,7 @@
 </svg>
 
 
-<span class="bug meadow" aria-hidden="true"><i></i><i></i></span>
-<!-- Section: why -->
-<section id="why">
-<div class="copy">
-<h2>Why TK Teacher?</h2>
-<p>From sounding out a letter to reading a whole story, we start where your child feels comfortable.</p>
-    <button data-info="why">How we teach →</button>
-</div>
-</section>
-
-
+<span class="bug meadow clear" aria-hidden="true"><i></i><i></i></span>
 <!-- Section: skills -->
 <section id="skills">
 <div class="lesson">

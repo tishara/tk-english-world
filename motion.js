@@ -20,6 +20,7 @@ const info={
 };
 info.why=["Why TK Teacher?","Phonics builds a foundation for independent reading. Games, songs and stories help children practise all four skills. TK Teacher’s own workbooks support the school syllabus, and assessments and certificates recognise each child’s progress."];
 info.parents=info.faq;
+info.voices=["දෙමාපියන්ගේ අදහස්","දෙමාපියන්ගේ වීඩියෝ ළඟදීම මෙතැනට එකතු කරනවා."];
 const box=document.querySelector('dialog');
 document.querySelectorAll('[data-info]').forEach(b=>b.onclick=()=>{
   const [title,copy]=info[b.dataset.info];
