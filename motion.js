@@ -18,6 +18,7 @@ const info={
 info.why=["Why TK Teacher?","Phonics builds a foundation for independent reading. Games, songs and stories help children practise all four skills. TK Teacher’s own workbooks support the school syllabus, and assessments and certificates recognise each child’s progress."];
 const spoken="One of our Spoken English courses.\n\nUse the WhatsApp button to ask about dates and fees.";
 info.brave=["Brave Voices",spoken];
+info.levels=["Spoken English • Levels 01–06","Six spoken English levels, from Level 01 to Level 06.\n\nSelect a level in Explore Our Courses for details."];
 for(let n=1;n<7;n++)info["level"+n]=["Spoken English Level "+n,spoken];
 info.parents=info.faq;
 info.voices=["දෙමාපියන්ගේ අදහස්","දෙමාපියන්ගේ වීඩියෝ ළඟදීම මෙතැනට එකතු කරනවා."];
