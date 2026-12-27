@@ -1,0 +1,4 @@
+/* Identical skybar on every route; the active item follows the route or anchor. */
+#destinations a:first-child:not([aria-current]):not(:hover){background:transparent;color:inherit}
+#destinations a[aria-current],#destinations a:hover{background:#2fa7ee;color:white}
+#destinations a:focus-visible{outline:3px solid #0766b8;outline-offset:3px}

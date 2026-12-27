@@ -1,0 +1,83 @@
+/* Shared site navigation and contact settings. Update the school number here once confirmed. */
+(() => {
+  const officialWhatsApp = ''; // International digits only, e.g. country code followed by local number.
+  window.TKContact = {
+    number: officialWhatsApp,
+    url(message = 'Hello! I would like to know more about TK Teacher’s English classes.') {
+      return 'https://wa.me/' + officialWhatsApp + '?text=' + encodeURIComponent(message);
+    }
+  };
+  const route = document.body.dataset.navPage || 'home';
+  const isHome = route === 'home';
+  const routes = {Home: 'top', About: 'about', Classes: 'explore-classes', 'Results & Gallery': 'results', 'Contact Us': 'contact'};
+  const pageRoute = {home:'Home', about:'About', classes:'Classes', courses:'Classes', results:'Results & Gallery', contact:'Contact Us'};
+  const links = () => Array.from(document.querySelectorAll('.skybar #destinations a, footer nav a'));
+  const navName = a => a.textContent.trim();
+  function syncLinks() {
+    for (const a of links()) {
+      const id = routes[navName(a)];
+      if (!id) continue;
+      const href = id === 'contact' ? 'contact.html' : (isHome ? '#' : './#') + id;
+      if (a.getAttribute('href') !== href) a.setAttribute('href', href);
+    }
+    const home = document.querySelector('.skybar .brand');
+    if (home && !isHome) home.setAttribute('href','./#top');
+    const waLinks = document.querySelectorAll('#nav-wa, footer .wa-link, .contact-whatsapp, #tiny-wa');
+    if (officialWhatsApp) waLinks.forEach(a => {
+      const tiny = a.id === 'tiny-wa';
+      a.href = window.TKContact.url(tiny ? 'Hello! I would like to know more about Tiny Voices Batch 04.' : undefined);
+    });
+  }
+  function active(name) {
+    document.querySelectorAll('.skybar #destinations a').forEach(a => {
+      if (navName(a) === name) a.setAttribute('aria-current', isHome ? 'location' : 'page');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  function hashName(hash) {
+    const id = hash.replace(/^#/, '');
+    if (['classes','explore-classes','updates'].includes(id)) return 'Classes';
+    if (id === 'about') return 'About';
+    if (id === 'results') return 'Results & Gallery';
+    if (id === 'contact') return 'Contact Us';
+    return 'Home';
+  }
+  function scrollName() {
+    if (!isHome) return pageRoute[route] || 'Home';
+    const threshold = innerHeight * .37;
+    // The classroom is revealed after the pinned hero. Keep Home selected until the classroom arrives.
+    const candidates = [['about','About'],['explore-classes','Classes'],['classes','Classes'],['updates','Classes'],['results','Results & Gallery'],['contact','Contact Us']];
+    let name = 'Home';
+    for (const [id, label] of candidates) {
+      const el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top <= threshold) name = label;
+    }
+    return name;
+  }
+  function refresh() { syncLinks(); active(isHome ? scrollName() : pageRoute[route] || 'Home'); }
+  let pending = false;
+  addEventListener('scroll', () => {if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;active(scrollName())})}}, {passive:true});
+  addEventListener('hashchange', () => active(isHome ? hashName(location.hash) : pageRoute[route]));
+  addEventListener('popstate', () => active(isHome ? hashName(location.hash) : pageRoute[route]));
+  document.addEventListener('click', e => {
+    const a = e.target.closest('.skybar #destinations a, footer nav a');
+    if (a && routes[navName(a)]) {
+      syncLinks();
+      active(navName(a));
+    }
+  }, true);
+  // The existing home navbar is hydrated by React. Reapply routes and active state
+  // after hydration, without replacing it or interfering with its animations/menu.
+  if(!isHome) {syncLinks();active(pageRoute[route] || 'Home');}
+  else {active(hashName(location.hash));}
+  addEventListener('load', refresh, {once:true});
+  if(!isHome) requestAnimationFrame(refresh);
+  setTimeout(refresh, 900);
+  if (!isHome) {
+    const nav = document.querySelector('.skybar'), menu = nav?.querySelector('.hamburger'), destinations = nav?.querySelector('#destinations');
+    function open(value) { menu.setAttribute('aria-expanded',String(value)); menu.textContent=value?'Close ×':'Menu ☰'; destinations.classList.toggle('expanded',value); }
+    menu?.addEventListener('click',()=>open(menu.getAttribute('aria-expanded')!=='true'));
+    nav?.addEventListener('keydown',e=>{if(e.key==='Escape')open(false)});
+    destinations?.addEventListener('click',()=>open(false));
+  }
+})();

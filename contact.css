@@ -1,0 +1,78 @@
+/* Contact page uses the existing Fredoka / Sinhala fonts, illustrated assets and footer. */
+.contact-page main {width:100%;--gutter:0px;container-type:inline-size;overflow:hidden;box-shadow:none}
+.contact-page {background:#05c7e6;color:#0b2568}
+.contact-page .contact-land {position:relative;isolation:isolate;overflow:hidden;background:#05c7e6 url("images/contact/garden.webp") center bottom/cover no-repeat;min-height:60cqw;padding:10.65cqw 0 5.8cqw;font:700 1.8cqw/1.35 Fredoka,Si,sans-serif;text-align:center;}
+.contact-header {position:absolute;inset:0 0 auto;height:9cqw;z-index:10;display:block;container-type:inline-size}
+.contact-header .skybar {top:2.03cqw;height:6.47cqw;left:10%;right:7.6%;padding:0 1.15% .3% 18.5%;font:700 1.72cqw/1 Fredoka,Si,sans-serif;color:#051945;letter-spacing:-.039em}
+.contact-header .skybar a{color:inherit;text-decoration:none}
+.contact-header #nav-wa{color:#fff;gap:.55cqw;background:linear-gradient(#3fdc7b,#12a84f);box-shadow:inset 0 .18cqw .28cqw #ffffff8c,0 .25cqw #0b7a38,0 .6cqw .65cqw #084c923d;text-shadow:0 .1cqw .1cqw #06502a80}
+.contact-header .hamburger {font:inherit;background:transparent;border:0;color:inherit;cursor:pointer}
+.contact-layout {position:relative;display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch;gap:2cqw;width:86%;margin:auto;z-index:2}
+.contact-art {position:relative;min-width:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;overflow:visible;min-height:46cqw}
+#contact-title {position:relative;z-index:3;font:700 5.7cqw/1.22 Si,sans-serif;letter-spacing:-.045em;color:#0b2a72;paint-order:stroke fill;-webkit-text-stroke:.7cqw white;text-shadow:none;filter:drop-shadow(0 .34cqw .26cqw #07397e55);margin:.6cqw auto 0}
+#contact-title b {font-family:Fredoka,sans-serif}
+.contact-characters {position:absolute;left:-4.6cqw;right:-.2cqw;bottom:-3.7cqw;height:36.4cqw;pointer-events:none}
+.contact-unicorn {position:absolute;left:0;bottom:1.3cqw;width:83%;height:100%;object-fit:contain;object-position:left bottom;filter:drop-shadow(0 .5cqw .38cqw #174e5d34);transform-origin:45% 70%;animation:contact-hover 5.8s ease-in-out infinite}
+.contact-boy {position:absolute;right:0;bottom:0;width:35%;height:88%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 .4cqw .28cqw #174e5d38);transform-origin:50% 100%;animation:contact-boy-sway 5.4s ease-in-out infinite}
+.contact-card {position:relative;border:.55cqw solid #fff;border-radius:4.5cqw;background:linear-gradient(140deg,#fff 5%,#faf8ff 64%,#f0edff);box-shadow:inset 0 0 1.4cqw #c9bbf399,0 .55cqw #cbe6f4,0 .9cqw 1.45cqw #00548353;padding:4.4cqw 2.1cqw 2.2cqw;margin-top:1.2cqw;min-width:0}
+#form-title {position:absolute;top:0;left:50%;transform:translate(-50%,-48%);white-space:nowrap;z-index:2;margin:0;font:700 3.65cqw/1 Fredoka,sans-serif;color:white;letter-spacing:-.035em;-webkit-text-stroke:0;text-shadow:0 .15cqw .2cqw #052960;filter:drop-shadow(0 .25cqw .25cqw #18518d45)}
+#form-title span {display:block;border:.38cqw solid #ffe654;border-radius:2.6cqw;padding:.8cqw 1.6cqw;background:linear-gradient(#208cf6,#0758c8 56%,#064ab2);box-shadow:inset 0 .16cqw .2cqw #fff7,0 .23cqw #e4a81c}
+#enquiry-form {display:grid;text-align:left;margin:0;gap:.48cqw;font:700 1.78cqw/1.2 Fredoka,sans-serif}
+#enquiry-form label{color:#102460;margin:.15cqw 0 0 .4cqw}
+#enquiry-form input,#enquiry-form select,#enquiry-form textarea {display:block;width:100%;min-width:0;font:500 1.5cqw/1.35 system-ui,sans-serif;color:#102460;background:#eceafa;border:.18cqw solid #b4a9dc;border-radius:1.05cqw;padding:.65cqw .95cqw;min-height:3.05cqw;box-shadow:inset 0 .12cqw .25cqw #b6addb30}
+#enquiry-form textarea {resize:vertical;min-height:6.3cqw;max-height:22cqw}
+#enquiry-form select {cursor:pointer}
+#enquiry-form :is(input,select,textarea):focus{outline:2px solid #2489d9;outline-offset:2px;background:#f7f8ff}
+.contact-action {display:flex;justify-content:center;align-items:center;gap:.6cqw;border-radius:8cqw;padding:.8cqw 1.05cqw;color:#102460;text-decoration:none;white-space:nowrap;font:700 1.53cqw/1 Fredoka,sans-serif;cursor:pointer;border:.16cqw solid #fff;box-shadow:inset 0 .17cqw .25cqw #fff7,0 .25cqw #043e89,0 .4cqw .55cqw #001a4940;transition:transform .18s,filter .18s}
+.contact-action svg{width:1.4em;height:1.4em;flex:none}
+.contact-action:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.contact-action:active{transform:translateY(2px)}
+.contact-send {background:linear-gradient(#ffe87b,#ffce0a 75%);box-shadow:inset 0 .18cqw .25cqw #fff9,0 .3cqw #d89100,0 .45cqw .55cqw #04285d35;border:.14cqw solid #ffe68b;font-size:2.25cqw;min-height:4.6cqw;margin:.6cqw 1.1cqw .6cqw}
+.contact-actions {display:grid;grid-template-columns:1.12fr 1fr;gap:.7cqw;margin-top:.85cqw}
+.contact-whatsapp{color:#fff;background:linear-gradient(#35d95b,#009a37);box-shadow:inset 0 .17cqw .25cqw #fff7,0 .25cqw #006528,0 .4cqw .55cqw #001a4940}
+.contact-classes{color:white;background:linear-gradient(#1499fd,#0758c9)}
+.contact-status {font:600 1.1cqw/1.35 system-ui,sans-serif;color:#214775;text-align:center;margin:.2cqw 0 .4cqw}
+.contact-fly{position:absolute;z-index:1;width:5.4cqw;pointer-events:none;perspective:160px}
+.contact-fly img{width:100%;animation:contact-wing .36s alternate infinite ease-in-out;filter:drop-shadow(0 .2cqw .15cqw #4c356f50)}
+.contact-fly-left{left:2%;top:31%;animation:contact-flight 12s ease-in-out infinite}
+.contact-fly-right{right:1%;top:34%;animation:contact-flight 13s ease-in-out infinite reverse;animation-delay:-4s;filter:hue-rotate(50deg)}
+.contact-page footer{margin-inline:0}
+@keyframes contact-hover{0%,100%{transform:translateY(0) rotate(-.5deg)}50%{transform:translateY(-1cqw) rotate(.5deg)}}
+@keyframes contact-boy-sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.8deg)}}
+@keyframes contact-flight{0%,100%{transform:translate(0,0) rotate(-7deg)}33%{transform:translate(1cqw,-3cqw) rotate(12deg)}66%{transform:translate(-1cqw,1.9cqw) rotate(-17deg)}}
+@keyframes contact-wing{from{transform:rotateY(4deg)}to{transform:rotateY(60deg)}}
+@media(max-aspect-ratio:6/5), (max-width:740px){
+.contact-page .contact-land{padding:19cqw 0 8cqw;background-position:center center;background-size:auto 100%}
+.contact-header{height:15cqw}
+.contact-header .skybar{left:5%;right:5%;top:3cqw;height:12cqw;padding:0 2% 0 35%;font-size:4cqw}
+.contact-header .skybar .action{width:50%;height:9cqw;font-size:3.9cqw}
+.contact-header .brand{width:33%}
+.contact-header .hamburger{display:block;height:100%}
+.contact-header #destinations{display:none;position:absolute;top:107%;left:22%;width:73%;background:white;padding:3cqw;border-radius:5cqw;box-shadow:0 2cqw 3cqw #00477b44}
+.contact-header #destinations.expanded{display:grid}
+.contact-header #destinations a{padding:3cqw 4cqw}
+.contact-layout{grid-template-columns:1fr;width:89%;gap:6cqw}
+.contact-art{min-height:78cqw}
+#contact-title{font-size:9.5cqw;line-height:1.22;-webkit-text-stroke:1cqw white;margin:1cqw auto}
+.contact-characters{left:0;right:0;bottom:-.5cqw;height:57cqw}
+.contact-unicorn{width:78%;height:100%;bottom:1.5cqw}
+.contact-boy{width:35%;height:91%;bottom:0;right:-1.3cqw}
+.contact-card{margin-top:2cqw;padding:9cqw 4.4cqw 5cqw;border-radius:8cqw;border-width:1cqw}
+#form-title{font-size:7.5cqw}
+#form-title span{padding:1.6cqw 4cqw;border-radius:5cqw;border-width:.7cqw}
+#enquiry-form{font-size:max(16px,4cqw);gap:1.1cqw}
+#enquiry-form :is(input,select,textarea){font-size:16px;min-height:44px;padding:2.1cqw 2.8cqw;border-radius:2.5cqw;border-width:.4cqw}
+#enquiry-form textarea{min-height:24cqw;max-height:60cqw}
+.contact-action{font-size:clamp(12px,3.25cqw,19px);min-height:44px;padding:2.1cqw 1.0cqw;gap:1.3cqw;border-width:.3cqw}
+.contact-send{font-size:5cqw;min-height:49px;margin:1.7cqw 0 1.5cqw}
+.contact-actions{gap:1.45cqw;margin-top:1.8cqw}
+.contact-status{font-size:14px}
+.contact-fly{width:8cqw}.contact-fly-left{top:17%}.contact-fly-right{top:30%}
+.contact-page footer{padding:5cqw 4cqw 5cqw;grid-template-columns:24% 39% 37%;font-size:3cqw}
+.contact-page footer h3{font-size:3.7cqw}
+.contact-page footer nav,.contact-page footer>div{padding-left:3cqw}
+.contact-page footer>a{width:100%;margin-left:0}
+.contact-page footer small{font-size:2.9cqw}
+}
+@media(max-width:350px){.contact-actions{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.contact-unicorn,.contact-boy,.contact-fly,.contact-fly img{animation:none}.contact-action{transition:none}}
