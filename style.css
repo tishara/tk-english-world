@@ -1294,3 +1294,7 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
   .ec-grade-list button small {font-size:2.6cqw}
 }
 #plane{display:none}
+
+/* Keep five grade rows equally wide, rather than sizing tracks to the short labels. */
+#explore-classes .ec-grade-list{grid-template-columns:minmax(0,1fr);justify-items:stretch;align-items:stretch}
+#explore-classes .ec-grade-list button{width:100%;max-width:none;justify-self:stretch;align-self:stretch}

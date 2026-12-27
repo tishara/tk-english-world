@@ -97,3 +97,5 @@
 #enquiry-form select {-webkit-appearance:none;appearance:none;padding-right:2.2em!important;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='%23102460' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-position:right .65em center;background-repeat:no-repeat;background-size:1.05em;}
+
+@media(min-aspect-ratio:6/5) and (min-width:741px){.contact-page .contact-characters{height:34cqw;left:-1.7cqw;right:-2cqw}.contact-page .contact-boy{height:91%}}

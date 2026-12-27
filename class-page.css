@@ -103,3 +103,8 @@
 }
 @media(max-width:360px){.cp-panel{height:350px}.cp-spoken .cp-course-list{bottom:3cqw}.cp-view{font-size:3.4cqw}}
 @media(prefers-reduced-motion:reduce){.cp-unicorn,.cp-child{animation:none}.cp-grade,.cp-course,.cp-learn,.cp-levels button{transition:none}}
+
+/* Keep the first course row clear of the floating ribbon. */
+.cp-courses .cp-title em{paint-order:stroke fill;-webkit-text-stroke:1.15cqw #12376c}
+@media(min-aspect-ratio:6/5) and (min-width:741px){.cp-courses .cp-ribbon{height:7.4cqw;min-height:0;padding:.22cqw .95cqw}.cp-courses .cp-ribbon img{width:7.5cqw;height:6.6cqw}.cp-courses .cp-panel-body{inset:6.1cqw 0 0}.cp-school .cp-content{translate:0 -1.5cqw}}
+@media(max-aspect-ratio:6/5),(max-width:740px){.cp-courses .cp-title em{-webkit-text-stroke:1.65cqw #12376c}.cp-courses .cp-ribbon{height:13cqw;min-height:0;padding:.35cqw 1cqw}.cp-courses .cp-ribbon img{height:11.1cqw;width:12cqw}.cp-courses .cp-panel-body{inset:11.2cqw 0 0}}
