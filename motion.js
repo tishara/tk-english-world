@@ -5,9 +5,6 @@ const grammar="Saturdays\nGrade 1 • 12:00–1:30 PM\nGrade 2 • 3:00–4:30 P
 const note="\n\nPreview schedule. Time zone to be confirmed.";
 const info={
   teacher:["කවුද මේ TK Teacher?","වසර 20ක ඉගැන්වීමේ අත්දැකීම් ඇති TK Teacher, දරුවාගේ වයසට සහ ඉගෙනීමේ මට්ටමට ගැළපෙන විදිහට පාඩම් සකස් කරනවා.\n\nඅකුරු සහ ශබ්ද හඳුනාගැනීමෙන් පටන්ගෙන, කතාන්දර, ගීත සහ ක්‍රීඩා හරහා ඇහුම්කන් දීම, කතා කිරීම, කියවීම සහ ලිවීම පුහුණු කරනවා."],
-  0:["English Courses","School Syllabus\n"+school+"\n\nGrammar & Phonics\n"+grammar+note],
-  2:["Spoken English","Tiny Voices • Brave Voices • Spoken English Levels 01–06"],
-  3:["Written English","ABC Master Foundation Course and ChatterMelo Magical Reading Course."],
   abc:["ABC Master Foundation Course","One of our Written English courses.\n\nUse the WhatsApp button to ask about dates and fees."],
   melo:["ChatterMelo Magical Reading Course","One of our Written English courses.\n\nUse the WhatsApp button to ask about dates and fees."],
   times:["All courses","Spoken English\nTiny Voices • Brave Voices • Spoken English Levels 01–06\n\nWritten English\nABC Master Foundation Course • ChatterMelo Magical Reading Course\n\nSchool Syllabus\n"+school+"\n\nGrammar & Phonics\n"+grammar+note],
@@ -19,6 +16,9 @@ const info={
   faq:["FAQs","Who are these classes for?\nMost classes are for ages 3–10, with selected programmes for ages 11–14.\n\nAre classes online?\nMost classes are online."]
 };
 info.why=["Why TK Teacher?","Phonics builds a foundation for independent reading. Games, songs and stories help children practise all four skills. TK Teacher’s own workbooks support the school syllabus, and assessments and certificates recognise each child’s progress."];
+const spoken="One of our Spoken English courses.\n\nUse the WhatsApp button to ask about dates and fees.";
+info.brave=["Brave Voices",spoken];
+for(let n=1;n<7;n++)info["level"+n]=["Spoken English Level "+n,spoken];
 info.parents=info.faq;
 info.voices=["දෙමාපියන්ගේ අදහස්","දෙමාපියන්ගේ වීඩියෝ ළඟදීම මෙතැනට එකතු කරනවා."];
 const box=document.querySelector('dialog');
