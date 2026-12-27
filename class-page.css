@@ -108,3 +108,32 @@
 .cp-courses .cp-title em{paint-order:stroke fill;-webkit-text-stroke:1.15cqw #12376c}
 @media(min-aspect-ratio:6/5) and (min-width:741px){.cp-courses .cp-ribbon{height:7.4cqw;min-height:0;padding:.22cqw .95cqw}.cp-courses .cp-ribbon img{width:7.5cqw;height:6.6cqw}.cp-courses .cp-panel-body{inset:6.1cqw 0 0}.cp-school .cp-content{translate:0 -1.5cqw}}
 @media(max-aspect-ratio:6/5),(max-width:740px){.cp-courses .cp-title em{-webkit-text-stroke:1.65cqw #12376c}.cp-courses .cp-ribbon{height:13cqw;min-height:0;padding:.35cqw 1cqw}.cp-courses .cp-ribbon img{height:11.1cqw;width:12cqw}.cp-courses .cp-panel-body{inset:11.2cqw 0 0}}
+
+/* Grade schedules are visible on every class card, with full details on click. */
+.cp-school .cp-panel{height:38cqw}
+.cp-school .cp-grammar .cp-ribbon{font-size:3.3cqw;letter-spacing:-.055em}
+.cp-school .cp-grammar .cp-ribbon img{flex:none}
+.cp-school .cp-grade-list{width:60.7%}
+.cp-school .cp-child{width:39%;object-position:bottom left}
+.cp-school .cp-grade{font-size:2.16cqw;line-height:1.04;padding:.32cqw .60cqw .32cqw .95cqw}
+.cp-grade-label{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:.14cqw}
+.cp-grade-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:.42cqw;font-weight:700}
+.cp-grade .cp-new-module{font-size:.96cqw;color:#d0146d;letter-spacing:0;white-space:nowrap}
+.cp-class-time{display:flex;flex-wrap:wrap;gap:0 .18em;font-size:1.19cqw;font-weight:600;color:#23548a;line-height:1.12;letter-spacing:0}
+.cp-class-time span{white-space:nowrap}
+.cp-joint{font-size:.88cqw;font-weight:600;color:#7542a0;letter-spacing:0;line-height:1.1;white-space:nowrap}
+.cp-school .cp-grade .cp-view{flex:none;font-size:1.32cqw;padding:.64cqw .84cqw}
+@media(max-aspect-ratio:6/5),(max-width:740px){
+  .cp-school .cp-panel{height:max(89cqw,425px)}
+  .cp-school .cp-grammar .cp-ribbon{font-size:5.65cqw}
+  .cp-school .cp-grade-list{width:65%;inset:2cqw 1.8cqw 3cqw auto;gap:1.15cqw}
+  .cp-school .cp-child{width:35%;left:0}
+  .cp-school .cp-grade{font-size:clamp(16px,4.65cqw,30px);padding:1cqw 1.1cqw;min-height:58px;gap:.5cqw;border-radius:5.5cqw}
+  .cp-grade-label{gap:1.5px}
+  .cp-grade-heading{gap:1px 3px}
+  .cp-grade .cp-new-module{font-size:clamp(10px,2.45cqw,15px)}
+  .cp-class-time{font-size:clamp(11px,2.75cqw,17px);gap:0 .16em}
+  .cp-joint{font-size:clamp(9px,2.35cqw,14px);white-space:normal}
+  .cp-school .cp-grade .cp-view{font-size:clamp(10px,3.1cqw,17px);padding:1.55cqw .8cqw}
+}
+@media(max-width:400px){.cp-school .cp-panel{height:455px}.cp-school .cp-grade-list{width:67%}.cp-school .cp-child{width:32%}.cp-grade-heading{gap:0 3px}.cp-school .cp-grade .cp-view{font-size:10px}.cp-class-time{font-size:10.5px}}

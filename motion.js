@@ -2,7 +2,7 @@
 // Class schedules and popup text
 const school="Grades 1 & 2 together • Thursday 6:30–7:30 PM\nGrade 3 • Wednesday 4:30–6:00 PM\nGrade 4 • Wednesday 6:00–7:30 PM\nGrade 5 • Wednesday 7:30–9:00 PM";
 const grammar="Saturdays\nGrade 1 • 12:00–1:30 PM\nGrade 2 • 3:00–4:30 PM\nGrade 3 • 8:30–10:00 AM\nGrade 4 • 10:00–11:30 AM\nGrade 5 • 5:00–6:30 PM";
-const note="\n\nPreview schedule. Time zone to be confirmed.";
+const note="";
 const info={
   teacher:["කවුද මේ TK Teacher?","වසර 20ක ඉගැන්වීමේ අත්දැකීම් ඇති TK Teacher, දරුවාගේ වයසට සහ ඉගෙනීමේ මට්ටමට ගැළපෙන විදිහට පාඩම් සකස් කරනවා.\n\nඅකුරු සහ ශබ්ද හඳුනාගැනීමෙන් පටන්ගෙන, කතාන්දර, ගීත සහ ක්‍රීඩා හරහා ඇහුම්කන් දීම, කතා කිරීම, කියවීම සහ ලිවීම පුහුණු කරනවා."],
   abc:["ABC Master Foundation Course","One of our Written English courses.\n\nUse the WhatsApp button to ask about dates and fees."],
@@ -22,16 +22,16 @@ info.levels=["Spoken English • Levels 01–06","Six spoken English levels, fro
 for(let n=1;n<7;n++)info["level"+n]=["Spoken English Level "+n,spoken];
 info.parents=info.faq;
 info.voices=["දෙමාපියන්ගේ අදහස්","දෙමාපියන්ගේ වීඩියෝ ළඟදීම මෙතැනට එකතු කරනවා."];
-info.grammar1=["Grammar • Grade 1","Saturday 12:00–1:30 PM"+note];
-info.syllabus1=["Syllabus • Grade 1","New Module\n\nThursday 6:30–7:30 PM (Grades 1 & 2 together)"+note];
-info.grammar2=["Grammar • Grade 2","Saturday 3:00–4:30 PM"+note];
-info.syllabus2=["Syllabus • Grade 2","New Module\n\nThursday 6:30–7:30 PM (Grades 1 & 2 together)"+note];
-info.grammar3=["Grammar • Grade 3","Saturday 8:30–10:00 AM"+note];
-info.syllabus3=["Syllabus • Grade 3","Wednesday 4:30–6:00 PM"+note];
-info.grammar4=["Grammar • Grade 4","Saturday 10:00–11:30 AM"+note];
-info.syllabus4=["Syllabus • Grade 4","Wednesday 6:00–7:30 PM"+note];
-info.grammar5=["Grammar • Grade 5","Saturday 5:00–6:30 PM"+note];
-info.syllabus5=["Syllabus • Grade 5","Wednesday 7:30–9:00 PM"+note];
+info.grammar1=["Grammar & Phonics • Grade 1","Saturday 12:00–1:30 PM"+note];
+info.syllabus1=["School Syllabus • Grade 1","New Module\n\nThursday 6:30–7:30 PM (Grades 1 & 2 together)"+note];
+info.grammar2=["Grammar & Phonics • Grade 2","Saturday 3:00–4:30 PM"+note];
+info.syllabus2=["School Syllabus • Grade 2","New Module\n\nThursday 6:30–7:30 PM (Grades 1 & 2 together)"+note];
+info.grammar3=["Grammar & Phonics • Grade 3","Saturday 8:30–10:00 AM"+note];
+info.syllabus3=["School Syllabus • Grade 3","Wednesday 4:30–6:00 PM"+note];
+info.grammar4=["Grammar & Phonics • Grade 4","Saturday 10:00–11:30 AM"+note];
+info.syllabus4=["School Syllabus • Grade 4","Wednesday 6:00–7:30 PM"+note];
+info.grammar5=["Grammar & Phonics • Grade 5","Saturday 5:00–6:30 PM"+note];
+info.syllabus5=["School Syllabus • Grade 5","Wednesday 7:30–9:00 PM"+note];
 const box=document.querySelector('dialog');
 document.querySelectorAll('[data-info]').forEach(b=>b.onclick=()=>{
   const [title,copy]=info[b.dataset.info];
