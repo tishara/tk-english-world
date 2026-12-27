@@ -2,7 +2,7 @@
 .contact-page main {width:100%;--gutter:0px;container-type:inline-size;overflow:hidden;box-shadow:none}
 .contact-page {background:#05c7e6;color:#0b2568}
 .contact-page .contact-land {position:relative;isolation:isolate;overflow:hidden;background:#05c7e6 url("images/contact/garden.webp") center bottom/cover no-repeat;min-height:60cqw;padding:10.65cqw 0 5.8cqw;font:700 1.8cqw/1.35 Fredoka,Si,sans-serif;text-align:center;}
-.contact-header {position:absolute;inset:0 0 auto;height:9cqw;z-index:10;display:block;container-type:inline-size}
+.contact-header {position:absolute;inset:0 0 auto;height:9cqw;z-index:10;display:block;container-type:inline-size;scale:none;transform:none;padding:0;margin:0;}
 .contact-header .skybar {top:2.03cqw;height:6.47cqw;left:10%;right:7.6%;padding:0 1.15% .3% 18.5%;font:700 1.72cqw/1 Fredoka,Si,sans-serif;color:#051945;letter-spacing:-.039em}
 .contact-header .skybar a{color:inherit;text-decoration:none}
 .contact-header #nav-wa{color:#fff;gap:.55cqw;background:linear-gradient(#3fdc7b,#12a84f);box-shadow:inset 0 .18cqw .28cqw #ffffff8c,0 .25cqw #0b7a38,0 .6cqw .65cqw #084c923d;text-shadow:0 .1cqw .1cqw #06502a80}
@@ -11,9 +11,9 @@
 .contact-art {position:relative;min-width:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;overflow:visible;min-height:46cqw}
 #contact-title {position:relative;z-index:3;font:700 5.7cqw/1.22 Si,sans-serif;letter-spacing:-.045em;color:#0b2a72;paint-order:stroke fill;-webkit-text-stroke:.7cqw white;text-shadow:none;filter:drop-shadow(0 .34cqw .26cqw #07397e55);margin:.6cqw auto 0}
 #contact-title b {font-family:Fredoka,sans-serif}
-.contact-characters {position:absolute;left:-4.6cqw;right:-.2cqw;bottom:-3.7cqw;height:36.4cqw;pointer-events:none}
-.contact-unicorn {position:absolute;left:0;bottom:1.3cqw;width:83%;height:100%;object-fit:contain;object-position:left bottom;filter:drop-shadow(0 .5cqw .38cqw #174e5d34);transform-origin:45% 70%;animation:contact-hover 5.8s ease-in-out infinite}
-.contact-boy {position:absolute;right:0;bottom:0;width:35%;height:88%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 .4cqw .28cqw #174e5d38);transform-origin:50% 100%;animation:contact-boy-sway 5.4s ease-in-out infinite}
+.contact-characters {position:absolute;left:-2.5cqw;right:-4cqw;bottom:-3.7cqw;height:42cqw;pointer-events:none}
+.contact-unicorn {position:absolute;left:0;bottom:1.3cqw;width:100%;height:100%;object-fit:contain;object-position:left bottom;filter:drop-shadow(0 .5cqw .38cqw #174e5d34);transform-origin:45% 70%;animation:contact-hover 5.8s ease-in-out infinite}
+.contact-boy {position:absolute;right:1cqw;bottom:0;width:43%;height:95%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 .4cqw .28cqw #174e5d38);transform-origin:50% 100%;animation:contact-boy-sway 5.4s ease-in-out infinite}
 .contact-card {position:relative;border:.55cqw solid #fff;border-radius:4.5cqw;background:linear-gradient(140deg,#fff 5%,#faf8ff 64%,#f0edff);box-shadow:inset 0 0 1.4cqw #c9bbf399,0 .55cqw #cbe6f4,0 .9cqw 1.45cqw #00548353;padding:4.4cqw 2.1cqw 2.2cqw;margin-top:1.2cqw;min-width:0}
 #form-title {position:absolute;top:0;left:50%;transform:translate(-50%,-48%);white-space:nowrap;z-index:2;margin:0;font:700 3.65cqw/1 Fredoka,sans-serif;color:white;letter-spacing:-.035em;-webkit-text-stroke:0;text-shadow:0 .15cqw .2cqw #052960;filter:drop-shadow(0 .25cqw .25cqw #18518d45)}
 #form-title span {display:block;border:.38cqw solid #ffe654;border-radius:2.6cqw;padding:.8cqw 1.6cqw;background:linear-gradient(#208cf6,#0758c8 56%,#064ab2);box-shadow:inset 0 .16cqw .2cqw #fff7,0 .23cqw #e4a81c}
@@ -35,7 +35,7 @@
 .contact-fly{position:absolute;z-index:1;width:5.4cqw;pointer-events:none;perspective:160px}
 .contact-fly img{width:100%;animation:contact-wing .36s alternate infinite ease-in-out;filter:drop-shadow(0 .2cqw .15cqw #4c356f50)}
 .contact-fly-left{left:2%;top:31%;animation:contact-flight 12s ease-in-out infinite}
-.contact-fly-right{right:1%;top:34%;animation:contact-flight 13s ease-in-out infinite reverse;animation-delay:-4s;filter:hue-rotate(50deg)}
+.contact-fly-right{right:1%;top:34%;animation:contact-flight 13s ease-in-out infinite reverse;animation-delay:-4s;filter:hue-rotate(-75deg)}
 .contact-page footer{margin-inline:0}
 @keyframes contact-hover{0%,100%{transform:translateY(0) rotate(-.5deg)}50%{transform:translateY(-1cqw) rotate(.5deg)}}
 @keyframes contact-boy-sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.8deg)}}

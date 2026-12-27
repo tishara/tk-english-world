@@ -44,6 +44,8 @@
   }
   function scrollName() {
     if (!isHome) return pageRoute[route] || 'Home';
+    // The classroom is layered underneath the pinned hero and is inert until revealed.
+    if (scrollY < 3 || document.getElementById('about')?.inert) return 'Home';
     const threshold = innerHeight * .37;
     // The classroom is revealed after the pinned hero. Keep Home selected until the classroom arrives.
     const candidates = [['about','About'],['explore-classes','Classes'],['classes','Classes'],['updates','Classes'],['results','Results & Gallery'],['contact','Contact Us']];
