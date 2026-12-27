@@ -67,9 +67,11 @@ html{scroll-behavior:auto}
 .butterfly div{position:absolute;inset:0;display:flex}
 .butterfly i{width:50%;background:url(images/adventure/wings.webp) left center/200% 100%;transform-origin:right;animation:wing .32s ease-in-out infinite alternate}
 .butterfly i+i{background-position:right;transform-origin:left}
-/* On wide screens the butterflies are part of the scene video, so they pass behind the unicorn and the girl.
+/* The big butterfly stays at the point of its bubble. On wide screens the small ones are part of the scene video, so they pass behind the unicorn and the girl.
    Phones crop that part of the sky, so two of them fly above the scene there. */
-.world .butterfly{display:none}
+.world .butterfly:not(.monarch){display:none}
+.monarch{left:45.5%;top:36.6%;width:6.1%;filter:drop-shadow(0 .2cqw .2cqw #16357350);animation:hover 4.6s ease-in-out infinite}
+.monarch i{animation-duration:.42s}
 .rose{filter:hue-rotate(-67deg);animation:hover 7s ease-in-out infinite}
 .gold{animation:hover 5.2s ease-in-out infinite}
 @keyframes hover{0%,100%{transform:none}30%{transform:translate(4%,-14%) rotate(4deg)}65%{transform:translate(-5%,9%) rotate(-5deg)}}
@@ -119,7 +121,7 @@ html{scroll-behavior:auto}
  .primer3d{left:68%;width:28%;bottom:3%;transform:rotate(-6deg) perspective(60cqw) rotateX(23deg)}
  .pages>div{font-size:7cqw}.pages small{font-size:2.25cqw}
  .scene{inset:auto auto 0 -97%;width:250.7%;height:auto;aspect-ratio:21/9;mask-image:linear-gradient(transparent,#000 16%)}
- .butterfly{width:8%}.world .butterfly{display:block}.rose{left:80%;top:46%}.gold{left:9%;top:44%}
+ .butterfly{width:8%}.world .butterfly:nth-child(n){display:block}.monarch{width:12%;left:3.5%;top:auto;bottom:28.5%}.rose{left:80%;top:46%}.gold{left:9%;top:44%}
  .cloud{width:45%}
  .mist .cloud{width:115%}.mist .cloud:nth-child(n){top:20%}.mist .cloud:nth-child(n+4){top:auto;bottom:20%}
 }
