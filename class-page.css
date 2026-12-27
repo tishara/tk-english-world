@@ -144,3 +144,19 @@
   .cp-school .cp-content{translate:none}
 }
 @media(max-aspect-ratio:6/5),(max-width:740px){.cp-school{padding-top:26cqw}}
+
+/* A full-width wave blends the classroom landscape into the courses sky without a straight seam. */
+.cp-courses{
+  --cp-join:clamp(32px,4.2cqw,78px);
+  margin-top:calc(-1 * var(--cp-join));
+  padding-top:calc(clamp(55px,8svh,110px) + var(--cp-join));
+  min-height:calc(100svh + var(--cp-join));
+  -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1000' height='40' viewBox='0 0 1000 40' preserveAspectRatio='none'%3E%3Cpath d='M0 20Q120 5 250 22T510 19T760 18T1000 12V40H0Z' fill='%23000'/%3E%3C/svg%3E"),linear-gradient(#000,#000);
+  mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1000' height='40' viewBox='0 0 1000 40' preserveAspectRatio='none'%3E%3Cpath d='M0 20Q120 5 250 22T510 19T760 18T1000 12V40H0Z' fill='%23000'/%3E%3C/svg%3E"),linear-gradient(#000,#000);
+  -webkit-mask-position:top,bottom;mask-position:top,bottom;
+  -webkit-mask-size:100% var(--cp-join),100% calc(100% - var(--cp-join) + 1px);
+  mask-size:100% var(--cp-join),100% calc(100% - var(--cp-join) + 1px);
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+}
+.cp-section-wave{position:absolute;top:0;left:0;width:100%;height:var(--cp-join);display:block;pointer-events:none;z-index:1}
+@media(max-aspect-ratio:6/5),(max-width:740px){.cp-courses{--cp-join:clamp(22px,6cqw,42px);padding-top:calc(8cqw + var(--cp-join));min-height:auto}}
