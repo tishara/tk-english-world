@@ -1,7 +1,7 @@
 // The train drives along the painted bridge. All positions use the 1920 x 1080 scene.
 const X=0,Y=820,W=800,H=260
 // Centre line of the rails, from the screen edge to the ground hidden behind the ABC blocks.
-const rails=[[-330,889],[-150,897],[15,907],[150,916],[250,924],[350,934],[450,946],[550,959],[600,971],[650,984],[700,999],[745,1017],[800,1044],[870,1085],[960,1145],[1080,1230]]
+const rails=[[-330,885],[-150,893],[15,903],[150,912],[250,920],[350,930],[450,942],[550,955],[600,967],[650,980],[700,995],[745,1013],[800,1040],[870,1081],[960,1141],[1080,1226]]
 // Left edge and width of each vehicle in train.webp, engine first.
 const cars=[[355,243],[247,112],[130,121],[19,115]]
 const wheels=156,zoom=x=>.5+.16*Math.max(0,Math.min(1,x/745))
@@ -23,7 +23,7 @@ function curve(){
 export function runTrain(canvas,root){
  const c=canvas.getContext('2d'),line=curve(),total=line.at(-1)[2]
  const load=n=>{const i=new Image();i.src=root+n;return i}
- const train=load('train.webp'),mask=load('trackmask.webp')
+ const train=load('train.webp'),mask=load('trackmask.webp?v=5')
  let clock=6.4,last=0,frame=0,width=0
  function at(s){
   if(s<=0)return line[0]

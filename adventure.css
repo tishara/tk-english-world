@@ -7,12 +7,13 @@ html{scroll-behavior:auto}
 .running #__next{position:absolute;inset:0}
 #adventure{position:absolute;inset:0;overflow:hidden;pointer-events:auto;isolation:isolate;background:linear-gradient(#019af8,#0bb0fd 16%,#6dd4fd 46%,#c2edff);font:700 1.8cqw/1 Fredoka,Si,sans-serif;color:#051945}
 #adventure button{cursor:pointer;border:0;background:none;font:inherit;color:inherit;margin:0;padding:0}
-.artboard{position:absolute;top:50%;left:50%;width:min(100%,177.778svh);aspect-ratio:16/9;transform:translate(-50%,-50%);container-type:inline-size}
+.artboard{--slide:min(0px,calc(100vw - 185.6svh));position:absolute;top:50%;left:50%;width:min(100%,177.778svh);aspect-ratio:16/9;transform:translate(-50%,-50%);container-type:inline-size}
 .world,.mist{position:absolute;inset:0}
 .words{pointer-events:none}.words .skybar{pointer-events:auto}
 .edges{position:absolute;inset:0;width:100%;height:100%}
 .scene,.scene>*{position:absolute;inset:0;width:100%;height:100%}
-.scene{right:auto;width:131.25%}
+/* The scene slides left on narrower windows so the whole pencil stays in view. */
+.scene{right:auto;width:131.25%;left:var(--slide)}
 .scene.tall{mask-image:linear-gradient(transparent,#000 11%)}
 .scene video{opacity:0;transition:opacity .7s}
 .scene.live video{opacity:1}
@@ -43,10 +44,10 @@ html{scroll-behavior:auto}
 .choices a{flex:1}
 .bubbleAa,.blocks,.primer3d,.butterfly,.cloud{position:absolute}
 .primer3d:before,.blocks:before{content:"";position:absolute;left:28%;right:8%;background:radial-gradient(ellipse,#122400b8,transparent 70%);transform:rotate(-6deg)}
-#adventure .bubbleAa{left:41.1%;top:20%;width:10.6%;aspect-ratio:1.32;background:radial-gradient(white,#f1f6ff 73%,#bccdeb);border-radius:50%;font-size:2.17cqw;line-height:.95;filter:drop-shadow(0 .25cqw .22cqw #16357377);padding-bottom:.7cqw}
+#adventure .bubbleAa{left:40.2%;top:18.6%;width:12.7%;aspect-ratio:1.4;background:radial-gradient(white,#f1f6ff 73%,#bccdeb);border-radius:50%;font-size:2.17cqw;line-height:.95;filter:drop-shadow(0 .25cqw .22cqw #16357377);padding-bottom:.7cqw}
 .bubbleAa b{display:block;color:#eb0c17;font-size:4.1cqw;text-shadow:0 .16cqw #960000}
 .bubbleAa:after{content:"";position:absolute;right:23%;bottom:-20%;width:25%;height:30%;background:#edf4ff;clip-path:polygon(0 0,68% 0,100% 100%)}
-.blocks{display:flex;left:38.8%;bottom:4.5%;width:15%;transform:rotate(-4deg);perspective:48cqw}
+.blocks{display:flex;left:calc(38.8% + var(--slide));bottom:4.5%;width:15%;transform:rotate(-4deg);perspective:48cqw}
 .blocks:before,.primer3d:before{inset:auto -10% -25%;height:53%}
 .blocks button{width:33.33%;aspect-ratio:1;position:relative;transform-style:preserve-3d;--face:#ff292c;--rim:#ac0003}
 .blocks button+button{--face:#169cff;--rim:#00419b}
@@ -56,7 +57,7 @@ html{scroll-behavior:auto}
 .spin i{position:absolute;inset:0;display:grid;place-items:center;font:700 3.9cqw/1 Fredoka,sans-serif;color:var(--face);text-shadow:0 .12cqw var(--rim),0 .19cqw .18cqw #421b1780;background:linear-gradient(140deg,#fff,#ffebc9);border:.43cqw solid var(--face);border-radius:16%;box-shadow:inset 0 .18cqw .22cqw #58280170,0 .16cqw var(--rim),0 0 0 .07cqw #fffc;transform:translateZ(2.46cqw)}
 .spin i+i{transform:rotateY(-90deg) translateZ(2.46cqw);background:var(--rim);color:white}
 .spin i:last-child{transform:rotateX(90deg) translateZ(2.46cqw);background:linear-gradient(white,var(--face))}
-.primer3d{width:14.3%;bottom:5.8%;left:77.3%;aspect-ratio:1.92;transform:rotate(-6deg) perspective(26cqw) rotateX(28deg);transform-style:preserve-3d}
+.primer3d{width:14.3%;bottom:4.4%;left:84.3%;aspect-ratio:1.92;transform:rotate(-6deg) perspective(26cqw) rotateX(28deg);transform-style:preserve-3d}
 .pages{display:flex;position:absolute;inset:0;background:#184cbd;padding:.32cqw;border-radius:.65cqw;box-shadow:0 .25cqw #072663,0 .42cqw .38cqw #17250780}
 .pages>div{width:50%;background:linear-gradient(90deg,#fff0dd,#fffefa 67%,#dfc5a5);border-radius:18% 10% 0 0;box-shadow:0 .22cqw #d69965,0 .34cqw #fff3d8;display:grid;place-content:center;text-align:center;color:#0055ad;font-size:3.85cqw}
 .pages small{font-size:1.1cqw}
@@ -66,14 +67,12 @@ html{scroll-behavior:auto}
 .butterfly div{position:absolute;inset:0;display:flex}
 .butterfly i{width:50%;background:url(images/adventure/wings.webp) left center/200% 100%;transform-origin:right;animation:wing .32s ease-in-out infinite alternate}
 .butterfly i+i{background-position:right;transform-origin:left}
-.monarch{top:38%;left:45.4%;width:7.6%;animation:hover 5.2s ease-in-out infinite}
-.rose{top:19%;left:57.8%;width:3.8%;filter:hue-rotate(-67deg);animation:roam-rose 19s ease-in-out infinite}
-.gold{top:64%;left:46%;width:3.9%;animation:roam-gold 23s ease-in-out infinite}
-.monarch i{animation-duration:.46s}
+/* On wide screens the butterflies are part of the scene video, so they pass behind the unicorn and the girl.
+   Phones crop that part of the sky, so two of them fly above the scene there. */
+.world .butterfly{display:none}
+.rose{filter:hue-rotate(-67deg);animation:hover 7s ease-in-out infinite}
+.gold{animation:hover 5.2s ease-in-out infinite}
 @keyframes hover{0%,100%{transform:none}30%{transform:translate(4%,-14%) rotate(4deg)}65%{transform:translate(-5%,9%) rotate(-5deg)}}
-/* The small ones keep to open sky: one round the horn, one below the buttons and above the train. */
-@keyframes roam-rose{0%,100%{transform:rotate(24deg)}20%{transform:translate(48%,38%) rotate(38deg)}42%{transform:translate(8%,92%) rotate(4deg)}62%{transform:translate(-34%,34%) rotate(-18deg)}80%{transform:translate(-40%,-22%) rotate(12deg)}}
-@keyframes roam-gold{0%,100%{transform:rotate(-24deg)}10%{transform:translate(20%,60%) rotate(-40deg)}24%{transform:translate(-90%,170%) rotate(-62deg)}42%{transform:translate(-430%,185%) rotate(-50deg)}52%{transform:translate(-560%,165%) rotate(10deg)}66%{transform:translate(-330%,190%) rotate(48deg)}86%{transform:translate(20%,150%) rotate(34deg)}}
 .cloud{background:url(images/adventure/cloud.webp) center/contain no-repeat;aspect-ratio:1.65;width:19%}
 .mist{visibility:hidden;pointer-events:none;background:linear-gradient(transparent 5%,#fff 34% 65%,transparent 95%);height:250%;top:-75%}
 .mist .cloud{width:70%;left:-20%;top:0}
@@ -88,8 +87,8 @@ html{scroll-behavior:auto}
 @media(min-aspect-ratio:16/9){
  .world .artboard,.copyboard{left:0;transform:translateY(-50%)}
 }
-@media(max-aspect-ratio:16/9){
- .artboard{top:auto;bottom:0;transform:translateX(-50%)}
+@media not all and (min-aspect-ratio:16/9){
+ .artboard{--slide:-4.4vw;top:auto;bottom:0;transform:translateX(-50%)}
  .skybar{top:calc(3.6% - (100svh - 56.25vw)*.78)}
 }
 @media(max-aspect-ratio:6/5),(max-width:700px) and (orientation:portrait){
@@ -111,7 +110,7 @@ html{scroll-behavior:auto}
  .message p{font-size:4.22cqw;margin:3cqw 0}
  .choices{margin:auto;font-size:4cqw}
  .choices a{height:10cqw}
- #adventure .bubbleAa{top:auto;bottom:37%;left:2.5%;width:19%;font-size:4cqw}
+ #adventure .bubbleAa{top:auto;bottom:37%;left:2%;width:23%;font-size:4cqw}
  .bubbleAa b{font-size:7cqw}
  .blocks{left:5%;width:34%;bottom:4%;perspective:95cqw}
  .spin i{font-size:8cqw;border-width:1cqw;transform:translateZ(5.6cqw)}
@@ -119,8 +118,8 @@ html{scroll-behavior:auto}
  .spin i:last-child{transform:rotateX(90deg) translateZ(5.6cqw)}
  .primer3d{left:68%;width:28%;bottom:3%;transform:rotate(-6deg) perspective(60cqw) rotateX(23deg)}
  .pages>div{font-size:7cqw}.pages small{font-size:2.25cqw}
- .scene{inset:auto auto 0 -90%;width:250.7%;height:auto;aspect-ratio:21/9;mask-image:linear-gradient(transparent,#000 16%)}
- .butterfly{width:8%}.monarch{width:13%;left:27%;top:50%}.rose{left:80%;top:47%}.gold{left:9%;top:45%;animation-name:hover}
+ .scene{inset:auto auto 0 -97%;width:250.7%;height:auto;aspect-ratio:21/9;mask-image:linear-gradient(transparent,#000 16%)}
+ .butterfly{width:8%}.world .butterfly{display:block}.rose{left:80%;top:46%}.gold{left:9%;top:44%}
  .cloud{width:45%}
  .mist .cloud{width:115%}.mist .cloud:nth-child(n){top:20%}.mist .cloud:nth-child(n+4){top:auto;bottom:20%}
 }

@@ -44,8 +44,8 @@ function Primer(){
 function Scene(){
  // The loop opens and closes on the still, so the picture is complete before the video arrives.
  return <div className="scene">
-  <img src={root+'scene.webp?v=3'} fetchPriority="high" alt="A girl hugs a white unicorn with a rainbow mane and a spread wing, while a boy flies past on a red pencil"/>
-  <video src={root+'scene.mp4?v=3'} muted loop playsInline preload="auto" aria-hidden="true" tabIndex="-1"/>
+  <img src={root+'scene.webp?v=4'} fetchPriority="high" alt="A girl hugs a white unicorn with a rainbow mane and a spread wing, while a boy flies past on a red pencil"/>
+  <video src={root+'scene.mp4?v=4'} muted loop playsInline preload="auto" aria-hidden="true" tabIndex="-1"/>
   <canvas className="track" aria-hidden="true"/>
  </div>
 }
@@ -60,7 +60,7 @@ export default function Adventure(){
      <Scene/>
      <button aria-label="Say B for Butterfly" className="bubbleAa" onClick={()=>say('B for Butterfly')}><b>Bb</b>Butterfly</button>
      <Letters/><Primer/>
-     <Butterfly name="monarch"/><Butterfly name="rose"/><Butterfly name="gold"/>
+     <Butterfly name="rose"/><Butterfly name="gold"/>
     </div>
    </div>
    <div className="artboard words copyboard"><Title/></div>

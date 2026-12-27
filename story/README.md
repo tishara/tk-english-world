@@ -19,3 +19,5 @@ Commit index.html and the matching _next/static output at the repository root wi
 - export.mjs assembles the final homepage. Direct edits to the generated index.html are overwritten by the build.
 
 Check desktop, portrait and reduced motion after changes. Scroll both directions, try the Butterfly bubble and all three letters with an English speech voice installed, then check Meet TK Teacher, Read More and the mobile menu.
+
+The large, pink and small butterflies on wide screens are part of `images/adventure/scene.mp4`, so they can pass behind the unicorn and the girl. Phones show two extra ones from the page itself.
