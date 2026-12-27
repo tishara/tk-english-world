@@ -137,3 +137,10 @@
   .cp-school .cp-grade .cp-view{font-size:clamp(10px,3.1cqw,17px);padding:1.55cqw .8cqw}
 }
 @media(max-width:400px){.cp-school .cp-panel{height:455px}.cp-school .cp-grade-list{width:67%}.cp-school .cp-child{width:32%}.cp-grade-heading{gap:0 3px}.cp-school .cp-grade .cp-view{font-size:10px}.cp-class-time{font-size:10.5px}}
+
+/* Reserve breathing room below the shared navigation, including the logo and floating unicorn. */
+@media(min-aspect-ratio:6/5) and (min-width:741px){
+  .cp-school{padding-top:max(150px,20svh,min(14cqw,24svh))}
+  .cp-school .cp-content{translate:none}
+}
+@media(max-aspect-ratio:6/5),(max-width:740px){.cp-school{padding-top:26cqw}}
