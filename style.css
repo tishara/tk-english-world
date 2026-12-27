@@ -994,7 +994,7 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
 #classes h2 img {display:block;width:100%;height:auto;filter:drop-shadow(0 .5cqw .6cqw #7a4b0050)}
 /* Five cards show at a time; the rest slide in sideways. The padding leaves room for heads and shadows. */
 .course-row {position:relative;width:92cqw;margin:-1.4cqw auto 0}
-.courses {display:flex;gap:.85cqw;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 .6cqw;scrollbar-width:none;margin:0 -.6cqw;padding:3.5cqw .6cqw 2cqw}
+.courses {display:flex;gap:.85cqw;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 .8cqw;scrollbar-width:none;margin:0 -.8cqw;padding:3.5cqw .8cqw 2.6cqw;margin-bottom:-.6cqw;--fade:#0000,#0003 .2cqw,#000a .5cqw,#000 .8cqw;-webkit-mask:linear-gradient(90deg,var(--fade),#000 50%,#0000 50%),linear-gradient(270deg,var(--fade),#000 50%,#0000 50%);mask:linear-gradient(90deg,var(--fade),#000 50%,#0000 50%),linear-gradient(270deg,var(--fade),#000 50%,#0000 50%)}
 .courses::-webkit-scrollbar {display:none}
 .courses.held {scroll-snap-type:none;cursor:grabbing}
 .courses.held .learn {pointer-events:none}
@@ -1042,7 +1042,7 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
   #classes {height:auto;padding:6cqw 0 21cqw;background-size:100% 26cqw,auto 100%;background-position:top,28% top}
   #classes h2 {width:86cqw}
   .course-row {width:100%;margin-top:2cqw}
-  .courses {gap:3.5cqw;margin:0;padding:7cqw 5cqw 5cqw;scroll-padding:0 5cqw}
+  .courses {gap:3.5cqw;margin:0;padding:7cqw 5cqw 5cqw;scroll-padding:0 5cqw;-webkit-mask:none;mask:none}
   .courses .learn {flex-basis:41cqw}
   .course-nav {width:10.5cqw;height:10.5cqw}
   .course-nav.earlier {left:1.5cqw}.course-nav.later {right:1.5cqw}
