@@ -16,8 +16,8 @@ html{scroll-behavior:auto}
 .scene.tall{mask-image:linear-gradient(transparent,#000 11%)}
 .scene video{opacity:0;transition:opacity .7s}
 .scene.live video{opacity:1}
-.scene .track{inset:auto;left:0;top:75.926%;width:31.746%;height:24.074%}
-.skybar{position:absolute;top:5.2%;left:10%;right:7.6%;height:11.5%;border-radius:10cqw;background:linear-gradient(#fff,#e0efff 12%,#eaf5ff 90%,#b5d6f1);box-shadow:0 .65cqw 1cqw #00528055;display:flex;align-items:center;justify-content:space-between;padding:0 1.15% .3% 18.5%;font-size:1.72cqw;letter-spacing:-.039em}
+.scene .track{inset:auto;left:0;top:78.886%;width:31.746%;height:24.074%}
+.skybar{position:absolute;top:3.6%;left:10%;right:7.6%;height:11.5%;border-radius:10cqw;background:linear-gradient(#fff,#e0efff 12%,#eaf5ff 90%,#b5d6f1);box-shadow:0 .65cqw 1cqw #00528055;display:flex;align-items:center;justify-content:space-between;padding:0 1.15% .3% 18.5%;font-size:1.72cqw;letter-spacing:-.039em}
 .skybar:before{content:"";position:absolute;left:18%;bottom:0;width:59.6%;height:23%;background:repeating-linear-gradient(90deg,#3472ad99 0 .19cqw,transparent .19cqw 4.6cqw),repeating-linear-gradient(90deg,#3472ad99 0 .14cqw,transparent .14cqw .92cqw) left bottom/100% 57% no-repeat}
 #adventure a{color:inherit;text-decoration:none}
 .brand{position:absolute;left:-2%;top:-18%;width:18.4%;filter:drop-shadow(0 .32cqw .27cqw #00429155)}
@@ -41,9 +41,8 @@ html{scroll-behavior:auto}
 .message p{margin:1.65cqw 0 1.9cqw;line-height:1.4;font-size:2cqw;letter-spacing:-.035em;white-space:nowrap}
 .choices{display:flex;gap:2.3%;width:92%;font-size:1.85cqw;letter-spacing:-.035em;pointer-events:auto}
 .choices a{flex:1}
-.bubbleAa,.blocks,.primer3d,.butterfly,.cloud,#adventure .fruit{position:absolute}
+.bubbleAa,.blocks,.primer3d,.butterfly,.cloud{position:absolute}
 .primer3d:before,.blocks:before{content:"";position:absolute;left:28%;right:8%;background:radial-gradient(ellipse,#122400b8,transparent 70%);transform:rotate(-6deg)}
-#adventure .fruit{inset:33% auto auto 36.4%;width:6.2%;height:16%;border-radius:50%}
 #adventure .bubbleAa{left:41.1%;top:20%;width:10.6%;aspect-ratio:1.32;background:radial-gradient(white,#f1f6ff 73%,#bccdeb);border-radius:50%;font-size:2.17cqw;line-height:.95;filter:drop-shadow(0 .25cqw .22cqw #16357377);padding-bottom:.7cqw}
 .bubbleAa b{display:block;color:#eb0c17;font-size:4.1cqw;text-shadow:0 .16cqw #960000}
 .bubbleAa:after{content:"";position:absolute;right:23%;bottom:-20%;width:25%;height:30%;background:#edf4ff;clip-path:polygon(0 0,68% 0,100% 100%)}
@@ -62,13 +61,19 @@ html{scroll-behavior:auto}
 .pages>div{width:50%;background:linear-gradient(90deg,#fff0dd,#fffefa 67%,#dfc5a5);border-radius:18% 10% 0 0;box-shadow:0 .22cqw #d69965,0 .34cqw #fff3d8;display:grid;place-content:center;text-align:center;color:#0055ad;font-size:3.85cqw}
 .pages small{font-size:1.1cqw}
 .pages>div+div{background:linear-gradient(90deg,#dfc5a5,#fffefa 30%,#fff0dd)}
-.pages img{width:80%;margin:auto}
+.pages img{width:68%;margin:auto}
 .butterfly{width:4.4%;aspect-ratio:1.35;pointer-events:none}
 .butterfly div{position:absolute;inset:0;display:flex}
 .butterfly i{width:50%;background:url(images/adventure/wings.webp) left center/200% 100%;transform-origin:right;animation:wing .32s ease-in-out infinite alternate}
 .butterfly i+i{background-position:right;transform-origin:left}
-.rose{top:22%;left:55.6%;filter:hue-rotate(-67deg);rotate:24deg}
-.gold{top:64%;left:46%;rotate:-24deg}
+.monarch{top:38%;left:45.4%;width:7.6%;animation:hover 5.2s ease-in-out infinite}
+.rose{top:19%;left:57.8%;width:3.8%;filter:hue-rotate(-67deg);animation:roam-rose 19s ease-in-out infinite}
+.gold{top:64%;left:46%;width:3.9%;animation:roam-gold 23s ease-in-out infinite}
+.monarch i{animation-duration:.46s}
+@keyframes hover{0%,100%{transform:none}30%{transform:translate(4%,-14%) rotate(4deg)}65%{transform:translate(-5%,9%) rotate(-5deg)}}
+/* The small ones keep to open sky: one round the horn, one below the buttons and above the train. */
+@keyframes roam-rose{0%,100%{transform:rotate(24deg)}20%{transform:translate(48%,38%) rotate(38deg)}42%{transform:translate(8%,92%) rotate(4deg)}62%{transform:translate(-34%,34%) rotate(-18deg)}80%{transform:translate(-40%,-22%) rotate(12deg)}}
+@keyframes roam-gold{0%,100%{transform:rotate(-24deg)}10%{transform:translate(20%,60%) rotate(-40deg)}24%{transform:translate(-90%,170%) rotate(-62deg)}42%{transform:translate(-430%,185%) rotate(-50deg)}52%{transform:translate(-560%,165%) rotate(10deg)}66%{transform:translate(-330%,190%) rotate(48deg)}86%{transform:translate(20%,150%) rotate(34deg)}}
 .cloud{background:url(images/adventure/cloud.webp) center/contain no-repeat;aspect-ratio:1.65;width:19%}
 .mist{visibility:hidden;pointer-events:none;background:linear-gradient(transparent 5%,#fff 34% 65%,transparent 95%);height:250%;top:-75%}
 .mist .cloud{width:70%;left:-20%;top:0}
@@ -85,7 +90,7 @@ html{scroll-behavior:auto}
 }
 @media(max-aspect-ratio:16/9){
  .artboard{top:auto;bottom:0;transform:translateX(-50%)}
- .skybar{top:calc(5.2% - (100svh - 56.25vw)*.78)}
+ .skybar{top:calc(3.6% - (100svh - 56.25vw)*.78)}
 }
 @media(max-aspect-ratio:6/5),(max-width:700px) and (orientation:portrait){
  #__next{height:max(100svh,167vw)}
@@ -115,7 +120,7 @@ html{scroll-behavior:auto}
  .primer3d{left:68%;width:28%;bottom:3%;transform:rotate(-6deg) perspective(60cqw) rotateX(23deg)}
  .pages>div{font-size:7cqw}.pages small{font-size:2.25cqw}
  .scene{inset:auto auto 0 -90%;width:250.7%;height:auto;aspect-ratio:21/9;mask-image:linear-gradient(transparent,#000 16%)}
- .butterfly{width:8%}.rose{left:82%;top:16%}.gold{left:6%;top:68%}
+ .butterfly{width:8%}.monarch{width:13%;left:27%;top:50%}.rose{left:80%;top:47%}.gold{left:9%;top:45%;animation-name:hover}
  .cloud{width:45%}
  .mist .cloud{width:115%}.mist .cloud:nth-child(n){top:20%}.mist .cloud:nth-child(n+4){top:auto;bottom:20%}
 }

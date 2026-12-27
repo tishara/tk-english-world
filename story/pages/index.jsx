@@ -37,17 +37,16 @@ function Butterfly({name}){
  return <div aria-hidden="true" className={'butterfly '+name}><div><i/><i/></div></div>
 }
 function Primer(){
- return <div className="primer3d" role="img" aria-label="Picture book, B for butterfly">
-  <div className="pages"><div><b>Bb</b><small>Butterfly</small></div><div><img src={root+'wings.webp'} alt=""/></div></div>
+ return <div className="primer3d" role="img" aria-label="Picture book, A for apple">
+  <div className="pages"><div><b>Aa</b><small>Apple</small></div><div><img src={root+'apple.webp'} alt=""/></div></div>
  </div>
 }
 function Scene(){
  // The loop opens and closes on the still, so the picture is complete before the video arrives.
  return <div className="scene">
-  <img src={root+'scene.webp?v=2'} fetchPriority="high" alt="A waving girl rides a baby elephant that balances an apple, while a boy flies past on a red pencil"/>
-  <video src={root+'scene.mp4?v=2'} muted loop playsInline preload="auto" aria-hidden="true" tabIndex="-1"/>
+  <img src={root+'scene.webp?v=3'} fetchPriority="high" alt="A girl hugs a white unicorn with a rainbow mane and a spread wing, while a boy flies past on a red pencil"/>
+  <video src={root+'scene.mp4?v=3'} muted loop playsInline preload="auto" aria-hidden="true" tabIndex="-1"/>
   <canvas className="track" aria-hidden="true"/>
-  <button className="fruit" aria-label="A for Apple" onClick={()=>say('A for apple')}/>
  </div>
 }
 export default function Adventure(){
@@ -59,9 +58,9 @@ export default function Adventure(){
     <canvas className="edges" aria-hidden="true"/>
     <div className="artboard">
      <Scene/>
-     <button aria-label="Say A for Apple" className="bubbleAa" onClick={()=>say('A for Apple')}><b>Aa</b>Apple</button>
+     <button aria-label="Say B for Butterfly" className="bubbleAa" onClick={()=>say('B for Butterfly')}><b>Bb</b>Butterfly</button>
      <Letters/><Primer/>
-     <Butterfly name="rose"/><Butterfly name="gold"/>
+     <Butterfly name="monarch"/><Butterfly name="rose"/><Butterfly name="gold"/>
     </div>
    </div>
    <div className="artboard words copyboard"><Title/></div>
