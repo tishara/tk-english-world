@@ -592,7 +592,7 @@ dialog{font-family:system-ui,Si,sans-serif}
 .show:before {content:"▶";color:white;background:linear-gradient(#ff3342,#e40026);box-shadow:0 .25cqw .23cqw #77201c66;display:grid;place-items:center;width:4.72cqw;height:4.72cqw;font-size:2.2cqw;border-radius:50%}
 .mint {background:linear-gradient(#beffcc,#6df699)}
 #contact {line-height:0;font-size:0;height:47cqw;margin-top:-7.75cqw;background:#76d8ff;clip-path:url(#clouds);z-index:2}
-#contact:before {content:"";position:absolute;inset:0;background:url(images/garden-sky.webp) center/100% 100% no-repeat;transform:scaleX(-1)}
+#contact:before {content:"";position:absolute;inset:0;background:url(images/garden-clear.webp) center/100% 100% no-repeat;transform:scaleX(-1)}
 .invite {position:absolute;left:4%;width:47%;top:23%}
 #contact h2 {
   font:700 6.65cqw/1.32 Si,sans-serif;
@@ -607,11 +607,6 @@ dialog{font-family:system-ui,Si,sans-serif}
   -webkit-text-stroke:0;
 }
 #contact .btn svg {width:2.6cqw;height:2.6cqw;flex:none}
-.schoolkid {position:absolute;bottom:0;right:4%;width:44%;aspect-ratio:1;transform-origin:50% 100%;animation:cheerPose 3.4s ease-in-out infinite alternate}
-.schoolkid .mascot {width:100%;filter:url(#cutout) drop-shadow(0 .45cqw .55cqw #03529845)}
-.schoolkid .shirtprint {width:26%;position:absolute;top:68.6%;left:41%;transform:rotate(4deg);opacity:.97}
-.bolts {position:absolute;width:8%;right:4%;top:19%;filter:drop-shadow(0 .3cqw #ed960f);animation:soar 1.6s ease-in-out infinite alternate}
-@keyframes cheerPose {from{transform:rotate(-1deg)}to{transform:rotate(1deg)}}
 footer {display:grid;grid-template-columns:30% 32% 38%;align-items:start;z-index:3;background:linear-gradient(#063caa,#03154e);color:white;text-align:left;padding:2.25cqw 3.9cqw 2.75cqw;font-size:2.22cqw;line-height:1.32;border-radius:0 0 5cqw 5cqw}
 .footwave {overflow:hidden;bottom:calc(100% - .4cqw);width:100%;height:4.04cqw}
 footer>a {width:75%;margin-left:5%;margin-top:-1.7cqw}
@@ -811,11 +806,9 @@ main {
 #skills { margin-inline:var(--gutter) }
 #rider { width:39cqw }
 .tiny-main { padding-inline:calc(5cqw + var(--gutter)) }
-.stage, #contact .invite, #contact .schoolkid { position:absolute }
+.stage, #contact .invite { position:absolute }
 .stage { inset:0 var(--gutter) }
 #contact .invite { left:calc(var(--gutter) + 4cqw); width:47cqw }
-#contact .schoolkid { right:calc(var(--gutter) + 4cqw); width:44cqw }
-#contact .bolts { right:calc(var(--gutter) + 4cqw); width:8cqw }
 footer { padding-inline:calc(3.9cqw + var(--gutter)); border-radius:0 }
 @media(max-width:700px) {
   #home .reading { width:98cqw }
@@ -829,7 +822,7 @@ main { --content-scale: .9 }
 header, .intro, .reading, .portrait, .bio, .scooters, .cheers, .parent-text,
 #skills .lesson, #rider .act, #flyer .act,
 .tiny-main > *,
-#results h2, .stage, .invite, .schoolkid, .bolts,
+#results h2, .stage, .invite,
 footer > :is(a,nav,div,small) {
   scale: var(--content-scale);
 }
@@ -847,8 +840,6 @@ header { transform-origin: 50% 75% }
 .tiny-details { transform-origin: 9% bottom }
 .tiny-actions { transform-origin: center top }
 .stage { transform-origin: center 84% }
-.schoolkid { translate: -2.4cqw 0 }
-.bolts { translate: -4cqw 2cqw }
 footer > a { transform-origin: right center; translate: 1.5cqw 0 }
 footer > nav { transform-origin: center top }
 footer > div { transform-origin: left top; translate: -1.5cqw 0 }
@@ -1131,3 +1122,12 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
 @media(prefers-reduced-motion:reduce) {.visitor,.visitor i {animation:none}.visitor {transform:translate(7cqw,13cqw) rotate(14deg)}}
 
 #contact h2 b {font-family:Fredoka,sans-serif;font-weight:700}
+
+/* The unicorn and the girl fly in here; arrival.js moves them with the scroll. */
+#arrival {position:absolute;left:0;top:0;width:47cqw;opacity:0;pointer-events:none;will-change:transform}
+#arrival .act {filter:drop-shadow(0 .5cqw .6cqw #03529838);animation:hover-near 3.4s ease-in-out infinite alternate}
+#arrival canvas {left:-.71%;top:-8.8%;width:101.7%;height:119.8%}
+@keyframes hover-near {from{transform:translateY(-1.6%) rotate(-1.4deg)}to{transform:translateY(2%) rotate(1.4deg)}}
+#stardust {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#contact .invite {z-index:1}
+@media(prefers-reduced-motion:reduce) {#arrival .act {animation:none}}

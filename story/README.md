@@ -22,4 +22,4 @@ Check desktop, portrait and reduced motion after changes. Scroll both directions
 
 The two small butterflies on wide screens are part of `images/adventure/scene.mp4`, so they can pass behind the unicorn and the girl. Phones show two extra ones from the page itself.
 
-`media/unicorn.mp4` and `media/riders.mp4` hold colour in the top half and transparency in the bottom half. `cutout.js` draws them without a background; `unicorn.js` keeps the unicorn above the rails and behind the car.
+`media/unicorn.mp4` and `media/riders.mp4` hold colour in the top half and transparency in the bottom half. `cutout.js` draws them without a background; `unicorn.js` keeps the unicorn above the rails and behind the car. `media/unicorn-girl.mp4` works the same way; `arrival.js` flies it into the contact section with the scroll.
