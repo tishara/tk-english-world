@@ -9,6 +9,11 @@
   };
   const route = document.body.dataset.navPage || 'home';
   const isHome = route === 'home';
+  // Next may normalize the project homepage to a path without a trailing slash.
+  // Resolve cross-page links against the repository/site root, not that URL.
+  const path = location.pathname;
+  const rootPath = path.endsWith('/') ? path : /\.html$/i.test(path) ? path.slice(0,path.lastIndexOf('/')+1) : path+'/';
+  const root = new URL(rootPath,location.origin);
   const routes = {Home: 'top', About: 'about', Classes: 'explore-classes', 'Results & Gallery': 'results', 'Contact Us': 'contact'};
   const pageRoute = {home:'Home', about:'About', classes:'Classes', courses:'Classes', results:'Results & Gallery', contact:'Contact Us'};
   const links = () => Array.from(document.querySelectorAll('.skybar #destinations a, footer nav a'));
@@ -17,11 +22,12 @@
     for (const a of links()) {
       const id = routes[navName(a)];
       if (!id) continue;
-      const href = id === 'contact' ? 'contact.html' : (isHome ? '#' : './#') + id;
+      const href = id === 'contact' ? new URL('contact.html',root).href : isHome ? '#'+id : new URL('#'+id,root).href;
       if (a.getAttribute('href') !== href) a.setAttribute('href', href);
     }
+    document.querySelectorAll('a[href="contact.html#enquiry-form"]').forEach(a=>a.href=new URL('contact.html#enquiry-form',root).href);
     const home = document.querySelector('.skybar .brand');
-    if (home && !isHome) home.setAttribute('href','./#top');
+    if (home && !isHome) home.setAttribute('href',new URL('#top',root).href);
     const waLinks = document.querySelectorAll('#nav-wa, footer .wa-link, .contact-whatsapp, #tiny-wa');
     if (officialWhatsApp) waLinks.forEach(a => {
       const tiny = a.id === 'tiny-wa';
