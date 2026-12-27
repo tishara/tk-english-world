@@ -160,3 +160,66 @@
 }
 .cp-section-wave{position:absolute;top:0;left:0;width:100%;height:var(--cp-join);display:block;pointer-events:none;z-index:1}
 @media(max-aspect-ratio:6/5),(max-width:740px){.cp-courses{--cp-join:clamp(22px,6cqw,42px);padding-top:calc(8cqw + var(--cp-join));min-height:auto}}
+
+
+/* Clear, dimensional type and a shared safe area for every character. */
+.cp-title{letter-spacing:-.015em;-webkit-text-stroke:0}
+.cp-title span{letter-spacing:inherit}
+.cp-ribbon,.cp-school .cp-grammar .cp-ribbon,.cp-courses .cp-ribbon{
+  letter-spacing:0;
+  -webkit-text-stroke:0;
+  text-shadow:0 .12cqw 0 #fff3,0 .22cqw 0 #07305d8c,0 .36cqw .28cqw #08214055;
+  line-height:1.1;
+}
+.cp-ribbon span{display:block;min-width:0;white-space:normal}
+.cp-school .cp-ribbon{font-size:3.5cqw;padding-inline:1.4cqw;gap:1.1cqw}
+.cp-school .cp-grammar .cp-ribbon{font-size:3.16cqw}
+.cp-ribbon img{flex:0 0 auto}
+.cp-school .cp-panel{height:40cqw}
+.cp-school .cp-grade-list{width:60%;inset:1.05cqw 1.15cqw 1.45cqw auto;gap:.76cqw}
+.cp-school .cp-grade{font-size:2.13cqw;letter-spacing:0;line-height:1.08;-webkit-text-stroke:0;padding:.34cqw .63cqw .34cqw .95cqw}
+.cp-grade-label{gap:.16cqw}
+.cp-grade-heading{font-weight:700;letter-spacing:0}
+.cp-grade .cp-new-module,.cp-class-time,.cp-joint{font-family:system-ui,sans-serif;font-weight:700;-webkit-text-stroke:0;letter-spacing:0}
+.cp-grade .cp-new-module{font-size:.89cqw}
+.cp-class-time{font-size:1.10cqw;line-height:1.15}
+.cp-joint{font-size:.83cqw;line-height:1.1}
+.cp-school .cp-grade .cp-view{font-size:1.32cqw;letter-spacing:0;-webkit-text-stroke:0}
+.cp-course,.cp-level-group,.cp-level-heading,.cp-learn,.cp-levels button{letter-spacing:0;-webkit-text-stroke:0}
+.cp-panel-body .cp-child,.cp-school .cp-panel-body .cp-child{
+  left:1.1%;top:5%;bottom:auto;width:37.5%;height:89%;
+  object-fit:contain;object-position:center;transform-origin:50% 65%;
+}
+.cp-school .cp-panel-body .cp-syllabus-girl,.cp-courses .cp-panel-body .cp-written-girl{
+  left:0;width:39%;
+}
+.cp-school .cp-panel-body .cp-grammar-boy{width:37.5%}
+.cp-courses .cp-panel-body .cp-spoken-boy{left:1%;width:38.5%;top:3%;height:90%}
+.cp-courses .cp-panel-body .cp-written-girl{top:3%;height:90%}
+@media(max-aspect-ratio:6/5),(max-width:740px){
+  .cp-school .cp-ribbon{font-size:6.2cqw;gap:1.5cqw}
+  .cp-school .cp-grammar .cp-ribbon{font-size:5.65cqw}
+  .cp-courses .cp-ribbon{font-size:5.95cqw}
+  .cp-school .cp-panel{height:max(92cqw,460px)}
+  .cp-school .cp-grade-list{width:64%;inset:2cqw 1.8cqw 3cqw auto;gap:1.3cqw}
+  .cp-school .cp-grade{font-size:clamp(16px,4.65cqw,30px);padding:1cqw 1.1cqw;min-height:60px;gap:.5cqw}
+  .cp-grade-label{gap:2px}
+  .cp-grade .cp-new-module{font-size:clamp(9px,2.4cqw,15px)}
+  .cp-class-time{font-size:clamp(10px,2.75cqw,17px)}
+  .cp-joint{font-size:clamp(9px,2.35cqw,14px);white-space:normal}
+  .cp-school .cp-grade .cp-view{font-size:clamp(10px,3.1cqw,17px)}
+  .cp-school .cp-panel-body .cp-child{left:1%;width:32.5%;top:5%;height:89%}
+  .cp-school .cp-panel-body .cp-syllabus-girl{left:0;width:34%}
+}
+@media(max-width:400px){
+  .cp-school .cp-panel{height:480px}
+  .cp-school .cp-grade-list{width:67%}
+  .cp-school .cp-panel-body .cp-child{width:29.5%}
+  .cp-school .cp-panel-body .cp-syllabus-girl{left:0;width:31.5%}
+  .cp-school .cp-grade .cp-view{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.cp-panel-body .cp-child{animation:none}}
+@media(min-aspect-ratio:6/5) and (min-width:741px){
+  .cp-school .cp-panel{height:41.5cqw}
+  .cp-syllabus .cp-grade-list{grid-template-rows:1.13fr 1.13fr 1fr 1fr 1fr}
+}
