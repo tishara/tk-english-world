@@ -15,7 +15,7 @@ function Navigation(){
   <a className="brand" href="#top"><img src="images/logo.webp" alt="TK Teacher Kids’ English"/></a>
   <button className="hamburger" aria-expanded={open} aria-controls="destinations" onClick={()=>toggle(!open)}>{open?'Close ×':'Menu ☰'}</button>
   <div id="destinations" className={open?'expanded':''} onClick={()=>toggle(false)}>
-    <a href="#top">Home</a><a href="#about">About</a><a href="#explore-classes">Classes</a><a href="#results">Results &amp; Gallery</a><a href="contact.html">Contact Us</a>
+    <a href="#top">Home</a><a href="#about">About</a><a href="classes.html">Classes</a><a href="#results">Results &amp; Gallery</a><a href="contact.html">Contact Us</a>
   </div>
   <a id="nav-wa" href="https://wa.me/" target="_blank" rel="noopener" className="action chat" suppressHydrationWarning onClick={()=>toggle(false)}>
    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 29l2-7a13 13 0 1 1 5 5z" fill="none" stroke="currentColor" strokeWidth="2.8"/><path fill="currentColor" d="M10 9q-3 3 1 9t10 5q3-1 2-4l-4-2-2 2q-4-2-5-5l2-2-2-4z"/></svg>WhatsApp</a>
@@ -25,7 +25,7 @@ function Title(){
  return <div className="message">
   <h1 lang="si"><span><b>අපේ</b> <b>පුංචි</b></span><span><b lang="en">English</b> <b>ලෝකය</b></span></h1>
   <p lang="si">ඔයාගේ පුංචි පැටියාගේ English හැම<br/>ගැටලුවකටම විසඳුම එකම තැනකින්!</p>
-  <div className="choices"><a href="#classes" className="action">Explore Classes ➜</a><a href="#about" className="action pale">Meet TK Teacher</a></div>
+  <div className="choices"><a href="classes.html" className="action">Explore Classes ➜</a><a href="#about" className="action pale">Meet TK Teacher</a></div>
  </div>
 }
 function Letters(){

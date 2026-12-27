@@ -22,6 +22,16 @@ info.levels=["Spoken English • Levels 01–06","Six spoken English levels, fro
 for(let n=1;n<7;n++)info["level"+n]=["Spoken English Level "+n,spoken];
 info.parents=info.faq;
 info.voices=["දෙමාපියන්ගේ අදහස්","දෙමාපියන්ගේ වීඩියෝ ළඟදීම මෙතැනට එකතු කරනවා."];
+info.grammar1=["Grammar • Grade 1","Saturday 12:00–1:30 PM"+note];
+info.syllabus1=["Syllabus • Grade 1","New Module\n\nThursday 6:30–7:30 PM (Grades 1 & 2 together)"+note];
+info.grammar2=["Grammar • Grade 2","Saturday 3:00–4:30 PM"+note];
+info.syllabus2=["Syllabus • Grade 2","New Module\n\nThursday 6:30–7:30 PM (Grades 1 & 2 together)"+note];
+info.grammar3=["Grammar • Grade 3","Saturday 8:30–10:00 AM"+note];
+info.syllabus3=["Syllabus • Grade 3","Wednesday 4:30–6:00 PM"+note];
+info.grammar4=["Grammar • Grade 4","Saturday 10:00–11:30 AM"+note];
+info.syllabus4=["Syllabus • Grade 4","Wednesday 6:00–7:30 PM"+note];
+info.grammar5=["Grammar • Grade 5","Saturday 5:00–6:30 PM"+note];
+info.syllabus5=["Syllabus • Grade 5","Wednesday 7:30–9:00 PM"+note];
 const box=document.querySelector('dialog');
 document.querySelectorAll('[data-info]').forEach(b=>b.onclick=()=>{
   const [title,copy]=info[b.dataset.info];
@@ -34,7 +44,7 @@ box.onclick=e=>{
 };
 
 // Page controls
-const select=s=>document.querySelector(s),main=select("main"),layer=select("#motion"),plane=select("#plane");
+const select=s=>document.querySelector(s);
 
 // Scroll position and coaster movement
 const ride=select('#ride'),rider=select('#rider'),rail=select('#rail');
@@ -127,17 +137,11 @@ function rideScooters(freeze=false) {
 }
 
 // Motion preferences and animation frames
-let stopped=matchMedia("(prefers-reduced-motion: reduce)").matches,frame,clock=0,last=0;
+let stopped=matchMedia("(prefers-reduced-motion: reduce)").matches,frame;
 function tick(t){
 
   moveCar();
   rideScooters();
-  clock+=Math.min(45,t-last)/1000;
-  last=t;
-  const w=main.clientWidth,h=main.clientHeight,v=innerHeight,p=scrollY/Math.max(1,h-v),a=p*Math.PI*5;
-  const py=scrollY+Math.min(v*.61,w*.64),px=w*(.465+.427*Math.cos(a));
-  plane.style.transform="translate3d("+px+"px,"+py+"px,0) rotate("+(115+65*Math.sin(a))+"deg)";
-  plane.style.opacity=(py<ride.offsetTop)||py>select("#classes").offsetTop?0:(py>ride.offsetTop && py<ride.offsetTop+ride.offsetHeight)?0:Math.min(1,scrollY/120,(h-v-scrollY)/80);
   frame=requestAnimationFrame(tick)
 }
 function state(){

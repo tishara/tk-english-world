@@ -76,3 +76,24 @@
 }
 @media(max-width:350px){.contact-actions{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.contact-unicorn,.contact-boy,.contact-fly,.contact-fly img{animation:none}.contact-action{transition:none}}
+
+/* Keep the artwork full-bleed while sizing foreground content to the available screen height.
+   Desktop form, including the submit and secondary actions, stays within the first viewport. */
+@media(min-aspect-ratio:6/5) and (min-width:741px) {
+  .contact-page .contact-land {min-height:100svh;min-height:100dvh;display:flex;flex-direction:column;
+    justify-content:center;padding:clamp(85px,14.1svh,165px) 0 clamp(24px,4.4svh,60px);}
+  .contact-page .contact-layout {width:min(88%,152svh);container-type:inline-size;gap:clamp(14px,1.8vw,34px);margin:auto}
+  .contact-header {width:min(100%,177.778svh);left:50%;right:auto;transform:translateX(-50%);height:9svh}
+  .contact-page .contact-card {margin-top:1.4cqw;padding:4.1cqw 2.1cqw 1.9cqw}
+  .contact-page .contact-art {min-height:45cqw}
+  .contact-page .contact-characters {bottom:-3cqw}
+  .contact-page #enquiry-form {gap:.38cqw}
+  .contact-page #enquiry-form :is(input,select,textarea) {min-height:max(36px,3.05cqw);padding:.52cqw .95cqw}
+  .contact-page #enquiry-form textarea {min-height:6.2cqw}
+  .contact-page .contact-send {min-height:max(42px,4.4cqw);margin:.5cqw 1.1cqw .45cqw}
+  .contact-page .contact-actions {margin-top:.7cqw}
+}
+/* Keep Safari's select field aligned with the other inputs. */
+#enquiry-form select {-webkit-appearance:none;appearance:none;padding-right:2.2em!important;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='%23102460' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-position:right .65em center;background-repeat:no-repeat;background-size:1.05em;}

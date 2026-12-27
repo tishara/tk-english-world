@@ -22,10 +22,11 @@
     for (const a of links()) {
       const id = routes[navName(a)];
       if (!id) continue;
-      const href = id === 'contact' ? new URL('contact.html',root).href : isHome ? '#'+id : new URL('#'+id,root).href;
+      const href = id === 'contact' ? new URL('contact.html',root).href : id === 'explore-classes' ? new URL('classes.html',root).href : isHome ? '#'+id : new URL('#'+id,root).href;
       if (a.getAttribute('href') !== href) a.setAttribute('href', href);
     }
     document.querySelectorAll('a[href="contact.html#enquiry-form"]').forEach(a=>a.href=new URL('contact.html#enquiry-form',root).href);
+    document.querySelectorAll('.choices a[href="#classes"],a.contact-classes').forEach(a=>a.href=new URL('classes.html',root).href);
     const home = document.querySelector('.skybar .brand');
     if (home && !isHome) home.setAttribute('href',new URL('#top',root).href);
     const waLinks = document.querySelectorAll('#nav-wa, footer .wa-link, .contact-whatsapp, #tiny-wa');
@@ -68,7 +69,8 @@
   addEventListener('hashchange', () => active(isHome ? hashName(location.hash) : pageRoute[route]));
   addEventListener('popstate', () => active(isHome ? hashName(location.hash) : pageRoute[route]));
   document.addEventListener('click', e => {
-    const a = e.target.closest('.skybar #destinations a, footer nav a');
+    const a = e.target.closest('.skybar #destinations a, footer nav a, .choices a, a.contact-classes');
+    if (a?.matches('.choices a[href="#classes"],a.contact-classes')) syncLinks();
     if (a && routes[navName(a)]) {
       syncLinks();
       active(navName(a));
