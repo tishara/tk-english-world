@@ -40,9 +40,6 @@ const ride=select('#ride'),rider=select('#rider'),rail=select('#rail');
 const trackLength=rail.getTotalLength();
 const startDist=Math.hypot(242,47)+6,endDist=trackLength-276;
 const clamp=x=>Math.max(0,Math.min(x,1));
-const flyer=select('#flyer'), flight=select('#flightpath'), trail=select('#flightGlow');
-const flightLength=flight.getTotalLength();
-trail.style.strokeDasharray='120 '+flightLength;
 let lastProgress=-1;
 addEventListener('resize',()=>lastProgress=-1);
 function moveCar(){
@@ -57,17 +54,7 @@ function moveCar(){
   rider.style.left=(left.x+right.x)/20+'%';
   rider.style.top=((left.y+right.y)/2-4)/8.6+'%';
   rider.style.transform='translate(-55%,-100%) rotate('+angle+'rad) scale('+s+')';
-  // A delayed swoop above the drop, ending beside the riders.
-  const u=clamp((t-.06)/.94);
-  const distance=flightLength*u*u*(3-2*u);
-  const point=flight.getPointAtLength(distance);
-  flyer.style.left=point.x/10+'%';
-  flyer.style.top=point.y/8.6+'%';
-  flyer.style.opacity=clamp(u*7);
-  const bank=10-29*Math.sin(Math.PI*u);
-  flyer.style.transform='translate(-50%,-50%) rotate('+bank+'deg) scale('+(.68+.19*u)+')';
-  trail.style.strokeDashoffset=120-distance;
-  trail.style.opacity=.72*Math.sin(Math.PI*u);
+  unicorn.place(d,s);
   ride.style.setProperty('--drift',(mix*4)+'cqw');
 
 }

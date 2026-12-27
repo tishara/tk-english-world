@@ -686,9 +686,19 @@ main {overflow:clip}
 .sunrise {clip-path:url(#warm);background-image:url(images/valley-calm.webp);background-size:115% 53%;background-position:right top}
 .lagoon {background-image:linear-gradient(transparent 99%,#fff1df 99%),url(images/island.webp);background-size:100% 100%,100% 146%;clip-path:url(#cool);background-position:center bottom}
 #rider {z-index:1}
-#flyer {position:absolute;left:110%;top:0;width:21%;opacity:0;pointer-events:none}
-#flyer img {display:block;width:100%;filter:url(#cutout) drop-shadow(0 .65cqw .55cqw #05356438);animation:soar 2.6s ease-in-out infinite alternate}
-#flightGlow {opacity:0}
+#magic {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#flyer {position:absolute;left:0;top:0;width:23cqw;opacity:0;pointer-events:none;will-change:transform}
+#flyer .act {filter:drop-shadow(0 .55cqw .5cqw #05356433)}
+.act {display:block;position:relative}
+.act img {display:block;width:100%;height:auto}
+.act canvas {position:absolute;pointer-events:none;visibility:hidden}
+.act.alive img {visibility:hidden}
+.act.alive canvas {visibility:visible}
+/* Each canvas lines up exactly with the still picture it replaces */
+#flyer canvas {left:-1.18%;top:-6.97%;width:102.9%;height:131.2%}
+#rider canvas {left:1.72%;top:-.31%;width:96.56%;height:100.4%}
+#rider .act {animation:rattle .42s ease-in-out infinite alternate}
+@keyframes rattle {from{transform:translateY(0) rotate(-.25deg)}to{transform:translateY(-.14cqw) rotate(.3deg)}}
 .breeze {animation:skyDrift 10s ease-in-out infinite alternate}
 .breeze.back {animation-delay:-6s;animation-duration:14s}
 .floatLeaf {animation:tumble 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
@@ -800,7 +810,6 @@ main {
 #ride { aspect-ratio:auto; height:86cqw }
 #skills { margin-inline:var(--gutter) }
 #rider { width:39cqw }
-#flyer { width:21cqw }
 .tiny-main { padding-inline:calc(5cqw + var(--gutter)) }
 .stage, #contact .invite, #contact .schoolkid { position:absolute }
 .stage { inset:0 var(--gutter) }
@@ -818,7 +827,7 @@ footer { padding-inline:calc(3.9cqw + var(--gutter)); border-radius:0 }
    wave geometry, scroll distances and section heights unchanged. */
 main { --content-scale: .9 }
 header, .intro, .reading, .portrait, .bio, .scooters, .cheers, .parent-text,
-#skills .lesson, #rider img, #flyer img,
+#skills .lesson, #rider .act, #flyer .act,
 .tiny-main > *,
 #results h2, .stage, .invite, .schoolkid, .bolts,
 footer > :is(a,nav,div,small) {
@@ -833,7 +842,7 @@ header { transform-origin: 50% 75% }
 .parent-text { transform-origin: 5% center }
 .invite { transform-origin: right center }
 #skills .lesson { transform-origin: 7% center }
-#rider img { transform-origin: 55% 100% }
+#rider .act { transform-origin: 55% 100% }
 .tiny-intro { transform-origin: 111.111% bottom } /* the middle of the section, so it lines up with the buttons below */
 .tiny-details { transform-origin: 9% bottom }
 .tiny-actions { transform-origin: center top }
@@ -1118,4 +1127,7 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
   84% {transform:translate(24cqw,21cqw) rotate(-20deg)}
 }
 @media(max-width:700px) {.visitor {width:8cqw}}
+@media(prefers-reduced-motion:reduce) {#rider .act {animation:none}}
 @media(prefers-reduced-motion:reduce) {.visitor,.visitor i {animation:none}.visitor {transform:translate(7cqw,13cqw) rotate(14deg)}}
+
+#contact h2 b {font-family:Fredoka,sans-serif;font-weight:700}

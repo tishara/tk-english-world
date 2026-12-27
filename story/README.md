@@ -21,3 +21,5 @@ Commit index.html and the matching _next/static output at the repository root wi
 Check desktop, portrait and reduced motion after changes. Scroll both directions, try the Butterfly bubble and all three letters with an English speech voice installed, then check Meet TK Teacher, Read More and the mobile menu.
 
 The two small butterflies on wide screens are part of `images/adventure/scene.mp4`, so they can pass behind the unicorn and the girl. Phones show two extra ones from the page itself.
+
+`media/unicorn.mp4` and `media/riders.mp4` hold colour in the top half and transparency in the bottom half. `cutout.js` draws them without a background; `unicorn.js` keeps the unicorn above the rails and behind the car.
