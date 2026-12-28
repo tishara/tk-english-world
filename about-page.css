@@ -20,7 +20,7 @@
 .about-page .about-hero {background-image:url("images/about/hero.webp");padding-top:clamp(118px,11.1cqw,191px);padding-bottom:clamp(52px,4.6cqw,75px)}
 .about-page .about-hero-grid {display:grid;grid-template-columns:1.18fr .92fr;gap:1.65cqw;align-items:center}
 .about-page .about-intro {position:relative;z-index:2}
-.about-page .about-thumb {align-self:stretch;justify-content:end}
+.about-page .about-thumb {align-self:stretch;justify-content:center}
 .about-page .about-thumb>img {max-height:40cqw;object-fit:contain}
 .about-page .about-thumb .about-ribbon {margin-top:-1.1em;max-width:95%}
 .about-page .about-hero-unicorn {position:absolute;right:-1.8%;top:-1.7cqw;width:10%;height:auto;filter:drop-shadow(0 5px 5px #17467840);pointer-events:none}
@@ -154,3 +154,6 @@
   letter-spacing: 0;
   font-weight: 700;
 }
+
+/* Center the teacher and caption beside the introduction, slightly above the grid midpoint on desktop. */
+@media(min-width:651px){.about-page .about-thumb{padding-bottom:2cqw}}
