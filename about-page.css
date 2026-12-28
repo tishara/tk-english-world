@@ -11,7 +11,7 @@
 .about-page p:last-child {margin-bottom:0}
 .about-page .about-lead {font-family:Si,SiText,sans-serif;font-weight:700;color:#0b4fa9;font-size:clamp(17px,1.76cqw,29px)}
 .about-page .about-ribbon {display:block;margin:0 0 .8em;padding:.55em .85em;border:3px solid #ffe260;border-radius:999px;background:linear-gradient(#329df5,#0f72db 49%,#0742b0);box-shadow:0 3px #d7a823,0 5px 8px #122e7033;color:#fff;font:700 clamp(17px,2.02cqw,34px)/1.14 Fredoka,Si,sans-serif;text-align:center;text-wrap:balance}
-.about-page .about-ribbon.gold {background:linear-gradient(#fff8a5,#ffdf35 48%,#ffbd08);border-color:#fff6bc;color:#102859;box-shadow:0 3px #dda921,0 5px 8px #122e7026;font-size:clamp(23px,2.45cqw,40px)}
+.about-page .about-ribbon.about-tone-gold {background:linear-gradient(#fff8a5,#ffdf35 48%,#ffbd08);border-color:#fff6bc;color:#102859;box-shadow:0 3px #dda921,0 5px 8px #122e7026;font-size:clamp(23px,2.45cqw,40px)}
 .about-page .about-portrait {min-width:0;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0;isolation:isolate}
 .about-page .about-portrait::before {content:"";position:absolute;z-index:-1;inset:4% -4%;background:radial-gradient(ellipse,#fffbe0d9 0%,#fffbe000 70%);pointer-events:none}
 .about-page .about-portrait>img {display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 .5cqw .6cqw #173a7238)}
@@ -35,11 +35,11 @@
 .about-page .about-skill-top img {width:clamp(38px,4.7cqw,77px);height:clamp(36px,4.4cqw,72px);object-fit:contain;flex-shrink:0;filter:drop-shadow(0 3px 2px #122e7029)}
 .about-page .about-skill h3,.about-page .about-award-heading h3 {margin:0;font:700 clamp(17px,1.66cqw,28px)/1.15 Fredoka,Si,sans-serif;color:#0b2869}
 .about-page .about-skill p {font-size:clamp(15px,1.31cqw,22px);line-height:1.5}
-.about-page .sky {background:linear-gradient(#f1fbff,#c6e5ff)}
-.about-page .mint {background:linear-gradient(#f6ffeb,#c7f0bb)}
-.about-page .rose {background:linear-gradient(#fff4f6,#ffd7eb)}
-.about-page .lav {background:linear-gradient(#fdf1ff,#d8c5ff)}
-.about-page .cream {background:linear-gradient(#fffbe4,#ffe9a3)}
+.about-page .about-tone-sky {background:linear-gradient(#f1fbff,#c6e5ff)}
+.about-page .about-tone-mint {background:linear-gradient(#f6ffeb,#c7f0bb)}
+.about-page .about-tone-rose {background:linear-gradient(#fff4f6,#ffd7eb)}
+.about-page .about-tone-lav {background:linear-gradient(#fdf1ff,#d8c5ff)}
+.about-page .about-tone-cream {background:linear-gradient(#fffbe4,#ffe9a3)}
 .about-page .about-beyond {background-color:#efe3ff;background-image:url("images/class-page/courses.webp")}
 .about-page .about-beyond-grid,.about-page .about-vision-grid {display:grid;grid-template-columns:minmax(0,2.25fr) minmax(0,.9fr);gap:1.7cqw;align-items:center}
 .about-page .about-si-ribbon {font-family:Si,SiText,sans-serif;font-size:clamp(18px,1.85cqw,30px);line-height:1.35}
@@ -124,3 +124,33 @@
 @media(max-width:370px){.about-page .about-skill-grid{grid-template-columns:1fr}.about-page .about-skill-top{flex-direction:row;align-items:center}}
 
 @media(max-width:650px){.about-page footer{padding:5cqw 4cqw;grid-template-columns:24% 39% 37%;font-size:3cqw}.about-page footer h3{font-size:3.7cqw}.about-page footer nav,.about-page footer>div{padding-left:3cqw}.about-page footer>a{width:100%;margin-left:0}.about-page footer small{font-size:2.9cqw}}
+
+/* Keep About's text and decorative ribbons completely still. The existing
+   home-page .gold/.rose animation classes must never affect this page. */
+.about-page .about-land, .about-page .about-land * {
+  animation: none !important;
+}
+.about-page .about-ribbon {
+  transform: none !important;
+  rotate: none !important;
+  translate: none !important;
+  transition: none;
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  letter-spacing: .008em;
+  font-weight: 700;
+}
+.about-page .about-ribbon.about-tone-gold {
+  font: 700 clamp(25px, 2.85cqw, 46px)/1.18 Fredoka, Si, sans-serif;
+  letter-spacing: .012em;
+  color: #09265f;
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  padding: .44em .78em;
+}
+.about-page .about-skill h3, .about-page .about-award-heading h3 {
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  letter-spacing: 0;
+  font-weight: 700;
+}
