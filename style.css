@@ -909,7 +909,7 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
 .story-si span {display:block;white-space:nowrap}
 .story-si em {color:#1146ac;font-style:normal}
 .teacher-info .btn {
-  display:block;margin:1.2cqw auto 0;width:18.32cqw;height:4.02cqw;
+  display:flex;align-items:center;justify-content:center;margin:1.2cqw auto 0;width:18.32cqw;height:4.02cqw;
   font:850 2.19cqw/1 var(--pen);letter-spacing:-.025em;
   padding:0;border:.08cqw solid #e4f1ff;background:linear-gradient(#098aff,#0059ca 49%,#0047b6);
   box-shadow:inset 0 .16cqw .22cqw #fff6,0 .16cqw #092860,0 .3cqw .4cqw #67361628;

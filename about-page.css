@@ -227,3 +227,33 @@
   .about-page .about-bouquet {align-self:auto}
   .about-page .about-press-card{width:95%;padding:12px}
 }
+
+/* Teacher's message: a ruled handwritten-letter sheet. Rules repeat every --line, the same as the text's line height. */
+@media(min-width:651px){.about-page .about-message-grid {grid-template-columns:36% minmax(0,1fr);gap:3cqw}}
+.about-page .about-letter {
+  --size:clamp(14px,1.1cqw,18px);--line:calc(var(--size) * 1.8);--margin-rule:clamp(30px,3.7cqw,62px);
+  position:relative;justify-self:center;width:min(100%,max(440px,46cqw),760px);
+  padding:calc(var(--line) * 1.5) clamp(18px,2.4cqw,42px) calc(var(--line) * 1.5) calc(var(--margin-rule) + clamp(10px,1.1cqw,18px));
+  border:0;border-radius:4px 4px 34px 4px;background-color:#fffaea;
+  background-image:
+    linear-gradient(90deg,transparent var(--margin-rule),#e58a8a var(--margin-rule),#e58a8a calc(var(--margin-rule) + 2px),transparent calc(var(--margin-rule) + 2px)),
+    linear-gradient(transparent calc(100% - 1.5px),#a9c6e6 calc(100% - 1.5px)),
+    radial-gradient(ellipse at 12% 8%,#fff 0,transparent 55%),
+    linear-gradient(150deg,transparent 60%,#f1dfb48c);
+  background-size:100% 100%,100% var(--line),100% 100%,100% 100%;
+  background-position:0 0,0 calc(var(--line) * .4),0 0,0 0;
+  background-repeat:no-repeat,repeat-y,no-repeat,no-repeat;
+  box-shadow:0 1px 0 #e6d5ab,7px 8px 0 -2px #f6ebcb,8px 9px 0 -1px #dfcd9f,0 .9cqw 1.6cqw #1a39794d
+}
+.about-page .about-letter::before {
+  content:"";position:absolute;top:-15px;left:50%;width:clamp(90px,10cqw,160px);height:30px;
+  transform:translateX(-50%) rotate(-2deg);background:linear-gradient(90deg,#ffe27acc,#fff0adcc 50%,#ffd95ccc);box-shadow:0 2px 4px #5a431f33
+}
+.about-page .about-letter p {margin:0;font-size:var(--size);line-height:var(--line);color:#1b3478;text-indent:1.8em}
+.about-page .about-letter p:first-child {text-indent:0}
+.about-page .about-letter .about-signature {margin:var(--line) 0 calc(var(--line) * .8);line-height:var(--line)}
+.about-page .about-letter .about-signature :is(strong,span) {display:block;margin:0;line-height:var(--line)}
+@media(max-width:650px){.about-page .about-letter{margin-top:16px}}
+.about-page .about-letter .about-signature {font-size:calc(var(--size) * 1.08)}
+.about-page .about-letter .about-signature strong {font-size:calc(var(--size) * 1.55)}
+.about-page .about-letter .about-greatest {font-size:calc(var(--size) * 1.1);padding:.8em 1.2em}

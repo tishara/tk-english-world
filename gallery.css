@@ -1,10 +1,13 @@
 /* Results & Gallery — separate dynamic content from illustrated storybook artwork. */
 .gallery-page{margin:0;background:#cbd8fa;color:#09265e;font-family:Fredoka,ui-rounded,sans-serif}
 .gallery-page main{width:100%;--gutter:0px;container-type:inline-size;overflow:hidden;box-shadow:none}
-.gallery-shell{position:relative;isolation:isolate;padding:clamp(108px,10.6cqw,182px) 0 clamp(68px,6.4cqw,112px);min-height:100svh;background-color:#d8d9fb;
-  background-image:url("images/gallery/world.webp"),radial-gradient(ellipse at 14% 14%,#fff4cd9e 0,transparent 32%),radial-gradient(ellipse at 85% 70%,#f6ccfdb5 0,transparent 32%),linear-gradient(150deg,#bbd7ff,#e2d7f8 52%,#c6e2ff);
-  background-size:100% auto,100% 650px,100% 730px,100% 100%;background-position:center top,center 550px,center 350px,center; background-repeat:no-repeat,repeat-y,repeat-y,no-repeat}
-.gallery-shell::before{content:"";position:absolute;inset:38cqw 0 0;z-index:-1;pointer-events:none;background-image:radial-gradient(circle,#fff9 0 2px,transparent 3px),radial-gradient(circle,#fceaafad 0 1.5px,transparent 3px);background-size:97px 91px,131px 119px;background-position:20px 15px,62px 51px;mask-image:linear-gradient(transparent,#000 150px)}
+.gallery-shell{position:relative;isolation:isolate;padding:clamp(108px,10.6cqw,182px) 0 clamp(150px,15cqw,290px);min-height:100svh;background-color:#d8d9fb;
+  background-image:radial-gradient(ellipse 45% 50% at 14% 50%,#fff4cd9e 0,transparent 100%),radial-gradient(ellipse 45% 50% at 85% 50%,#f6ccfdb5 0,transparent 100%),linear-gradient(150deg,#bbd7ff,#e2d7f8 52%,#c6e2ff);
+  background-size:100% 650px,100% 730px,100% 100%;background-position:center 550px,center 350px,center; background-repeat:repeat-y,repeat-y,no-repeat}
+/* The sky scene dissolves before its lower edge; the meadow is anchored to the footer, so any panel height joins up. */
+.gallery-shell::before,.gallery-shell::after{content:"";position:absolute;left:0;right:0;z-index:-1;pointer-events:none;background-repeat:no-repeat}
+.gallery-shell::before{top:0;height:62.55cqw;background-image:url("images/gallery/world.webp");background-size:100% auto;background-position:center top;-webkit-mask-image:linear-gradient(#000 58%,transparent 80%);mask-image:linear-gradient(#000 58%,transparent 80%)}
+.gallery-shell::after{bottom:0;height:36cqw;background-image:url("images/contact/garden.webp");background-size:100% auto;background-position:center bottom;-webkit-mask-image:linear-gradient(transparent,#000 48%);mask-image:linear-gradient(transparent,#000 48%)}
 .gallery-heading{position:relative;width:min(90%,1510px);height:clamp(120px,11.8cqw,210px);margin:0 auto;display:flex;align-items:flex-start;justify-content:center;padding-top:1.15cqw;isolation:isolate}
 .gallery-actors{position:absolute;inset:0;pointer-events:none;z-index:-1}
 .gallery-actors>*{position:absolute;display:block;object-fit:contain;overflow:visible;filter:drop-shadow(0 .35cqw .3cqw #17467836)}
@@ -55,7 +58,9 @@
 .gallery-count{position:absolute;bottom:5px;left:0;right:0;font:600 15px/1.2 system-ui;text-align:center;color:white}
 @media(min-width:741px) and (max-width:1050px){.gallery-heading{height:13cqw}.gallery-result-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.gallery-content{width:90%}}
 @media(max-aspect-ratio:6/5),(max-width:740px){
-.gallery-shell{padding:clamp(82px,19cqw,160px) 0 62px;background-size:auto 750px,100% 650px,100% 730px,100% 100%}
+.gallery-shell{padding:clamp(82px,19cqw,160px) 0 150px}
+.gallery-shell::before{height:max(750px,62.55cqw);background-size:cover}
+.gallery-shell::after{height:max(270px,36cqw);background-size:max(640px,100%) auto}
 .gallery-heading{width:94%;height:clamp(138px,33cqw,245px);padding-top:1.4cqw;align-items:flex-start}
 #gallery-title{font-size:clamp(29px,8.4cqw,64px);margin:1.7cqw 0 0;letter-spacing:-.015em;transform:none}
 .gallery-title-back{-webkit-text-stroke:2cqw white}
