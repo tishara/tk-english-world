@@ -22,7 +22,7 @@
     for (const a of links()) {
       const id = routes[navName(a)];
       if (!id) continue;
-      const href = id === 'contact' ? new URL('contact.html',root).href : id === 'explore-classes' ? new URL('classes.html',root).href : id === 'results' ? new URL('gallery.html',root).href : isHome ? '#'+id : new URL('#'+id,root).href;
+      const href = id === 'about' ? new URL('about.html',root).href : id === 'contact' ? new URL('contact.html',root).href : id === 'explore-classes' ? new URL('classes.html',root).href : id === 'results' ? new URL('gallery.html',root).href : isHome ? '#'+id : new URL('#'+id,root).href;
       if (a.getAttribute('href') !== href) a.setAttribute('href', href);
     }
     document.querySelectorAll('a[href="contact.html#enquiry-form"]').forEach(a=>a.href=new URL('contact.html#enquiry-form',root).href);
