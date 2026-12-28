@@ -1302,3 +1302,7 @@ footer > div { transform-origin: left top; translate: -1.5cqw 0 }
 /* Keep the longer, correctly spelled home category label within its ribbon. */
 .ec-grammar .ec-ribbon {font-size:2.85cqw;letter-spacing:-.045em}
 @media(max-width:700px){.ec-grammar .ec-ribbon{font-size:5.55cqw}}
+
+/* Link from the home class cards to the full classes page. */
+#explore-classes .ec-more {position:relative;z-index:3;margin-top:2.6cqw;padding:1.1cqw 3.3cqw;font:700 2.15cqw/1.1 Fredoka,sans-serif;letter-spacing:0;-webkit-text-stroke:0;color:#fff;border:.28cqw solid #fff;background:linear-gradient(#1c5fe6,#0a37b5);box-shadow:inset 0 .2cqw .25cqw #fff6,0 .4cqw #072a86,0 .9cqw 1.1cqw #4a2f8a59}
+@media(max-width:700px){#explore-classes .ec-more {margin-top:6cqw;padding:2.8cqw 8cqw;font-size:5cqw;min-height:44px;border-width:.6cqw}}

@@ -1,6 +1,6 @@
-/* Shared site navigation and contact settings. Update the school number here once confirmed. */
+/* Shared site navigation and contact settings. The school number is set here and in motion.js. */
 (() => {
-  const officialWhatsApp = ''; // International digits only, e.g. country code followed by local number.
+  const officialWhatsApp = '94770447449'; // International digits only, e.g. country code followed by local number.
   window.TKContact = {
     number: officialWhatsApp,
     url(message = 'Hello! I would like to know more about TK Teacher’s English classes.') {
@@ -31,8 +31,8 @@
     if (home && !isHome) home.setAttribute('href',new URL('#top',root).href);
     const waLinks = document.querySelectorAll('#nav-wa, footer .wa-link, .contact-whatsapp, #tiny-wa');
     if (officialWhatsApp) waLinks.forEach(a => {
-      const tiny = a.id === 'tiny-wa';
-      a.href = window.TKContact.url(tiny ? 'Hello! I would like to know more about Tiny Voices Batch 04.' : undefined);
+      // Keep a link's own starter message, such as the Sinhala ones set in motion.js.
+      a.href = window.TKContact.url(new URL(a.href).searchParams.get('text') || undefined);
     });
   }
   function active(name) {
